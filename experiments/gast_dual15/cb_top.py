@@ -113,7 +113,6 @@ class CBraModSemanticHead(nn.Module):
       1) Electrode-wise temporal mean + log-variance summary (B, 65, 400)
       2) Attentive electrode query pooling (`tokens`: 400->128, `query`: 768->128, `attention`, `readout`: 768->256)
       3) Topographic spatial projection (`spatial_proj`: 400->32, `spatial_readout`: 768 -> 65*32=2080)
-    Total parameters: ~2.03M bytes = 2.03 MB (less than half of SpectralEvidence's 4.91 MB!).
     """
     def __init__(self, n_ch: int = 65, d_in: int = 400, h: int = 128, d_sp: int = 32):
         super().__init__()
@@ -173,5 +172,3 @@ def load_pretrained_cbramod() -> nn.Module:
     model.proj_out = nn.Identity()
     model.eval().requires_grad_(False)
     return model
-
-

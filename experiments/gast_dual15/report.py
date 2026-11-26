@@ -42,6 +42,8 @@ def foot(m):
     return float((cm[:,2].sum()-cm[2].sum())/cm.sum())
 
 def summarize(split):
+    from audit_results import validate
+    validate(split)
     raw={t:json.loads((HERE/'results'/split/f'{t}.json').read_text()) for t in TRACKS}
     result={'backbones':{},'depth':{},'case':{}}
     for track in MAIN:
@@ -124,7 +126,7 @@ def render(result):
     lines+=table(['方法','IV2a BAcc','HighGamma3 BAcc','双任务均分','IV2a Foot 偏差','HighGamma3 Foot 偏差'],
                  [[NAMES.get(m,m),*[cell(v[f]) for f in (IV,CASE,'pair',IV+'_foot_bias',CASE+'_foot_bias')]] for m,v in result['case'].items()])
     lines+=['## 解释范围与复核','',
-            '三组种子使用相同被试和划分，标准差反映训练随机性。四个预分割 HDF5 仅提供分区和行号，无法从这些文件独立恢复匿名被试身份。既往研究已评估这些测试队列。未在这里估计新被试总体的置信区间。','',
+            '三组种子使用相同被试和划分，标准差反映训练随机性。四个预分割 HDF5 仅提供分区和行号。SEED-3/4/5 的建库代码在同一被试内按 trial 切分，ADHD 的建库代码按被试列表切分。不能将 15 个终测分区一概解释为未见被试。既往研究已评估这些测试队列。未在这里估计新被试总体的置信区间。','',
             'OOD 五域全为运动范式，运行结果对其他任务族的外推仍需独立验证。三种深度设置只在 LEAF 比较。主表中 LEAF 的固定频谱分支供全部方法共用；原生 CBraMod 使用其预训练分块编码器和神经读出。两个底座间的绝对值差异同时包含编码器及其配套头的差异。','',
             'Oracle 的 ID 优势限于已到达专家的原生任务评估。blind 协议给所有模型相同的 Motor 指令和 Left/Right 标签。HighGamma3 病例使用专用开发专家，其权重与结果仅进入病例表。','',
             '### 运行记录','',

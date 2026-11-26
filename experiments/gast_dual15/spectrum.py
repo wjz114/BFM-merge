@@ -25,5 +25,3 @@ def spectral_features(x, sample_rate):
         vec = torch.cat([power.log(), corr[:, rows, cols]], dim=-1)
         bands.append(F.pad(vec,(0,WORDS*256-FEATURES)))
     return torch.stack(bands,dim=1).reshape(len(x),len(BANDS)*WORDS,256)
-
-

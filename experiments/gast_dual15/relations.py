@@ -53,5 +53,3 @@ def frames(tasks, ctx, mode, device):
             raise ValueError(mode)
         visible.append(key)
     return torch.cat(physical),torch.cat(visible)
-
-

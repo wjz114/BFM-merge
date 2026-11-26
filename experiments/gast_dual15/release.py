@@ -31,7 +31,10 @@ def files():
     return {os.path.relpath(p,HERE):sha(p) for p in sorted(names)}
 
 def verify_release():
-    record=json.loads(LOCK.read_text())
+    locked=subprocess.check_output(['git','show','HEAD:'+str(LOCK.relative_to(ROOT))],cwd=ROOT)
+    if locked!=LOCK.read_bytes():
+        raise RuntimeError('Commit the exact release manifest before final access')
+    record=json.loads(locked)
     if files()!=record['files']:
         raise RuntimeError('Released inputs differ')
     return sha(LOCK)

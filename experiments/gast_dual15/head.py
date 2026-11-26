@@ -91,4 +91,3 @@ def metrics(scores,y):
     cm=torch.bincount(y*scores.shape[1]+pred,minlength=scores.shape[1]**2).reshape(scores.shape[1],-1)
     recall=cm.diag()/cm.sum(1)
     return dict(bacc=recall.mean().item(),recall=recall.tolist(),confusion=cm.tolist())
-

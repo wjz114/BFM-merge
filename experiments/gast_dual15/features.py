@@ -29,5 +29,3 @@ def forward_top2_check(tower: Tower, mid: torch.Tensor, split_layer: int = 10):
         ht = layer(ht, src_mask=cmask)
     ht = tower.next_transformer.norm(ht)
     return torch.cat([hs, ht], dim=1)
-
-
