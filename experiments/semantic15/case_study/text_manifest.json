@@ -1,0 +1,11 @@
+{
+  "texts": [
+    "Foot: executed movement of both feet, physically contracting the toes.",
+    "Foot: imagined movement of both feet, imagining moving without overt movement."
+  ],
+  "encoder": "all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "model_sha": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+  "minimum_cached_word_cosine": 0.9999997615814209,
+  "descriptor_sha": "6e713ba119ac4fefabbdbd173b3e7c3e6e99ddad5f3a3d23a753de9963c9be9b"
+}
