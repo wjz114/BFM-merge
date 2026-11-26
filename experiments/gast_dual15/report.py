@@ -108,6 +108,11 @@ def render(result):
             rows.append([NAMES[m],*[cell(ep[f]) for f in FIELDS],cell(v['auc']),f"{v['mb']:.2f}",v['forwards'],
                          f"{v['max_order_diff']:.2g}" if m in METHODS else '—'])
         lines+=table(['方法',*DISPLAY,'AUC','部署 MB','前向','max_order_diff'],rows)
+        endpoint=lambda m:data[m]['curve'][-1]
+        control_diffs=[paired(endpoint('gast_mean')['ten'],endpoint('gast_'+m)['ten']) for m in ('task_id','shuffle','manual')]
+        lines+=['language 核相对 task_id、shuffle、manual 核的十任务配对差依次为 '+
+                '、'.join(cell(x)+' pp' for x in control_diffs)+'。',
+                f"相对全数据 Joint，GAST Full 的五源差值为 {cell(paired(endpoint('gast_mean')['source'],endpoint('joint10')['source']))} pp，五到达差值为 {cell(paired(endpoint('gast_mean')['arrival'],endpoint('joint10')['arrival']))} pp。",'']
         lines+=['### 增量曲线（十任务 BAcc）','']
         lines+=table(['方法',*map(str,range(6))],[[NAMES[m],*[cell(p['ten']) for p in v['curve']]] for m,v in data.items()])
         lines+=['较细的来源、到达、OOD 与 blind 逐步曲线及八域 blind 分项在汇总 JSON 中。所有 GAST 变体的顶层低秩增量在部署前折叠，适配器额外占用 0 B。MB 为部署张量字节数除以 10⁶，含共享前缀和文本向量。','',
@@ -125,6 +130,11 @@ def render(result):
             '每种方法共享 IV2a 与独立三类 HighGamma 专家。只有 explicit 对照改写关系描述，物理预测提示始终使用 Foot。偏差是预测 Foot 占比减真实 Foot 占比（pp）。','']
     lines+=table(['方法','IV2a BAcc','HighGamma3 BAcc','双任务均分','IV2a Foot 偏差','HighGamma3 Foot 偏差'],
                  [[NAMES.get(m,m),*[cell(v[f]) for f in (IV,CASE,'pair',IV+'_foot_bias',CASE+'_foot_bias')]] for m,v in result['case'].items()])
+    case=result['case']
+    for m in ('explicit','s12_tsv0.85_soft_0.5_0.35','gast_tikhonov'):
+        delta=paired(case[m]['pair'],case['naive']['pair'])
+        lines += [f"- {NAMES.get(m,m)} 相对通用提示 Naive KRR 的双任务差值为 {cell(delta)} pp。"]
+    lines+=['','病例中的普通 KRR、命名原型和完整 GAST 同时在非文本合并或传输上有差异，这些终点差值不能单独归因于谱滤波。','']
     lines+=['## 解释范围与复核','',
             '三组种子使用相同被试和划分，标准差反映训练随机性。四个预分割 HDF5 仅提供分区和行号。SEED-3/4/5 的建库代码在同一被试内按 trial 切分，ADHD 的建库代码按被试列表切分。不能将 15 个终测分区一概解释为未见被试。既往研究已评估这些测试队列。未在这里估计新被试总体的置信区间。','',
             'OOD 五域全为运动范式，运行结果对其他任务族的外推仍需独立验证。三种深度设置只在 LEAF 比较。主表中 LEAF 的固定频谱分支供全部方法共用；原生 CBraMod 使用其预训练分块编码器和神经读出。两个底座间的绝对值差异同时包含编码器及其配套头的差异。','',
