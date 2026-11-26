@@ -92,7 +92,7 @@ def paired(a,b):
 def render(result):
     lines=['# 双底座持续专家整合终测','',
            '两张主表均使用预注册终点 k=5。BAcc 按数据集等权平均，单位为 %。误差为三个训练种子的样本标准差。AUC 是 k=0 至 5 的十任务曲线梯形积分除以 5。','',
-           '协议提交 `ac111c1`。[预注册协议](PROTOCOL.md) · [划分摘要](split_sha256.json) · [终测放行清单](release.json) · [逐种子开发汇总](results/dev_summary.json) · [逐种子终测汇总](results/final_summary.json)。','',
+           '协议提交 `ac111c1`。[预注册协议](PROTOCOL.md) · [行划分摘要](split_sha256.json) · [终测被试清单摘要](cohort_sha256.json) · [终测放行清单](release.json) · [逐种子开发汇总](results/dev_summary.json) · [逐种子终测汇总](results/final_summary.json)。','',
            '### 与 Oracle Patch 的配对差值','']
     for track,data in result['backbones'].items():
         endpoint=lambda m:data[m]['curve'][-1]

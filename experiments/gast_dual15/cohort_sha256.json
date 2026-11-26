@@ -1,0 +1,77 @@
+{
+  "MI_OpenBMI": {
+    "count": 12,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "1485ba131c99f786cd1b599a4349822df94e94c4862a81080f96a90b526f6ee6"
+  },
+  "MI_Cho2017": {
+    "count": 9,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "fe4d95a34e94ccf2bb330b800bb349060d6990a55bbd4b016418be002355f5f1"
+  },
+  "EMO_SEED_4_seg4": {
+    "count": 15,
+    "origin": "preprocessing subject list at 469f953",
+    "sha256": "332bc3b2670737ee3e517f366d82c30d799d5f9fb1433b0d4af51169cb0d8b79"
+  },
+  "EMO_SEED_5_seg4": {
+    "count": 16,
+    "origin": "preprocessing subject list at 469f953",
+    "sha256": "67900d7094d1c2cf15bf8570fef6ff7b313b8d988aa63b1dd36c0e7911d2ec05"
+  },
+  "SSVEP_OpenBMI": {
+    "count": 12,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "1485ba131c99f786cd1b599a4349822df94e94c4862a81080f96a90b526f6ee6"
+  },
+  "MI_BCIC_IV2a": {
+    "count": 2,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "ea51455a0f93d0f3b46e9001cfcab6ce736ce7c12f4c24cfb5c6b0ac49a9dc54"
+  },
+  "MI_BCIC_Upperlimb": {
+    "count": 4,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "2929522736bef68a3b419160fd698987da67a2f02f869c0822d5b5b53d4abd03"
+  },
+  "EMO_SEED_3_seg4": {
+    "count": 15,
+    "origin": "preprocessing subject list at 469f953",
+    "sha256": "332bc3b2670737ee3e517f366d82c30d799d5f9fb1433b0d4af51169cb0d8b79"
+  },
+  "Workload": {
+    "count": 4,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "c9a3b057b9a2cc6001f5ff71fab719e2fb6858e18249beca84d9135e0bbdbe68"
+  },
+  "ADHD_AliMotie": {
+    "count": 41,
+    "origin": "preprocessing subject list at 469f953",
+    "sha256": "46ad661c1417167531b15a6bec9492fc2c3e2e54d3eaac52f086c6d8cc73b0bf"
+  },
+  "MI_HighGamma": {
+    "count": 4,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "e4cde619f6aef1661537c441932777cb4c64a37dfe70372039e36cc34e563ee7"
+  },
+  "MI_PhysioNet": {
+    "count": 29,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "de1ce41072fd26242cf95482a2f3efdc79e78a4d4b83c2f02ec7bee08850e1c3"
+  },
+  "MI_ShanghaiU": {
+    "count": 5,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "478e6c4f72d89bb79cd328825eee0668e1f47d6697efef6f93cb3959c09628e0"
+  },
+  "MI_Shin2017A": {
+    "count": 6,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "cf8e1b9879712c3afbaebee3e7c05473d736c62f58b57f03379a7ff2f82d0886"
+  },
+  "MI_Weibo2014": {
+    "count": 5,
+    "origin": "HDF5 final subject groups verified against semantic15 official.blocks",
+    "sha256": "43b158f6e2d3c2b2213abefd3d40f74ad1b7ec990834b4741e8af8a869920b69"
+  }
+}

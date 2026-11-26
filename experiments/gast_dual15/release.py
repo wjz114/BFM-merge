@@ -13,7 +13,7 @@ from splits import audit
 LOCK=HERE/'release.json'
 
 def files():
-    names=[*HERE.glob('*.py'),HERE/'PROTOCOL.md', HERE/'split_sha256.json',
+    names=[*HERE.glob('*.py'),HERE/'PROTOCOL.md', HERE/'split_sha256.json',HERE/'cohort_sha256.json',
            ROOT/'LEAF.py',ROOT/'load_config.py',ROOT/'load_datasets.py',
            ROOT/'configs/tasks.yaml',ROOT/'configs/LEAF_mpnet.yaml',ROOT/'configs/env.yaml',
            ROOT/'text_embeddings/mpnet-base.npy',ROOT/'text_embeddings/mpnet-base.txt',
@@ -44,6 +44,8 @@ def freeze():
         verify_release()
         return
     audit()
+    from cohort_audit import audit_cohorts
+    audit_cohorts()
     subprocess.run([sys.executable,'-B','-m','unittest','discover','-s',str(ROOT/'tests'),
                     '-p','test_gast_dual15.py'],check=True,env={**os.environ,'OMP_NUM_THREADS':'2'})
     from report import summarize
