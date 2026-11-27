@@ -227,39 +227,38 @@ def merge_gast_cov(track: str, base: dict, experts: dict, sketches: dict, ctx: d
             wlist = [exp_dev[d][k] for d in seen]
             merged[k] = gram_merge_linear(base_dev[k], c0, wlist, clist, src_weight=1.5, prior_reg=0.12)
 
-    # 2. Interface-aware bottleneck transport (Proposition 1 + Corollary 1)
+    # 2. Interface-aware bottleneck transport (Proposition 1 + Corollary 1):
+    # - Attention K/V consumers (`attend.in_proj_weight`, `attention.in_proj_weight`) act directly on linear `W x` -> Cov(x) transport!
+    # - LayerNorm-mediated direct readouts (`head.bands.weight` behind LayerNorm(96); `head.spatial_readout.weight` behind LayerNorm(32)) -> scale-free iso_transport!
     if track == 'leaf':
         bot_specs = [
-            ('head.project.weight', 'head.attend.in_proj_weight', 'head.bands.weight', 6, 96, True),
-            ('head.tower_head.tokens.weight', 'head.tower_head.attention.in_proj_weight', None, 0, 128, True),
+            ('head.project.weight', 'head.attend.in_proj_weight', 'head.bands.weight', 6, 96),
+            ('head.tower_head.tokens.weight', 'head.tower_head.attention.in_proj_weight', None, 0, 128),
         ]
     else:
         bot_specs = [
-            ('head.spatial_proj.weight', None, 'head.spatial_readout.weight', 65, 32, False),
-            ('head.tokens.weight', 'head.attention.in_proj_weight', None, 0, 128, True),
+            ('head.spatial_proj.weight', None, 'head.spatial_readout.weight', 65, 32),
+            ('head.tokens.weight', 'head.attention.in_proj_weight', None, 0, 128),
         ]
 
     readout_ops = {}
-    for bkey, att_key, dir_key, n_blocks, h_dim, is_linear_interface in bot_specs:
-        if is_linear_interface:
+    for bkey, att_key, dir_key, n_blocks, h_dim in bot_specs:
+        if att_key is not None:
             c_pool = build_centered_cov(sketches['source'][bkey], device, shrink=0.15)
             c_pool = c_pool / c_pool.diag().mean().clamp_min(1e-12)
             for d in seen:
                 cd = build_centered_cov(sketches[d][bkey], device, shrink=0.15)
                 c_pool = c_pool + cd / cd.diag().mean().clamp_min(1e-12)
             c_pool = c_pool / (n + 1)
-            ops = {d: anisotropic_transport(merged[bkey], states_dev[d][bkey], c_pool, ridge=0.02) for d in tasks}
-        else:
-            ops = {d: iso_transport(merged[bkey], states_dev[d][bkey]) for d in tasks}
-
-        if att_key is not None:
+            ops_att = {d: anisotropic_transport(merged[bkey], states_dev[d][bkey], c_pool, ridge=0.02) for d in tasks}
             def align_att(d):
                 orig = states_dev[d][att_key].float()
-                return torch.cat([orig[:h_dim], orig[h_dim:] @ ops[d].T], dim=0)
+                return torch.cat([orig[:h_dim], orig[h_dim:] @ ops_att[d].T], dim=0)
             w0_a = align_att(SOURCE[0])
             merged[att_key] = (w0_a + sum(align_att(d) - w0_a for d in seen) / (n + 1)).to(base_dev[att_key].dtype)
         if dir_key is not None:
-            readout_ops[dir_key] = (ops, n_blocks, h_dim)
+            ops_ln = {d: iso_transport(merged[bkey], states_dev[d][bkey]) for d in tasks}
+            readout_ops[dir_key] = (ops_ln, n_blocks, h_dim)
 
     phys, gram = relation(tasks, ctx, 'language')
     eye = torch.eye(len(gram), device=device, dtype=gram.dtype)
