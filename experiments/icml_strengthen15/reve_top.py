@@ -197,7 +197,7 @@ def parity_reve(base: nn.Module, device: torch.device) -> float:
     ref = mid.view(2, 260, 512)
     for attn, ff in base.transformer.layers[20:]:
         ref = attn(ref) + ref
-        ref = ff(ref) + ff
+        ref = ff(ref) + ref
     got = model.top(mid).view(2, 260, 512)
     err = float((got - ref).abs().max().item())
     if not err < 1e-4:
