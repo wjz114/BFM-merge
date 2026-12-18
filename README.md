@@ -7,8 +7,9 @@ Start with the [English ICML outline](GAST_ICML_Outline.md) for the current argu
 This manuscript snapshot on `main` uses LEAF branch `paper/gast-icml` at
 `1fd04792574b87a39b0a6f2bc8619ab22d291ef9`. The original locked evaluation
 is tagged `gast/locked-3backbone` at `9ce5278`.
-Keep this repository at `paper/` beside `worktrees/clean-gast-dual15/`
-and the workspace's `AGENTS.md` to resolve the source links. See the
+Keep this repository at `paper/` beside `worktrees/clean-gast-dual15/`.
+The policy and two historical citations link to the workspace's `AGENTS.md`
+and `research-notes/`. See the
 [code guide](../worktrees/clean-gast-dual15/PAPER.md) for table regeneration.
 
 ## Writing documents
