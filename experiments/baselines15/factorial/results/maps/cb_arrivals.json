@@ -1,0 +1,21 @@
+{
+  "track": "cb",
+  "tasks": [
+    "MI_BCIC_IV2a",
+    "MI_BCIC_Upperlimb",
+    "EMO_SEED_3_seg4",
+    "Workload",
+    "ADHD_AliMotie"
+  ],
+  "matrices": 75,
+  "methods": [
+    "source",
+    "expert",
+    "000",
+    "100",
+    "111"
+  ],
+  "sha": "a7fd2dfe6c0a4acf39423828ab2f04c547660a336ff349c57e6a85257218793d",
+  "factorial": "76ff1593a40ea620e9e7dbbfc5dc0562669a0b212a9f6d94e096e3dddeb59bd2",
+  "script": "a20a37000794bd14ffef2268cbe061edfd2ed0d73ab502f5b65e5a69ed1d3d69"
+}

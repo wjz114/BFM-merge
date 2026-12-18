@@ -1,5 +1,7 @@
 # EEG Foundation Model 的语言对齐合并：研究方案与 Codex 实施规范
 
+> **历史研究文档**　当前 [SEAM 主方法](paper/SEAM_Methodology.md) 在合并阶段只使用源模型、已接入专家的权重和任务文本，无需回放新旧任务的 EEG 样本。参见[论文与实验结果](paper/README.md)。
+
 **版本：** v1.0 · 2026-11-13  
 **项目：** LEAF 后续研究  
 **暂定论文题目：** *Specialize, Then Consolidate: Alignment-Preserving Merging of EEG Foundation Models*  

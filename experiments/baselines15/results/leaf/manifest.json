@@ -1,0 +1,19 @@
+{
+  "track": "leaf",
+  "split": "val",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "hashes": {
+    "operators.py": "79a31dd612e057958f1f38f6c106650b62337950c05db6507256b7904ece97dd",
+    "build.py": "5b3e7d168423eae6e41de75df08631dd91d2b7ff9b2c0d777f774d8cc87a0867",
+    "run_dev.py": "3246baa844f1d838c6975ab8c83820e828cb80e348167de440729e8e9df4cdcf",
+    "PROTOCOL.md": "b6b502cbcefeb4aa09153679da479e9592a2d9d74ac8d71d8ce831ab5941507a",
+    "release_strengthen.json": "b0e72730b7440f6c8ac91b3fdea7fcfac7553c6febbc09260768532b5f581bc6",
+    "split_sha256.json": "b35a602a0af38ee9c87be93f0e34b535149b29d52877008679ef99d94f887c39"
+  }
+}

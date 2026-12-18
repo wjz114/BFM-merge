@@ -1,0 +1,7 @@
+stage,arrival,context_rows,exact_distinct_rows,regularized_gram_condition_fp64
+0,source,17,15,
+1,MI_BCIC_IV2a,21,19,48.09516242390754
+2,MI_BCIC_Upperlimb,24,22,48.45632898658706
+3,EMO_SEED_3_seg4,27,25,51.00163826572365
+4,Workload,29,27,51.045007153559595
+5,ADHD_AliMotie,31,29,51.144527469242554

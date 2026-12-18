@@ -1,0 +1,17 @@
+role,dataset,labels_in_order,family,train_rows,validation_rows,final_rows,final_participants,channels,samples,seconds,leaf_neural_tokens,cb_patches_per_channel,reve_patches_per_channel,blind_lr
+Source,MI_OpenBMI,Right | Left,Motor,13440,3360,4800,12,65,800,4.0,16,4,4,True
+Source,MI_Cho2017,Left | Right,Motor,6464,1616,1800,9,65,800,4.0,16,4,4,True
+Source,EMO_SEED_4_seg4,Neutral | Sad | Fear | Happy,Emotion,26025,5340,6210,15,65,800,4.0,16,4,4,False
+Source,EMO_SEED_5_seg4,Disgust | Fear | Sad | Neutral | Happy,Emotion,8512,10672,9984,16,65,800,4.0,16,4,4,False
+Source,SSVEP_OpenBMI,12.0 | 8.6 | 6.6 | 5.4,SSVEP,13440,3360,4800,12,65,800,4.0,16,4,4,False
+Arrival 1,MI_BCIC_IV2a,Left | Right | Foot | Tongue,Motor,3148,788,1152,2,65,800,4.0,16,4,4,True
+Arrival 2,MI_BCIC_Upperlimb,Cylin | Sphe | Lumbrical,Motor,2640,660,1200,4,65,800,4.0,16,4,4,False
+Arrival 3,EMO_SEED_3_seg4,Negative | Neutral | Positive,Emotion,22545,7905,7620,15,65,800,4.0,16,4,4,False
+Arrival 4,Workload,Resting | Workload,Workload,1515,379,240,4,65,800,4.0,16,4,4,False
+Arrival 5,ADHD_AliMotie,Healthy | ADHD,ADHD_AliMotie,916,115,599,41,65,2000,10.0,40,10,11,False
+OOD,MI_HighGamma,Left | Right,Motor,,941,2040,4,65,800,4.0,16,4,4,True
+OOD,MI_PhysioNet,Left | Right,Motor,,2862,5262,29,65,800,4.0,16,4,4,True
+OOD,MI_ShanghaiU,Left | Right,Motor,,1929,2347,5,65,800,4.0,16,4,4,True
+OOD,MI_Shin2017A,Left | Right,Motor,,264,360,6,65,800,4.0,16,4,4,True
+OOD,MI_Weibo2014,Left | Right,Motor,,800,780,5,65,800,4.0,16,4,4,True
+Separate case,HighGamma3,Left | Right | Foot,Motor,5641,1411,3060,,65,800,4.0,16,4,4,False
