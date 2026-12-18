@@ -1,0 +1,946 @@
+backbone,seed,dataset,prompt_id,instruction,method,classes,mean_relative_response_error,n_trials,bacc_pct
+LEAF,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8269180151511126,1152,42.96875000000001
+LEAF,0,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8317441290305941,1152,42.96875
+LEAF,0,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8293580323774233,1152,43.14236111111111
+LEAF,0,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8320734625153214,1152,42.88194444444444
+LEAF,0,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8329692033877114,1152,42.96875
+LEAF,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8362694898949676,1152,43.229166666666664
+LEAF,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8324326587160708,1152,42.96875
+LEAF,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.83533943595358,1152,43.14236111111111
+LEAF,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8333347772080075,1152,42.795138888888886
+LEAF,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8345117429880137,1152,43.22916666666667
+LEAF,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3884386739782782,1152,50.34722222222222
+LEAF,0,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3664533846204204,1152,50.0
+LEAF,0,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.36965917513149427,1152,50.08680555555556
+LEAF,0,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.36863425473048045,1152,50.0
+LEAF,0,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.37115448424674186,1152,49.91319444444444
+LEAF,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.36884969691786446,1152,49.56597222222222
+LEAF,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.36792555952442585,1152,49.826388888888886
+LEAF,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3634906706113736,1152,49.82638888888889
+LEAF,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.375789883884839,1152,49.91319444444444
+LEAF,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.367691034493493,1152,49.479166666666664
+LEAF,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,6.937451388701889,1152,35.32986111111111
+LEAF,0,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,6.99560406159879,1152,36.02430555555555
+LEAF,0,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,6.985347913603015,1152,36.28472222222222
+LEAF,0,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,6.970228493697147,1152,35.59027777777777
+LEAF,0,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,6.957306620682966,1152,36.02430555555555
+LEAF,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.169813952061774,1152,35.9375
+LEAF,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.0910045475080565,1152,36.37152777777778
+LEAF,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.093056171220505,1152,36.28472222222222
+LEAF,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,7.019008202267774,1152,35.24305555555556
+LEAF,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,6.987800917855201,1152,36.11111111111111
+LEAF,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8447620140274333,1152,36.37152777777777
+LEAF,1,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8457867844648592,1152,36.284722222222214
+LEAF,1,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.845186984817568,1152,36.37152777777777
+LEAF,1,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8455400473057995,1152,36.284722222222214
+LEAF,1,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8442729158370741,1152,36.284722222222214
+LEAF,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8435785990382254,1152,36.45833333333333
+LEAF,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.844765063262336,1152,36.37152777777777
+LEAF,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8451329608945564,1152,36.54513888888889
+LEAF,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8453768758385447,1152,36.28472222222222
+LEAF,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8452039102059458,1152,36.545138888888886
+LEAF,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3900186593700941,1152,48.35069444444444
+LEAF,1,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3908656592232108,1152,48.263888888888886
+LEAF,1,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.3851921848257557,1152,48.4375
+LEAF,1,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.39403528707734203,1152,48.35069444444444
+LEAF,1,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.3790076089616276,1152,48.35069444444444
+LEAF,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.3840420268071929,1152,47.82986111111111
+LEAF,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.3854017032683157,1152,48.43749999999999
+LEAF,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.38570384502932104,1152,48.17708333333333
+LEAF,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.3948033410965742,1152,48.263888888888886
+LEAF,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.3851775637984137,1152,48.09027777777778
+LEAF,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,6.991135711230834,1152,35.06944444444444
+LEAF,1,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,7.026446698331983,1152,36.111111111111114
+LEAF,1,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,7.029845851021864,1152,36.02430555555556
+LEAF,1,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,6.995733014373607,1152,35.677083333333336
+LEAF,1,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,6.983266464792882,1152,36.11111111111111
+LEAF,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.169123729092535,1152,36.19791666666667
+LEAF,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.124365081290258,1152,35.85069444444445
+LEAF,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.115025583410267,1152,36.02430555555555
+LEAF,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,7.03754689024618,1152,35.41666666666667
+LEAF,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,7.005212117214876,1152,35.93749999999999
+LEAF,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.842329575447553,1152,36.80555555555555
+LEAF,2,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8445871812407132,1152,37.06597222222222
+LEAF,2,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8436891764154504,1152,36.979166666666664
+LEAF,2,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8449527647807187,1152,36.979166666666664
+LEAF,2,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8447185745266945,1152,37.06597222222222
+LEAF,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8464097939791417,1152,36.979166666666664
+LEAF,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8449512347137095,1152,36.979166666666664
+LEAF,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8463343262880192,1152,37.06597222222222
+LEAF,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.844976777614733,1152,37.06597222222222
+LEAF,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8459140722444894,1152,37.06597222222222
+LEAF,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3846065715377789,1152,40.625
+LEAF,2,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3729145434501393,1152,40.71180555555555
+LEAF,2,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.37682781497593165,1152,40.625
+LEAF,2,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.377729067368471,1152,40.79861111111111
+LEAF,2,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.3709074630634473,1152,40.71180555555555
+LEAF,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.3694807577173061,1152,40.885416666666664
+LEAF,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.3728422533228471,1152,40.71180555555555
+LEAF,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.37209916615546795,1152,40.79861111111111
+LEAF,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.3794432872450415,1152,40.79861111111111
+LEAF,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.37314363977609655,1152,40.625
+LEAF,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,7.3096160464485695,1152,39.40972222222223
+LEAF,2,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,7.363395023870012,1152,39.32291666666667
+LEAF,2,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,7.349452880542567,1152,39.32291666666667
+LEAF,2,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,7.332006472062225,1152,39.40972222222223
+LEAF,2,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,7.334210720441407,1152,39.49652777777777
+LEAF,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.572562831866192,1152,39.23611111111111
+LEAF,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.470064761676763,1152,39.149305555555564
+LEAF,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.475143632006439,1152,39.236111111111114
+LEAF,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,7.389393377880236,1152,39.58333333333333
+LEAF,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,7.354352733003994,1152,39.236111111111114
+LEAF,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.8220755549452253,1200,40.75
+LEAF,0,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8271217894592593,1200,40.833333333333336
+LEAF,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8251472967019845,1200,40.75
+LEAF,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8276965665347555,1200,40.833333333333336
+LEAF,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8283545654590974,1200,40.833333333333336
+LEAF,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8323619203529654,1200,40.666666666666664
+LEAF,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.828782185446693,1200,40.91666666666667
+LEAF,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8316174387414591,1200,40.83333333333333
+LEAF,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.828566906838757,1200,40.75
+LEAF,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8306455329382848,1200,40.75
+LEAF,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.1258129077722381,1200,46.833333333333336
+LEAF,0,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.09745532353057489,1200,46.25
+LEAF,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.09756019287489837,1200,46.416666666666664
+LEAF,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.09778494014521742,1200,46.333333333333336
+LEAF,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.1012052815086993,1200,46.333333333333336
+LEAF,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.09494321377344721,1200,46.08333333333333
+LEAF,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.09481981667908895,1200,46.25
+LEAF,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.09210289416878549,1200,46.0
+LEAF,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.11106350664513899,1200,46.33333333333333
+LEAF,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.09795405140015095,1200,46.0
+LEAF,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,1.2358142775767336,1200,42.16666666666667
+LEAF,0,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,1.2343142866407222,1200,42.583333333333336
+LEAF,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,1.2525932103957884,1200,42.333333333333336
+LEAF,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,1.2344533728928084,1200,42.08333333333334
+LEAF,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,1.2209233449983106,1200,42.333333333333336
+LEAF,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.3566127526453478,1200,42.333333333333336
+LEAF,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,1.3081355863443782,1200,42.25000000000001
+LEAF,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,1.291050416909765,1200,42.0
+LEAF,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,1.2382331347024174,1200,42.0
+LEAF,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,1.2421918421633962,1200,41.91666666666667
+LEAF,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.8481295947206449,1200,38.99999999999999
+LEAF,1,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8493825060492509,1200,38.5
+LEAF,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8490109364489381,1200,38.5
+LEAF,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8496002843199046,1200,38.99999999999999
+LEAF,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8481955949943497,1200,38.833333333333336
+LEAF,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8484636684509991,1200,38.75
+LEAF,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8489808089289581,1200,38.833333333333336
+LEAF,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8494694581245841,1200,38.916666666666664
+LEAF,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8489727612322993,1200,38.666666666666664
+LEAF,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8495395640212355,1200,38.666666666666664
+LEAF,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.11163374604344811,1200,46.0
+LEAF,1,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.1157960425477772,1200,45.916666666666664
+LEAF,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.10707543658455893,1200,45.916666666666664
+LEAF,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.12072531883176525,1200,46.0
+LEAF,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.0969684063975424,1200,45.916666666666664
+LEAF,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.09875243049896938,1200,45.66666666666667
+LEAF,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.10677896861725768,1200,45.916666666666664
+LEAF,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.10747315792114863,1200,45.75
+LEAF,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.1173245958743826,1200,46.08333333333333
+LEAF,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.10986044574183838,1200,45.83333333333333
+LEAF,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,1.0430312239088015,1200,41.75
+LEAF,1,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,1.0388509872193343,1200,41.66666666666667
+LEAF,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,1.0554968060245349,1200,41.66666666666667
+LEAF,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,1.0355200830338973,1200,41.83333333333333
+LEAF,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,1.0183905818197982,1200,41.75
+LEAF,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.1303081365795549,1200,42.08333333333334
+LEAF,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,1.0972356901147602,1200,41.83333333333333
+LEAF,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,1.0821351724169548,1200,41.91666666666667
+LEAF,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,1.0356246249224035,1200,41.75
+LEAF,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,1.0387406825694034,1200,41.83333333333333
+LEAF,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.8317904131259439,1200,39.916666666666664
+LEAF,2,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8365446343002136,1200,39.08333333333333
+LEAF,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8349942887022562,1200,39.41666666666667
+LEAF,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8367288114748087,1200,39.5
+LEAF,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8369614581518571,1200,39.41666666666667
+LEAF,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8413360538475043,1200,38.66666666666667
+LEAF,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8379855826373102,1200,39.41666666666667
+LEAF,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8406564625976044,1200,38.58333333333333
+LEAF,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8370330920815889,1200,39.41666666666667
+LEAF,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8394956402775021,1200,38.99999999999999
+LEAF,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.16554494869988842,1200,47.083333333333336
+LEAF,2,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.1266084066798601,1200,46.916666666666664
+LEAF,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.13656183299037053,1200,46.916666666666664
+LEAF,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.13040167639020886,1200,46.833333333333336
+LEAF,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.12539083946128596,1200,46.916666666666664
+LEAF,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.11537001358713099,1200,46.91666666666667
+LEAF,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.12396178423964317,1200,46.916666666666664
+LEAF,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.11299494544658688,1200,46.75
+LEAF,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.13756774613941866,1200,46.833333333333336
+LEAF,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.12310753274610065,1200,47.0
+LEAF,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,1.3347951694564433,1200,42.5
+LEAF,2,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,1.3394079588494414,1200,42.66666666666667
+LEAF,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,1.358946668320524,1200,42.5
+LEAF,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,1.328788577161494,1200,42.58333333333333
+LEAF,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,1.3216924237301193,1200,42.5
+LEAF,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.4878528067255168,1200,42.58333333333333
+LEAF,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,1.420287284201006,1200,42.583333333333336
+LEAF,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,1.4053920034185028,1200,42.58333333333333
+LEAF,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,1.3436922719397153,1200,42.5
+LEAF,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,1.3517862840090478,1200,42.66666666666667
+LEAF,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8385220181633048,7620,55.39031973020737
+LEAF,0,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8446047489288148,7620,55.33790959352757
+LEAF,0,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8469020604689913,7620,55.27159638114695
+LEAF,0,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8447377341468346,7620,55.471954699482794
+LEAF,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.847421092755551,7620,55.430042803638315
+LEAF,0,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8474363880712374,7620,55.54913095643433
+LEAF,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.847343707418533,7620,55.32319584285877
+LEAF,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8468475179724636,7620,55.3257089352595
+LEAF,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8464678173522149,7620,55.26699580070367
+LEAF,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8458649399146863,7620,55.24520891093925
+LEAF,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.2745050273993798,7620,57.420614653760715
+LEAF,0,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.18074839102169474,7620,57.50401284109149
+LEAF,0,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.18328356443224406,7620,57.46974155682021
+LEAF,0,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.19193930456338248,7620,57.465992185093306
+LEAF,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.21227856967387096,7620,57.46613405321271
+LEAF,0,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.2170901897881186,7620,57.5600710151272
+LEAF,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.17639510453071272,7620,57.446576519610225
+LEAF,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.18141134050578434,7620,57.52205035912902
+LEAF,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.192163874524944,7620,57.48056406764272
+LEAF,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.1940316923174912,7620,57.47876031583896
+LEAF,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.6164243212813507,7620,43.57817744053698
+LEAF,0,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,2.701013738013828,7620,43.53778556025747
+LEAF,0,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,2.6886716340889234,7620,43.52767239003194
+LEAF,0,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.634283009200614,7620,43.587054331436356
+LEAF,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.6543706608215136,7620,43.5290505374775
+LEAF,0,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,2.6898685218010123,7620,43.68056568899266
+LEAF,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.6276004715319523,7620,43.59512054736774
+LEAF,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,2.6846197052743457,7620,43.61591436029639
+LEAF,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.635333685577168,7620,43.538636768973845
+LEAF,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.660666704429165,7620,43.62882435916144
+LEAF,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8437829729241931,7620,51.811534283444395
+LEAF,1,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8453428565151997,7620,51.58468716052985
+LEAF,1,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.847109552674907,7620,51.66946349530619
+LEAF,1,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8459333343499278,7620,51.70387664769688
+LEAF,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.848061680579877,7620,51.592854710832235
+LEAF,1,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8474368485986968,7620,51.69499975679751
+LEAF,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8476641719781296,7620,51.66334289929796
+LEAF,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8469269272211765,7620,51.589247207224744
+LEAF,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8472846796814704,7620,51.662106619971794
+LEAF,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8474947316683941,7620,51.6992760672536
+LEAF,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.2839604173080584,7620,58.0727823986251
+LEAF,1,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.18956660794909067,7620,58.06195988780259
+LEAF,1,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.19673671264646067,7620,58.01477860466625
+LEAF,1,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.2010163327177975,7620,57.937359145224306
+LEAF,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.22424807550285944,7620,58.00590171376688
+LEAF,1,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.2212144394557701,7620,58.01743356518637
+LEAF,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.18567864483524132,7620,58.03836924623441
+LEAF,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.18992412205787632,7620,58.025742983608154
+LEAF,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.20510734297737232,7620,58.0386529824732
+LEAF,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.2075849431705983,7620,58.03851111435382
+LEAF,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,1.9552096809419635,7620,47.85266387794477
+LEAF,1,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,1.9924855872508924,7620,48.01846717577054
+LEAF,1,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,1.9808059269806133,7620,47.97683901616486
+LEAF,1,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,1.9537361356464642,7620,47.94769525106604
+LEAF,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,1.9655408475192377,7620,47.901790781004266
+LEAF,1,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,1.9849173190599207,7620,47.98073025601116
+LEAF,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,1.951947332693446,7620,47.92718517437618
+LEAF,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,1.9798776532461266,7620,48.01680529208619
+LEAF,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,1.95947165399378,7620,47.87972015500106
+LEAF,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,1.9664290957663624,7620,47.89443390566987
+LEAF,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8499696812924727,7620,39.50119169220292
+LEAF,2,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8523443719397376,7620,39.78940691019343
+LEAF,2,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8533431931621545,7620,39.736672503526435
+LEAF,2,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8521623577160239,7620,39.83255508536408
+LEAF,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.8546221883013132,7620,39.677006825883225
+LEAF,2,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8540025539795155,7620,39.80620814890478
+LEAF,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8541789480839167,7620,39.810484459360865
+LEAF,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8542889267916456,7620,39.73833438721079
+LEAF,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8536781536147039,7620,39.79994568477714
+LEAF,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8539316203977586,7620,39.68754560046695
+LEAF,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.2893968079468072,7620,58.08522625938356
+LEAF,2,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.20860138912797643,7620,57.886712226599876
+LEAF,2,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.20355602761639904,7620,57.94803978792743
+LEAF,2,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.21584820619666048,7620,57.88699596283865
+LEAF,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.2518923006901165,7620,57.87949721938487
+LEAF,2,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.23109179202468969,7620,57.795004620847315
+LEAF,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.20644298079149445,7620,57.81456215444979
+LEAF,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.2150274035333338,7620,57.86867470856235
+LEAF,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.22698759311537112,7620,57.86520907307424
+LEAF,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.23850801772368935,7620,57.89753473742238
+LEAF,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.9383663560381748,7620,47.94384454496814
+LEAF,2,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,3.037046094914563,7620,47.87165393906967
+LEAF,2,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,3.0208435081824945,7620,47.932312693548646
+LEAF,2,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.9628968602001406,7620,47.76403683707054
+LEAF,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.9851547524998634,7620,47.763651766460754
+LEAF,2,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,3.01987375523074,7620,47.902601455972246
+LEAF,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.9569568796106958,7620,47.75244418502846
+LEAF,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,3.026888417233875,7620,47.906776432057335
+LEAF,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.961498723554431,7620,47.74466170533586
+LEAF,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.9990295800879347,7620,47.807752484718776
+LEAF,0,Workload,0,Decode mental workload states,011,2,0.830816707716932,240,58.88888888888889
+LEAF,0,Workload,1,Please decode mental workload states,011,2,0.8309430927014223,240,58.88888888888889
+LEAF,0,Workload,0,Decode mental workload states,111,2,0.11950022753939163,240,64.72222222222223
+LEAF,0,Workload,1,Please decode mental workload states,111,2,0.12211826662421643,240,64.44444444444444
+LEAF,0,Workload,0,Decode mental workload states,shuffled,2,0.41790988205511864,240,66.38888888888889
+LEAF,0,Workload,1,Please decode mental workload states,shuffled,2,0.417993958021162,240,66.38888888888889
+LEAF,1,Workload,0,Decode mental workload states,011,2,0.8437545513224287,240,64.16666666666666
+LEAF,1,Workload,1,Please decode mental workload states,011,2,0.8441301259694678,240,65.0
+LEAF,1,Workload,0,Decode mental workload states,111,2,0.14859627054107555,240,70.83333333333333
+LEAF,1,Workload,1,Please decode mental workload states,111,2,0.15475580179929557,240,70.83333333333333
+LEAF,1,Workload,0,Decode mental workload states,shuffled,2,0.36648976277015277,240,74.44444444444444
+LEAF,1,Workload,1,Please decode mental workload states,shuffled,2,0.3678855988646359,240,74.44444444444444
+LEAF,2,Workload,0,Decode mental workload states,011,2,0.8408678342649112,240,50.55555555555556
+LEAF,2,Workload,1,Please decode mental workload states,011,2,0.8409219986609731,240,50.55555555555556
+LEAF,2,Workload,0,Decode mental workload states,111,2,0.08397269886077524,240,67.22222222222223
+LEAF,2,Workload,1,Please decode mental workload states,111,2,0.08450210115001439,240,67.22222222222223
+LEAF,2,Workload,0,Decode mental workload states,shuffled,2,0.31504459969791526,240,74.16666666666667
+LEAF,2,Workload,1,Please decode mental workload states,shuffled,2,0.31533264608725,240,74.16666666666667
+LEAF,0,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8268499070050848,599,76.79045092838197
+LEAF,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8323991578839415,599,75.83259652225169
+LEAF,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8363466087590872,599,76.59888004715592
+LEAF,0,ADHD_AliMotie,0,Decode mental disorder,111,2,0.09213647391652983,599,70.99968260445715
+LEAF,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.08822514354255483,599,70.99968260445715
+LEAF,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.088864047619297,599,71.19125348568319
+LEAF,0,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,0.69842031623469,599,75.20687388061393
+LEAF,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,0.7099218219481017,599,75.20687388061393
+LEAF,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,0.7152467564005671,599,75.20687388061393
+LEAF,1,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8309549632217483,599,71.94223401119953
+LEAF,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8342514729781796,599,71.75066312997347
+LEAF,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8364580974537458,599,71.35051803486817
+LEAF,1,ADHD_AliMotie,0,Decode mental disorder,111,2,0.10265113959919903,599,73.64993538733592
+LEAF,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.098601249210125,599,73.64993538733592
+LEAF,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.09425598646335767,599,73.84150626856197
+LEAF,1,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,0.67485146088913,599,78.44657552880363
+LEAF,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,0.6918554263340352,599,78.63814641002969
+LEAF,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,0.6950829367710443,599,78.63814641002969
+LEAF,2,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8328369176261705,599,71.31254392527602
+LEAF,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8350561199372393,599,70.99004738262033
+LEAF,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8360409646022808,599,71.54775669364528
+LEAF,2,ADHD_AliMotie,0,Decode mental disorder,111,2,0.11548947686126801,599,71.85551701466821
+LEAF,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.10646722945025877,599,71.66394613344215
+LEAF,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.09934895095787005,599,72.04708789589426
+LEAF,2,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,0.9153971025480927,599,73.08995896529053
+LEAF,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,0.9443184538473429,599,73.08995896529053
+LEAF,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,0.9501730167739109,599,73.47310072774263
+CBraMod,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8322689632022059,1152,41.75347222222222
+CBraMod,0,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.832454872541577,1152,41.84027777777778
+CBraMod,0,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8324066914638774,1152,41.66666666666667
+CBraMod,0,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8324270933950537,1152,42.01388888888889
+CBraMod,0,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8323493120157824,1152,41.666666666666664
+CBraMod,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8323796995700383,1152,41.92708333333333
+CBraMod,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8323747883811441,1152,41.66666666666667
+CBraMod,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8324814373464285,1152,41.75347222222222
+CBraMod,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8323988511528421,1152,41.31944444444444
+CBraMod,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8325230380789146,1152,41.666666666666664
+CBraMod,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3689863023871192,1152,40.104166666666664
+CBraMod,0,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3683262816434433,1152,40.01736111111111
+CBraMod,0,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.3699329416318775,1152,40.01736111111111
+CBraMod,0,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.3691087707110443,1152,40.104166666666664
+CBraMod,0,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.36417076907577095,1152,40.01736111111111
+CBraMod,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.3764985162169743,1152,40.19097222222222
+CBraMod,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.3685202648597661,1152,40.01736111111111
+CBraMod,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3681481379868131,1152,40.01736111111111
+CBraMod,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.3724511948105921,1152,40.01736111111111
+CBraMod,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.36984400109433174,1152,40.104166666666664
+CBraMod,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,6.948544329847955,1152,25.34722222222222
+CBraMod,0,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,6.952046807424882,1152,25.520833333333332
+CBraMod,0,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,6.978615782756665,1152,25.694444444444446
+CBraMod,0,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,6.917037485414055,1152,25.520833333333332
+CBraMod,0,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,6.909206924207612,1152,25.520833333333332
+CBraMod,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.106953080843303,1152,25.43402777777778
+CBraMod,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.065598454645352,1152,25.78125
+CBraMod,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.038203059658267,1152,25.868055555555557
+CBraMod,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,6.949551719728315,1152,25.520833333333332
+CBraMod,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,6.930313482930135,1152,25.694444444444443
+CBraMod,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8303005672801929,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8311160839218332,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8307824875483183,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8310584509841696,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8309842925506076,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8313808781673373,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8310538841336508,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8314621554557687,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8311045062343648,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8312798342856181,1152,25.0
+CBraMod,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.36536361700070086,1152,31.510416666666668
+CBraMod,1,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3650142849478594,1152,31.68402777777778
+CBraMod,1,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.36548616064060246,1152,31.770833333333336
+CBraMod,1,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.36356555237728033,1152,31.423611111111114
+CBraMod,1,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.35983319905007216,1152,31.510416666666668
+CBraMod,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.36747364623691203,1152,31.597222222222225
+CBraMod,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.36382355078666534,1152,31.510416666666675
+CBraMod,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3642907107459195,1152,31.597222222222225
+CBraMod,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.3689445099394763,1152,31.423611111111114
+CBraMod,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.3653768880250969,1152,31.423611111111114
+CBraMod,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,7.348947685078651,1152,27.864583333333336
+CBraMod,1,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,7.35935694754183,1152,27.77777777777778
+CBraMod,1,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,7.370550840721593,1152,27.77777777777778
+CBraMod,1,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,7.32648345253958,1152,27.77777777777778
+CBraMod,1,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,7.32115001059175,1152,27.864583333333336
+CBraMod,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.528324067224556,1152,27.77777777777778
+CBraMod,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.472186783310216,1152,27.690972222222225
+CBraMod,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.44974787340307,1152,27.690972222222225
+CBraMod,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,7.373900054114662,1152,27.864583333333336
+CBraMod,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,7.332895954677239,1152,27.77777777777778
+CBraMod,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8332608756189503,1152,30.12152777777778
+CBraMod,2,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8335560830995279,1152,30.208333333333336
+CBraMod,2,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8333648233193875,1152,30.208333333333336
+CBraMod,2,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8335008789445809,1152,30.12152777777778
+CBraMod,2,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8333158961890448,1152,30.12152777777778
+CBraMod,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8335430867648401,1152,30.12152777777778
+CBraMod,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8334534039039377,1152,29.947916666666664
+CBraMod,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8336553038833676,1152,30.03472222222222
+CBraMod,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8334835243907923,1152,30.12152777777778
+CBraMod,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8335149097479255,1152,30.208333333333336
+CBraMod,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3768511132874277,1152,33.333333333333336
+CBraMod,2,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.37555235741068516,1152,33.072916666666664
+CBraMod,2,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.37683988643265665,1152,33.42013888888889
+CBraMod,2,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.37672224341906746,1152,33.33333333333333
+CBraMod,2,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.3709868577882932,1152,33.24652777777777
+CBraMod,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.38523974974570435,1152,33.072916666666664
+CBraMod,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.37552525813178333,1152,32.98611111111111
+CBraMod,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3770569425087571,1152,33.15972222222223
+CBraMod,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.381460828245449,1152,33.33333333333333
+CBraMod,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.37904746641496506,1152,33.333333333333336
+CBraMod,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,7.1210771512735676,1152,25.086805555555557
+CBraMod,2,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,7.126259637697273,1152,25.868055555555557
+CBraMod,2,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,7.144864266859754,1152,25.868055555555557
+CBraMod,2,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,7.093358786505802,1152,25.43402777777778
+CBraMod,2,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,7.086698579520445,1152,25.694444444444446
+CBraMod,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.28616041633287,1152,25.60763888888889
+CBraMod,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.237624356887742,1152,25.868055555555557
+CBraMod,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.217150443468176,1152,25.868055555555557
+CBraMod,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,7.129530558676187,1152,25.347222222222225
+CBraMod,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,7.100824167418697,1152,25.868055555555557
+CBraMod,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.8332859452334364,1200,34.916666666666664
+CBraMod,0,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8332786778348321,1200,34.833333333333336
+CBraMod,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8332950924895833,1200,34.833333333333336
+CBraMod,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8333600897318814,1200,34.91666666666667
+CBraMod,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8331523920221936,1200,35.083333333333336
+CBraMod,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8330819884063579,1200,34.66666666666667
+CBraMod,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8332913023076145,1200,34.916666666666664
+CBraMod,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8332784039689339,1200,35.0
+CBraMod,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8332213751876654,1200,34.916666666666664
+CBraMod,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8333225316322128,1200,35.0
+CBraMod,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.10210078613173985,1200,44.83333333333333
+CBraMod,0,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.09511462885156267,1200,44.83333333333333
+CBraMod,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.09469732520574353,1200,44.91666666666667
+CBraMod,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.09957724087686026,1200,44.83333333333333
+CBraMod,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.08976054066120225,1200,44.83333333333333
+CBraMod,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.09250366110992288,1200,44.91666666666667
+CBraMod,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.09383719728288287,1200,44.83333333333333
+CBraMod,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.0912537412259472,1200,44.91666666666667
+CBraMod,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.10557528950460644,1200,44.83333333333333
+CBraMod,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.09632692791280928,1200,44.75
+CBraMod,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,1.1768771922876573,1200,41.5
+CBraMod,0,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,1.1614973723811335,1200,41.5
+CBraMod,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,1.1796122067436963,1200,41.583333333333336
+CBraMod,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,1.1585128444236352,1200,41.416666666666664
+CBraMod,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,1.152443924673432,1200,41.25
+CBraMod,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.249845503424768,1200,41.416666666666664
+CBraMod,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,1.2174005351957817,1200,41.5
+CBraMod,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,1.1984897930814054,1200,41.416666666666664
+CBraMod,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,1.1635561473847058,1200,41.333333333333336
+CBraMod,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,1.1578706653629371,1200,41.583333333333336
+CBraMod,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.831838502942945,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8321839523748945,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8320489399179273,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8322079564770769,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8321517468784801,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8324220820067008,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8322715482104289,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8324363312787176,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8322648001153224,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8324086699526286,1200,36.083333333333336
+CBraMod,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.08843536158540732,1200,48.75
+CBraMod,1,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.0865751248934487,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.08504875499638927,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.08460850146986014,1200,48.75
+CBraMod,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.08188819180119648,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.08407248166206481,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.08370188701433644,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.08246079881118125,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.09395507172032369,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.08712176315370145,1200,48.666666666666664
+CBraMod,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,1.0323446377963852,1200,43.75
+CBraMod,1,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,1.0221396000472525,1200,43.58333333333333
+CBraMod,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,1.0402593723949036,1200,43.83333333333333
+CBraMod,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,1.0138420632052696,1200,43.75
+CBraMod,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,1.008889005561156,1200,43.916666666666664
+CBraMod,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.108407422550161,1200,43.83333333333333
+CBraMod,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,1.0737495651715,1200,43.66666666666667
+CBraMod,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,1.0558012715788632,1200,43.66666666666667
+CBraMod,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,1.0207017512919032,1200,43.83333333333333
+CBraMod,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,1.0194387268856768,1200,43.66666666666667
+CBraMod,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.8347854358250083,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8348329384033488,1200,35.083333333333336
+CBraMod,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8348088901178036,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8348482958066468,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8347582638940291,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8347422342293864,1200,35.0
+CBraMod,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8348036721321659,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8348550523884507,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.834816783805061,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8348325160882868,1200,35.25
+CBraMod,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.08863428109856224,1200,45.083333333333336
+CBraMod,2,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.08684618430266694,1200,45.083333333333336
+CBraMod,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.08596533940379358,1200,45.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.08733183372197334,1200,45.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.0824639095720161,1200,45.083333333333336
+CBraMod,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.08653072635150412,1200,44.916666666666664
+CBraMod,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.08462606871014401,1200,45.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.08386216299391008,1200,45.24999999999999
+CBraMod,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.09199353771398588,1200,45.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.08811638347751627,1200,45.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,0.8504890283960415,1200,42.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,0.8387838646039657,1200,42.16666666666667
+CBraMod,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,0.8523390864975241,1200,42.083333333333336
+CBraMod,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,0.836869906386479,1200,41.916666666666664
+CBraMod,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,0.8332934782281303,1200,42.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,0.902206199734545,1200,41.91666666666667
+CBraMod,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,0.8786877159220134,1200,42.16666666666667
+CBraMod,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,0.8645958460767336,1200,42.0
+CBraMod,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,0.8409856929674957,1200,42.166666666666664
+CBraMod,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,0.8372212398109756,1200,41.91666666666667
+CBraMod,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8330406701875676,7620,34.466089466089464
+CBraMod,0,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8331136516896205,7620,34.518398268398265
+CBraMod,0,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8332376112495036,7620,34.48593073593074
+CBraMod,0,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8331670403063866,7620,34.435425685425685
+CBraMod,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.833256163070662,7620,34.45526695526696
+CBraMod,0,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8332719497474131,7620,34.48051948051948
+CBraMod,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8333327291946097,7620,34.41197691197691
+CBraMod,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8332428401008642,7620,34.46789321789321
+CBraMod,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8332576481942949,7620,34.4498556998557
+CBraMod,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8333226049279879,7620,34.39574314574315
+CBraMod,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.2378226952979935,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.20662236568088235,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.20644226492215292,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.21462483655612982,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.21027859443418162,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.20597147428212426,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.20627690195332601,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.20454237885570695,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.21046350475497366,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.20978539894596607,7620,33.46097410704152
+CBraMod,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.5666188516375645,7620,34.4423366895277
+CBraMod,0,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,2.629904199157115,7620,34.46910923034518
+CBraMod,0,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,2.60996941205465,7620,34.45648296771892
+CBraMod,0,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.5597103510552563,7620,34.443856705092664
+CBraMod,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.5753481353499423,7620,34.443856705092664
+CBraMod,0,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,2.6120327475887835,7620,34.46910923034518
+CBraMod,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.55450572506601,7620,34.444140441331456
+CBraMod,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,2.613065078121925,7620,34.45662483583832
+CBraMod,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.560306154133789,7620,34.419171652317715
+CBraMod,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.5885286388569404,7620,34.443998573212056
+CBraMod,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8311660752144586,7620,34.06133972145207
+CBraMod,1,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8320909378833522,7620,34.14972355983591
+CBraMod,1,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8324127649647372,7620,34.06133972145207
+CBraMod,1,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8322030438346273,7620,33.97670525479514
+CBraMod,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.8324100914337721,7620,34.06133972145207
+CBraMod,1,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8324392328123021,7620,34.0901997503121
+CBraMod,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8324194227209131,7620,34.06133972145207
+CBraMod,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8323922189891312,7620,34.10448789662273
+CBraMod,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8321990070716768,7620,34.09200350211586
+CBraMod,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8322275511989669,7620,34.06133972145207
+CBraMod,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.20091115000706158,7620,36.080913468553916
+CBraMod,1,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.18191235133771186,7620,36.08229161599948
+CBraMod,1,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.18162602805736153,7620,36.06814533780826
+CBraMod,1,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.18754363829965304,7620,36.05219530781329
+CBraMod,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.18416959253904777,7620,36.06994908961201
+CBraMod,1,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.18189552075440105,7620,36.07203657765456
+CBraMod,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.17883193566963276,7620,36.078684112391976
+CBraMod,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.17944425212171122,7620,36.094917878625736
+CBraMod,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.17922015883835538,7620,36.09700536666829
+CBraMod,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.18002198833778116,7620,36.08243348411887
+CBraMod,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.549509460866732,7620,38.37019877750215
+CBraMod,1,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,2.5944987051226285,7620,38.41348882079219
+CBraMod,1,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,2.575623101714866,7620,38.3757519010328
+CBraMod,1,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.5295064038369546,7620,38.33065810593901
+CBraMod,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.548635103703662,7620,38.384770660051565
+CBraMod,1,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,2.58213134522433,7620,38.3758937691522
+CBraMod,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.5211677497684897,7620,38.36673314201404
+CBraMod,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,2.5767144290029673,7620,38.3758937691522
+CBraMod,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.5317855021075175,7620,38.40627381357718
+CBraMod,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.5564002665066967,7620,38.379501272759704
+CBraMod,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8343760818424112,7620,33.63830925628679
+CBraMod,2,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8345760403755212,7620,33.613056731034256
+CBraMod,2,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8344959625879573,7620,33.63650550448303
+CBraMod,2,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8343964264619643,7620,33.67438429236182
+CBraMod,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.8344202305109772,7620,33.64913176710929
+CBraMod,2,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8343960177794112,7620,33.68881430679183
+CBraMod,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8346414008657029,7620,33.62387924185677
+CBraMod,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8344661732892078,7620,33.58780420578174
+CBraMod,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8346577767699564,7620,33.63830925628679
+CBraMod,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8345426510110309,7620,33.611252979230514
+CBraMod,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.17313339023044957,7620,39.0904632196767
+CBraMod,2,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.16786351357490273,7620,39.06492695818539
+CBraMod,2,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.16732346600291284,7620,39.077978825169836
+CBraMod,2,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.17212069051485634,7620,39.10252200982538
+CBraMod,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.1636414247830869,7620,39.02609562721922
+CBraMod,2,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.1599920331229803,7620,39.0530100361561
+CBraMod,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.16847142285720396,7620,39.090179483437915
+CBraMod,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.16555854298499154,7620,39.065210694424174
+CBraMod,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.16773633174447358,7620,39.09032135155731
+CBraMod,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.16521477389922584,7620,39.077978825169836
+CBraMod,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.403186218710737,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,2.426594042512589,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,2.4098784837962612,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.383396005838184,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.3980853813156306,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,2.41862233747429,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.3828519172855764,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,2.4100787733188214,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.3931947980854438,7620,33.36024774227022
+CBraMod,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.3958497969121715,7620,33.36024774227022
+CBraMod,0,Workload,0,Decode mental workload states,011,2,0.8333097110361714,240,73.61111111111111
+CBraMod,0,Workload,1,Please decode mental workload states,011,2,0.833298788672616,240,72.50000000000001
+CBraMod,0,Workload,0,Decode mental workload states,111,2,0.10094821722261964,240,70.55555555555556
+CBraMod,0,Workload,1,Please decode mental workload states,111,2,0.1033160162156801,240,71.38888888888889
+CBraMod,0,Workload,0,Decode mental workload states,shuffled,2,0.4082103358878251,240,76.66666666666666
+CBraMod,0,Workload,1,Please decode mental workload states,shuffled,2,0.4081962541208993,240,79.16666666666667
+CBraMod,1,Workload,0,Decode mental workload states,011,2,0.8351347821893597,240,50.0
+CBraMod,1,Workload,1,Please decode mental workload states,011,2,0.8351238555916651,240,50.0
+CBraMod,1,Workload,0,Decode mental workload states,111,2,0.08219467467593303,240,71.38888888888889
+CBraMod,1,Workload,1,Please decode mental workload states,111,2,0.0832382370761694,240,71.1111111111111
+CBraMod,1,Workload,0,Decode mental workload states,shuffled,2,0.36407952857022197,240,76.11111111111111
+CBraMod,1,Workload,1,Please decode mental workload states,shuffled,2,0.3634661487766467,240,76.11111111111111
+CBraMod,2,Workload,0,Decode mental workload states,011,2,0.8318889898681647,240,50.27777777777778
+CBraMod,2,Workload,1,Please decode mental workload states,011,2,0.8319004656191709,240,50.0
+CBraMod,2,Workload,0,Decode mental workload states,111,2,0.0876316888361919,240,54.166666666666664
+CBraMod,2,Workload,1,Please decode mental workload states,111,2,0.0893293387548947,240,54.166666666666664
+CBraMod,2,Workload,0,Decode mental workload states,shuffled,2,0.37166480900040333,240,52.5
+CBraMod,2,Workload,1,Please decode mental workload states,shuffled,2,0.370943025512365,240,53.333333333333336
+CBraMod,0,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8342270328651591,599,54.95930535718334
+CBraMod,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8341276470776626,599,54.81137636310049
+CBraMod,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8339987279800889,599,54.95930535718334
+CBraMod,0,ADHD_AliMotie,0,Decode mental disorder,111,2,0.07958432949183192,599,73.53317916978395
+CBraMod,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.08013957587429076,599,73.3852501757011
+CBraMod,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.07856151034736734,599,73.3852501757011
+CBraMod,0,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,0.6798530018778481,599,73.82450293590878
+CBraMod,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,0.6859912833974491,599,74.12036092407446
+CBraMod,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,0.6847233499744058,599,74.12036092407446
+CBraMod,1,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8343076371968812,599,50.0
+CBraMod,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8352245007594112,599,50.0
+CBraMod,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8357070248675047,599,50.0
+CBraMod,1,ADHD_AliMotie,0,Decode mental disorder,111,2,0.18683119969248912,599,67.72767462422635
+CBraMod,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.16871340153717335,599,67.59674896279671
+CBraMod,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.15336802685214454,599,67.34453286177424
+CBraMod,1,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,1.1220242063806365,599,62.4362375025505
+CBraMod,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,1.1614177432716437,599,63.02795347888186
+CBraMod,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,1.1799016964695561,599,62.627808383776554
+CBraMod,2,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8339981762726831,599,50.0
+CBraMod,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8339706929506084,599,50.0
+CBraMod,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8339847989419571,599,50.0
+CBraMod,2,ADHD_AliMotie,0,Decode mental disorder,111,2,0.07881169001869191,599,73.18404407263823
+CBraMod,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.08087008535147025,599,73.0361150785554
+CBraMod,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.08032251775672991,599,73.18404407263823
+CBraMod,2,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,0.6740499513806599,599,70.20449341404249
+CBraMod,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,0.6795759014990976,599,70.01292253281643
+CBraMod,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,0.6781658634798724,599,69.82135165159038
+REVE-base,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8329582361511723,1152,39.58333333333333
+REVE-base,0,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8337194323146333,1152,39.93055555555556
+REVE-base,0,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8333966695472385,1152,39.583333333333336
+REVE-base,0,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8336792270574014,1152,39.32291666666667
+REVE-base,0,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.833717316909936,1152,39.23611111111111
+REVE-base,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8342510873043335,1152,39.40972222222222
+REVE-base,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8337925900699618,1152,39.40972222222222
+REVE-base,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.834174423317733,1152,39.40972222222222
+REVE-base,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8338392798202805,1152,39.40972222222222
+REVE-base,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8340917906796609,1152,39.40972222222222
+REVE-base,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3574114371992682,1152,51.736111111111114
+REVE-base,0,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3533532684297994,1152,51.82291666666667
+REVE-base,0,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.3541345476621805,1152,51.47569444444444
+REVE-base,0,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.353923642413481,1152,51.82291666666667
+REVE-base,0,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.3512799844282065,1152,51.64930555555556
+REVE-base,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.35628862382058724,1152,51.99652777777778
+REVE-base,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.35374342144314863,1152,51.736111111111114
+REVE-base,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3538661195486843,1152,51.90972222222222
+REVE-base,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.35770822912173234,1152,51.90972222222222
+REVE-base,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.35557564440322686,1152,51.73611111111111
+REVE-base,0,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,7.287119382569732,1152,28.385416666666668
+REVE-base,0,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,7.286763074441464,1152,29.07986111111111
+REVE-base,0,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,7.29709226489187,1152,29.079861111111104
+REVE-base,0,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,7.256680285183257,1152,28.55902777777778
+REVE-base,0,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,7.247852653238512,1152,28.819444444444443
+REVE-base,0,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,7.4423464522934895,1152,29.079861111111104
+REVE-base,0,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,7.390872560428121,1152,29.07986111111111
+REVE-base,0,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,7.365190340479364,1152,29.25347222222222
+REVE-base,0,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,7.3051631134615675,1152,28.73263888888889
+REVE-base,0,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,7.25119735949256,1152,29.166666666666664
+REVE-base,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8371634677199242,1152,36.02430555555556
+REVE-base,1,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.837736782926149,1152,35.9375
+REVE-base,1,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.8375608985550688,1152,36.02430555555556
+REVE-base,1,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8376989782895953,1152,35.9375
+REVE-base,1,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8376168704917529,1152,35.9375
+REVE-base,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8381386495959853,1152,35.9375
+REVE-base,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.8378164688354647,1152,35.67708333333333
+REVE-base,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8380532517110247,1152,35.9375
+REVE-base,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.8377779704657501,1152,35.9375
+REVE-base,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8381228957842025,1152,36.111111111111114
+REVE-base,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3624166810685382,1152,47.22222222222222
+REVE-base,1,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.3591571973562234,1152,47.22222222222222
+REVE-base,1,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.36157122341566084,1152,47.22222222222222
+REVE-base,1,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.3613043589243644,1152,47.482638888888886
+REVE-base,1,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.3558929086704336,1152,47.30902777777778
+REVE-base,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.3660492108906474,1152,46.96180555555556
+REVE-base,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.36097673422125365,1152,47.82986111111111
+REVE-base,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3599730954505938,1152,46.96180555555556
+REVE-base,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.36523874398861367,1152,46.875
+REVE-base,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.3663305834927585,1152,47.48263888888889
+REVE-base,1,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,6.678228806694073,1152,25.78125
+REVE-base,1,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,6.712761922728147,1152,26.041666666666668
+REVE-base,1,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,6.711825798083808,1152,26.041666666666668
+REVE-base,1,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,6.679338522636636,1152,25.95486111111111
+REVE-base,1,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,6.67647079643439,1152,26.041666666666668
+REVE-base,1,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,6.867682491331665,1152,26.128472222222225
+REVE-base,1,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,6.811452953635945,1152,26.12847222222222
+REVE-base,1,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,6.800297110123585,1152,26.12847222222222
+REVE-base,1,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,6.730163116446806,1152,25.95486111111111
+REVE-base,1,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,6.69363274883199,1152,26.041666666666668
+REVE-base,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,011,4,0.8365740315162994,1152,39.583333333333336
+REVE-base,2,MI_BCIC_IV2a,1,Decode motor imagery,011,4,0.8364108897667925,1152,39.23611111111111
+REVE-base,2,MI_BCIC_IV2a,2,Please decode the motor imagery,011,4,0.836470850923386,1152,39.40972222222222
+REVE-base,2,MI_BCIC_IV2a,3,Classify the motor imagery task,011,4,0.8365342468680041,1152,39.0625
+REVE-base,2,MI_BCIC_IV2a,4,Identify the motor imagery class,011,4,0.8363880119175946,1152,39.322916666666664
+REVE-base,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,011,4,0.8362233136110929,1152,38.88888888888889
+REVE-base,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,011,4,0.836444643082667,1152,39.14930555555556
+REVE-base,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,011,4,0.8363606402899842,1152,39.14930555555556
+REVE-base,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,011,4,0.836487931378506,1152,39.14930555555555
+REVE-base,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,011,4,0.8364482945006373,1152,38.80208333333333
+REVE-base,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,111,4,0.3574612358193017,1152,46.701388888888886
+REVE-base,2,MI_BCIC_IV2a,1,Decode motor imagery,111,4,0.35023618069711815,1152,46.44097222222222
+REVE-base,2,MI_BCIC_IV2a,2,Please decode the motor imagery,111,4,0.35222007017181817,1152,46.52777777777778
+REVE-base,2,MI_BCIC_IV2a,3,Classify the motor imagery task,111,4,0.3522453598959511,1152,46.78819444444445
+REVE-base,2,MI_BCIC_IV2a,4,Identify the motor imagery class,111,4,0.3494092960061968,1152,46.61458333333333
+REVE-base,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,111,4,0.3495103169000068,1152,46.44097222222222
+REVE-base,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,111,4,0.35012231000555494,1152,46.875
+REVE-base,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,111,4,0.3462815901836863,1152,46.18055555555556
+REVE-base,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,111,4,0.35413631897384434,1152,46.44097222222222
+REVE-base,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,111,4,0.3502123680137907,1152,46.18055555555556
+REVE-base,2,MI_BCIC_IV2a,0,This is a motor imagery decoding task,shuffled,4,6.692691414724881,1152,30.46875
+REVE-base,2,MI_BCIC_IV2a,1,Decode motor imagery,shuffled,4,6.708785233969523,1152,30.64236111111111
+REVE-base,2,MI_BCIC_IV2a,2,Please decode the motor imagery,shuffled,4,6.70955244490575,1152,31.07638888888889
+REVE-base,2,MI_BCIC_IV2a,3,Classify the motor imagery task,shuffled,4,6.684275538336741,1152,30.295138888888886
+REVE-base,2,MI_BCIC_IV2a,4,Identify the motor imagery class,shuffled,4,6.677037618316323,1152,30.555555555555554
+REVE-base,2,MI_BCIC_IV2a,5,Predict the type of imagined movement,shuffled,4,6.858432253247421,1152,30.729166666666668
+REVE-base,2,MI_BCIC_IV2a,6,Determine which motor imagery action is performed,shuffled,4,6.80520501643781,1152,31.07638888888889
+REVE-base,2,MI_BCIC_IV2a,7,Infer the imagined motor action from the EEG,shuffled,4,6.794027467753054,1152,31.07638888888889
+REVE-base,2,MI_BCIC_IV2a,8,Which motor imagery category does this trial belong to,shuffled,4,6.739364089125854,1152,30.208333333333332
+REVE-base,2,MI_BCIC_IV2a,9,Analyze this EEG and classify the motor imagery,shuffled,4,6.679670147426145,1152,31.163194444444443
+REVE-base,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.831439743719755,1200,39.16666666666666
+REVE-base,0,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8321292311839031,1200,38.41666666666666
+REVE-base,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.831872826553519,1200,38.99999999999999
+REVE-base,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8321322558509182,1200,38.33333333333333
+REVE-base,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.832143035956341,1200,38.25
+REVE-base,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8325833645437385,1200,38.166666666666664
+REVE-base,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8322181530276348,1200,38.33333333333333
+REVE-base,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8325259063951677,1200,38.5
+REVE-base,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8321879467362869,1200,38.166666666666664
+REVE-base,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8324400744559148,1200,38.33333333333333
+REVE-base,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.10776094788458808,1200,50.5
+REVE-base,0,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.09504112946635501,1200,50.41666666666668
+REVE-base,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.09660429826310668,1200,50.74999999999999
+REVE-base,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.09651117603422608,1200,49.91666666666667
+REVE-base,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.09325704530862583,1200,50.083333333333336
+REVE-base,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.08493248277785792,1200,50.0
+REVE-base,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.0930138057174175,1200,50.0
+REVE-base,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.08861015566237361,1200,50.083333333333336
+REVE-base,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.09993284428617089,1200,50.41666666666668
+REVE-base,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.0957833566145393,1200,50.0
+REVE-base,0,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,0.9361076906140173,1200,46.416666666666664
+REVE-base,0,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,0.9265319036166231,1200,46.5
+REVE-base,0,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,0.943443433676368,1200,46.416666666666664
+REVE-base,0,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,0.9204248117952143,1200,46.666666666666664
+REVE-base,0,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,0.9143484381734371,1200,46.5
+REVE-base,0,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.0128762186245452,1200,46.58333333333333
+REVE-base,0,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,0.9771211495024194,1200,46.5
+REVE-base,0,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,0.9636697881517429,1200,46.5
+REVE-base,0,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,0.9237311940298851,1200,46.333333333333336
+REVE-base,0,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,0.9240127807044755,1200,46.333333333333336
+REVE-base,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.8332556517243409,1200,33.666666666666664
+REVE-base,1,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8335126291050932,1200,33.583333333333336
+REVE-base,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.833455249206831,1200,33.666666666666664
+REVE-base,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8334628555523835,1200,33.666666666666664
+REVE-base,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.8333679332789679,1200,33.583333333333336
+REVE-base,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.833540112677431,1200,33.583333333333336
+REVE-base,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8335066671258556,1200,33.666666666666664
+REVE-base,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.833507492696865,1200,33.583333333333336
+REVE-base,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8334429589882314,1200,33.583333333333336
+REVE-base,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8335731979520326,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.1034511073701192,1200,37.916666666666664
+REVE-base,1,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.09618207952317608,1200,37.99999999999999
+REVE-base,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.09806194029319563,1200,38.083333333333336
+REVE-base,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.0974137572833053,1200,38.41666666666667
+REVE-base,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.09082983242856885,1200,38.25
+REVE-base,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.09326390327100013,1200,38.33333333333333
+REVE-base,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.09568579547476645,1200,38.5
+REVE-base,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.09132119309014848,1200,38.33333333333333
+REVE-base,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.10159875620887437,1200,38.41666666666667
+REVE-base,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.10024617273518617,1200,38.58333333333333
+REVE-base,1,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,0.8720225121601488,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,0.8619364315181185,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,0.8770631288386853,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,0.8584018640189598,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,0.8526766274000996,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,0.9354462813876466,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,0.9070852630026399,1200,33.666666666666664
+REVE-base,1,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,0.8912938809914293,1200,33.75
+REVE-base,1,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,0.8617956335559701,1200,33.666666666666664
+REVE-base,1,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,0.8631055100815915,1200,33.75
+REVE-base,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,011,3,0.832245092304959,1200,33.666666666666664
+REVE-base,2,MI_BCIC_Upperlimb,1,Decode motor imagery,011,3,0.8323370198985538,1200,34.08333333333333
+REVE-base,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,011,3,0.8321376493279171,1200,34.08333333333333
+REVE-base,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,011,3,0.8324983812768972,1200,34.333333333333336
+REVE-base,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,011,3,0.832417131605736,1200,34.166666666666664
+REVE-base,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,011,3,0.8323168419150281,1200,34.416666666666664
+REVE-base,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,011,3,0.8324229092770193,1200,34.416666666666664
+REVE-base,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,011,3,0.8323792967718787,1200,34.416666666666664
+REVE-base,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,011,3,0.8326306214722662,1200,34.333333333333336
+REVE-base,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,011,3,0.8324058888776834,1200,34.16666666666667
+REVE-base,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,111,3,0.1268128993549152,1200,36.083333333333336
+REVE-base,2,MI_BCIC_Upperlimb,1,Decode motor imagery,111,3,0.10894763544175788,1200,36.166666666666664
+REVE-base,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,111,3,0.10771374444938157,1200,36.25
+REVE-base,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,111,3,0.11383345354260808,1200,36.25000000000001
+REVE-base,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,111,3,0.10341635399763516,1200,36.25000000000001
+REVE-base,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,111,3,0.09761918607918348,1200,36.25000000000001
+REVE-base,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,111,3,0.11096728694878992,1200,36.25000000000001
+REVE-base,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,111,3,0.10271039618734197,1200,36.16666666666667
+REVE-base,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,111,3,0.12796693602412954,1200,36.25000000000001
+REVE-base,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,111,3,0.11396561385204533,1200,36.25000000000001
+REVE-base,2,MI_BCIC_Upperlimb,0,This is a motor imagery decoding task,shuffled,3,1.7663393583003495,1200,35.25
+REVE-base,2,MI_BCIC_Upperlimb,1,Decode motor imagery,shuffled,3,1.752398285558504,1200,35.25
+REVE-base,2,MI_BCIC_Upperlimb,2,Please decode the motor imagery,shuffled,3,1.7830854197789063,1200,35.25
+REVE-base,2,MI_BCIC_Upperlimb,3,Classify the motor imagery task,shuffled,3,1.7373592632890633,1200,35.25
+REVE-base,2,MI_BCIC_Upperlimb,4,Identify the motor imagery class,shuffled,3,1.7252549845851206,1200,34.99999999999999
+REVE-base,2,MI_BCIC_Upperlimb,5,Predict the type of imagined movement,shuffled,3,1.922421889143856,1200,35.5
+REVE-base,2,MI_BCIC_Upperlimb,6,Determine which motor imagery action is performed,shuffled,3,1.846142072571677,1200,35.25
+REVE-base,2,MI_BCIC_Upperlimb,7,Infer the imagined motor action from the EEG,shuffled,3,1.8244830807785977,1200,35.166666666666664
+REVE-base,2,MI_BCIC_Upperlimb,8,Which motor imagery category does this trial belong to,shuffled,3,1.7466180219897136,1200,35.083333333333336
+REVE-base,2,MI_BCIC_Upperlimb,9,Analyze this EEG and classify the motor imagery,shuffled,3,1.7532215320844948,1200,35.25
+REVE-base,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8333286434398701,7620,48.68224783955121
+REVE-base,0,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8335761460582622,7620,48.55308705027807
+REVE-base,0,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8335819227418767,7620,48.424878804092295
+REVE-base,0,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8335211630311662,7620,48.23035734552588
+REVE-base,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.8335191261832412,7620,48.64337597483665
+REVE-base,0,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8335226774907564,7620,48.17500851208716
+REVE-base,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8335404449566707,7620,48.35244499570343
+REVE-base,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8335436769230579,7620,48.33663683382785
+REVE-base,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8335282630974602,7620,48.464703211894225
+REVE-base,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8334957870439345,7620,48.483551404899714
+REVE-base,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.15716757088983718,7620,59.1762123644146
+REVE-base,0,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.1523047618966926,7620,59.13999546022018
+REVE-base,0,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.15358269040144493,7620,59.14621739059941
+REVE-base,0,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.15939116735374023,7620,59.125383043922376
+REVE-base,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.1522515290676594,7620,59.304907015581165
+REVE-base,0,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.15281822276471166,7620,59.261191367932945
+REVE-base,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.151660382023863,7620,59.08057298506737
+REVE-base,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.1533192158254384,7620,59.17617183066621
+REVE-base,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.15241481064625342,7620,59.23640498078701
+REVE-base,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.1509854408729493,7620,59.07226356664559
+REVE-base,0,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.3941080939658708,7620,52.373169901259786
+REVE-base,0,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,2.43432694711336,7620,52.304951602704406
+REVE-base,0,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,2.411270616445274,7620,52.18101966697473
+REVE-base,0,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.3604953653084446,7620,52.31088979684485
+REVE-base,0,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.3705720109981283,7620,52.28839356648346
+REVE-base,0,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,2.424017860573379,7620,52.21632456183018
+REVE-base,0,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.32647156391941,7620,52.34597175608412
+REVE-base,0,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,2.4123171284451597,7620,52.114746988342496
+REVE-base,0,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.344337690100048,7620,52.217196037420756
+REVE-base,0,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.3881893517693054,7620,52.29341975128491
+REVE-base,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8352172020604995,7620,50.2580175754333
+REVE-base,1,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8351363479854751,7620,50.277190038426
+REVE-base,1,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8351083894541279,7620,50.35223827358659
+REVE-base,1,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8350632391640911,7620,50.56968156687258
+REVE-base,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.8350863640423203,7620,50.21373445530749
+REVE-base,1,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8350881837317378,7620,50.585064124389966
+REVE-base,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8350849584397054,7620,50.1907112862169
+REVE-base,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8350730890429796,7620,50.439811437002454
+REVE-base,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8351148846317655,7620,50.12895812053115
+REVE-base,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8351315116038457,7620,50.27344066669909
+REVE-base,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.16230907674402337,7620,63.352404461955025
+REVE-base,1,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.15417764803385084,7620,63.470215801676474
+REVE-base,1,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.15343936158057744,7620,63.473012630316006
+REVE-base,1,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.16144496842094497,7620,63.38501386254195
+REVE-base,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.15406890892074807,7620,63.5143570536829
+REVE-base,1,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.1514530123384686,7620,63.478910290708036
+REVE-base,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.15325578610271273,7620,63.50491269030595
+REVE-base,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.1542116688307207,7620,63.458116477779406
+REVE-base,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.1551460458000344,7620,63.429580718906564
+REVE-base,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.15366011106315683,7620,63.38458825818377
+REVE-base,1,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,1.7337220225411591,7620,46.60282601293837
+REVE-base,1,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,1.7537452055007456,7620,46.60448789662273
+REVE-base,1,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,1.738549588913837,7620,46.698566726656615
+REVE-base,1,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,1.718652879936595,7620,46.80261685879663
+REVE-base,1,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,1.7237538127545655,7620,46.72106295701801
+REVE-base,1,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,1.7491790644488396,7620,46.65499294712778
+REVE-base,1,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,1.7034246058505929,7620,46.9236100977674
+REVE-base,1,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,1.7380578773691007,7620,46.61350665564149
+REVE-base,1,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,1.7149429880142122,7620,46.729372375439794
+REVE-base,1,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,1.7254890921539052,7620,46.720880555150224
+REVE-base,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,011,3,0.8339101517531535,7620,39.56247871978209
+REVE-base,2,EMO_SEED_3_seg4,1,Decode emotional states,011,3,0.8337528754056192,7620,39.643505682831524
+REVE-base,2,EMO_SEED_3_seg4,2,Please decode the emotional states,011,3,0.8337643967237397,7620,39.64488383027709
+REVE-base,2,EMO_SEED_3_seg4,3,Identify the emotional state,011,3,0.8337089510666007,7620,39.65793569726154
+REVE-base,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,011,3,0.8337553731931089,7620,39.85440277575109
+REVE-base,2,EMO_SEED_3_seg4,5,Predict the emotion category,011,3,0.8337155769647459,7620,39.57149747880085
+REVE-base,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,011,3,0.8337027157160986,7620,39.795730174943664
+REVE-base,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,011,3,0.8337172446492799,7620,39.6705619598878
+REVE-base,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,011,3,0.8337740965047346,7620,39.80294518215866
+REVE-base,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,011,3,0.8337666522290025,7620,39.62366441299026
+REVE-base,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,111,3,0.16612477309298015,7620,57.67362631126676
+REVE-base,2,EMO_SEED_3_seg4,1,Decode emotional states,111,3,0.15517031793582528,7620,57.585384341002325
+REVE-base,2,EMO_SEED_3_seg4,2,Please decode the emotional states,111,3,0.15588248063036017,7620,57.60023995979052
+REVE-base,2,EMO_SEED_3_seg4,3,Identify the emotional state,111,3,0.16131242808011167,7620,57.4735517291697
+REVE-base,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,111,3,0.15529455774260562,7620,57.475497349092855
+REVE-base,2,EMO_SEED_3_seg4,5,Predict the emotion category,111,3,0.15440670567946732,7620,57.33798660764954
+REVE-base,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,111,3,0.15337187763352753,7620,57.53502115861666
+REVE-base,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,111,3,0.1538334652804746,7620,57.44829920391717
+REVE-base,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,111,3,0.15609589689941492,7620,57.65155568526355
+REVE-base,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,111,3,0.15432090843614452,7620,57.67376817938615
+REVE-base,2,EMO_SEED_3_seg4,0,This is an emotion recognition task,shuffled,3,2.1690231843329957,7620,45.13145094605769
+REVE-base,2,EMO_SEED_3_seg4,1,Decode emotional states,shuffled,3,2.203040449927297,7620,45.15157595213775
+REVE-base,2,EMO_SEED_3_seg4,2,Please decode the emotional states,shuffled,3,2.1834822711328994,7620,45.066515881122626
+REVE-base,2,EMO_SEED_3_seg4,3,Identify the emotional state,shuffled,3,2.143885663202547,7620,45.109096583815685
+REVE-base,2,EMO_SEED_3_seg4,4,Classify the emotion represented in the signal,shuffled,3,2.1527418643467824,7620,45.12989039674433
+REVE-base,2,EMO_SEED_3_seg4,5,Predict the emotion category,shuffled,3,2.1945500936376416,7620,45.123992736352285
+REVE-base,2,EMO_SEED_3_seg4,6,Determine the emotional condition from this EEG,shuffled,3,2.1195759317219034,7620,45.333957553058674
+REVE-base,2,EMO_SEED_3_seg4,7,Infer the participant emotional state,shuffled,3,2.1832385125335088,7620,45.180476514746175
+REVE-base,2,EMO_SEED_3_seg4,8,What emotion does this EEG signal reflect,shuffled,3,2.136054877698838,7620,45.21282244596851
+REVE-base,2,EMO_SEED_3_seg4,9,Analyze the EEG and classify the emotion,shuffled,3,2.162036675119443,7620,45.1754503299447
+REVE-base,0,Workload,0,Decode mental workload states,011,2,0.8407982468627502,240,58.88888888888889
+REVE-base,0,Workload,1,Please decode mental workload states,011,2,0.8409338653594042,240,58.05555555555555
+REVE-base,0,Workload,0,Decode mental workload states,111,2,0.0839833342251984,240,63.05555555555556
+REVE-base,0,Workload,1,Please decode mental workload states,111,2,0.08902149963029268,240,63.05555555555556
+REVE-base,0,Workload,0,Decode mental workload states,shuffled,2,0.699959969885173,240,69.44444444444444
+REVE-base,0,Workload,1,Please decode mental workload states,shuffled,2,0.7009281388688564,240,69.16666666666667
+REVE-base,1,Workload,0,Decode mental workload states,011,2,0.8340114710977857,240,56.94444444444444
+REVE-base,1,Workload,1,Please decode mental workload states,011,2,0.8340490469448523,240,56.94444444444444
+REVE-base,1,Workload,0,Decode mental workload states,111,2,0.07561190355147115,240,71.94444444444444
+REVE-base,1,Workload,1,Please decode mental workload states,111,2,0.07805333791288493,240,72.22222222222223
+REVE-base,1,Workload,0,Decode mental workload states,shuffled,2,0.3962288965901375,240,68.05555555555556
+REVE-base,1,Workload,1,Please decode mental workload states,shuffled,2,0.395317291049022,240,68.05555555555556
+REVE-base,2,Workload,0,Decode mental workload states,011,2,0.833771362937731,240,57.77777777777777
+REVE-base,2,Workload,1,Please decode mental workload states,011,2,0.833836497336503,240,57.49999999999999
+REVE-base,2,Workload,0,Decode mental workload states,111,2,0.07580667457350675,240,61.111111111111114
+REVE-base,2,Workload,1,Please decode mental workload states,111,2,0.0799943432585056,240,61.111111111111114
+REVE-base,2,Workload,0,Decode mental workload states,shuffled,2,0.5732888341730004,240,71.38888888888889
+REVE-base,2,Workload,1,Please decode mental workload states,shuffled,2,0.5730074136902475,240,71.38888888888889
+REVE-base,0,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8393012181771692,599,57.255888820875555
+REVE-base,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8394523382824634,599,56.51624385046136
+REVE-base,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.839714180030279,599,56.264027749438895
+REVE-base,0,ADHD_AliMotie,0,Decode mental disorder,111,2,0.08171673809481171,599,65.44299349339138
+REVE-base,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.08995326233510345,599,65.44299349339138
+REVE-base,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.09173006175676612,599,64.70334852297717
+REVE-base,0,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,1.2576356165388138,599,69.6360153256705
+REVE-base,0,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,1.2652402606360578,599,69.78394431975335
+REVE-base,0,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,1.2646653984348422,599,69.6360153256705
+REVE-base,1,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8346621541465031,599,61.05840077988619
+REVE-base,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8345818602689036,599,60.91047178580335
+REVE-base,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8344694381019279,599,60.510326690698044
+REVE-base,1,ADHD_AliMotie,0,Decode mental disorder,111,2,0.07834974708190587,599,69.65528576934412
+REVE-base,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.08093548293175556,599,69.5509986624045
+REVE-base,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.0826598434296524,599,69.5509986624045
+REVE-base,1,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,0.8026635343625395,599,72.50504432202045
+REVE-base,1,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,0.8036833258121394,599,72.84454419732934
+REVE-base,1,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,0.8006509551504677,599,72.50504432202045
+REVE-base,2,ADHD_AliMotie,0,Decode mental disorder,011,2,0.8333295882533557,599,63.869051667460155
+REVE-base,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,011,2,0.8331633964798991,599,64.90455462604004
+REVE-base,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,011,2,0.8331150355088562,599,63.704119340724105
+REVE-base,2,ADHD_AliMotie,0,Decode mental disorder,111,2,0.08305965179742358,599,75.73737785939377
+REVE-base,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,111,2,0.08325944747998859,599,75.4415198712281
+REVE-base,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,111,2,0.08486382131816247,599,75.33723276428847
+REVE-base,2,ADHD_AliMotie,0,Decode mental disorder,shuffled,2,1.1595116907611616,599,72.44893332426489
+REVE-base,2,ADHD_AliMotie,1,Decode ADHD vs Healthy,shuffled,2,1.170563366127209,599,71.20485615180576
+REVE-base,2,ADHD_AliMotie,2,Please decode ADHD vs Healthy,shuffled,2,1.1676476291593283,599,70.76106916955723
