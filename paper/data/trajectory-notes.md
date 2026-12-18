@@ -16,7 +16,7 @@ The file locked-trajectories.csv contains results for each seed and stage. The f
 
 ## Figure 3 supplement
 
-The figure adds WUDI and JNSP to the comparison with GAST-Mean, Task Arithmetic, TIES, DARE-TIES, TSV-Global and Joint. For each new method, stage 0 is the original source. Stages 1–4 are direct evaluations on the same test rows using only the specialists that have arrived by each stage. Stage 5 uses the previously recorded endpoint. The [evaluation protocol](../../worktrees/clean-gast-dual15/experiments/baselines15/STAGES.md) documents the order and reproduction commands.
+The figure adds WUDI and JNSP to the comparison with GAST-Mean, Task Arithmetic, TIES, DARE-TIES, TSV-Global and Joint. For each new method, stage 0 is the original source. Stages 1–4 are direct evaluations on the same test rows using only the specialists that have arrived by each stage. Stage 5 uses the previously recorded endpoint. The [evaluation protocol](../../experiments/baselines15/STAGES.md) documents the order and reproduction commands.
 
 - [Main figure](../figures/results/fig3-continual-merging.pdf). Rows show ten-task mean, five-source mean and mean over all arrivals so far. The last row starts at stage 1 because the source has no arrivals. The evaluated task set for this row grows at each step.
 - [Supplement](../figures/results/fig3-transfer.pdf). Rows show the newest task alone, forward transfer and backward transfer. Joint sees all tasks during training and is excluded from both transfer panels. Its newest-task score is a reference.

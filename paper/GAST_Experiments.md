@@ -6,7 +6,7 @@
 
 The first five datasets define the source. The next five arrive in the listed order. Five additional motor datasets test out-of-distribution (OOD) performance.
 
-The [original release](../worktrees/clean-gast-dual15/experiments/gast_dual15/PROTOCOL.md) covers LEAF and CBraMod. The [extension](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/PROTOCOL.md) adds REVE-base, covariance sketches and routing. Use the final results at revision `9ce5278`. The subsequent WUDI, JNSP, participant and factorial studies reuse the same final partitions. Historical experiments had already evaluated these cohorts. None of these supplements constitutes an independent replication.
+The [original release](../experiments/gast_dual15/PROTOCOL.md) covers LEAF and CBraMod. The [extension](../experiments/icml_strengthen15/PROTOCOL.md) adds REVE-base, covariance sketches and routing. Use the final results at revision `9ce5278`. The subsequent WUDI, JNSP, participant and factorial studies reuse the same final partitions. Historical experiments had already evaluated these cohorts. None of these supplements constitutes an independent replication.
 
 | Role | Dataset | Classes | Final participants | Final trials |
 |---|---|---:|---:|---:|
@@ -30,7 +30,7 @@ These 15 native evaluations contain 49,194 trials per seed and backbone. Partici
 
 **Blind Left/Right.** Restrict the two source motor imagery datasets, IV-2a and all five OOD datasets to eligible hand trials. Use the same Motor instruction and ordered Left/Right options, remapping labels by name. The eight evaluations overlap the native datasets. They do not add eight independent cohorts.
 
-[Partition code](../worktrees/clean-gast-dual15/experiments/gast_dual15/data.py) · [Ordered row hashes](../worktrees/clean-gast-dual15/experiments/gast_dual15/split_sha256.json) · [Participant counts](../worktrees/clean-gast-dual15/experiments/gast_dual15/cohort_sha256.json) · [Class order and prompts](../worktrees/clean-gast-dual15/configs/tasks.yaml)
+[Partition code](../experiments/gast_dual15/data.py) · [Ordered row hashes](../experiments/gast_dual15/split_sha256.json) · [Participant counts](../experiments/gast_dual15/cohort_sha256.json) · [Class order and prompts](../configs/tasks.yaml)
 
 ## 2. Training and evaluation
 
@@ -61,9 +61,9 @@ Task Arithmetic, TIES, DARE-TIES and TSV-Global test whether direct parameter up
 | JNSP (EEG adaptation) | 48.28 ± 3.05 | 39.51 ± 0.51 | 53.31 ± 0.98 |
 | **GAST-Mean** | 54.77 ± 0.40 | 45.09 ± 0.63 | 59.05 ± 0.92 |
 
-**Implementation scope.** The [original protocol](../worktrees/clean-gast-dual15/experiments/gast_dual15/PROTOCOL.md) and its extension fix Task Arithmetic gains of 0.35 on LEAF and 0.30 on CBraMod and REVE-base. TIES retains the largest 50% by magnitude per tensor, resolves signs and uses gain 0.7. DARE-TIES first drops half the entries and doubles retained values. TSV-Global uses a per-expert rank budget and gain 1. These are the recorded benchmark settings. Their status as universal paper defaults has not been established.
+**Implementation scope.** The [original protocol](../experiments/gast_dual15/PROTOCOL.md) and its extension fix Task Arithmetic gains of 0.35 on LEAF and 0.30 on CBraMod and REVE-base. TIES retains the largest 50% by magnitude per tensor, resolves signs and uses gain 0.7. DARE-TIES first drops half the entries and doubles retained values. TSV-Global uses a per-expert rank budget and gain 1. These are the recorded benchmark settings. Their status as universal paper defaults has not been established.
 
-The [additional final protocol](../worktrees/clean-gast-dual15/experiments/baselines15/FINAL.md) fixes unit gain for both added methods. WUDI starts at the summed update and runs 300 Adam steps at 0.00001 using an analytic gradient on top projections and linear head weights. JNSP uses rank 16, a minimum matrix dimension of 64 and an SVD basis for the peer union. Both apply their operators to eligible shared classifier matrices because separate task-specific heads are unavailable. Other weights remain at source. Report these as EEG adaptations. Earlier development searches are excluded.
+The [additional final protocol](../experiments/baselines15/FINAL.md) fixes unit gain for both added methods. WUDI starts at the summed update and runs 300 Adam steps at 0.00001 using an analytic gradient on top projections and linear head weights. JNSP uses rank 16, a minimum matrix dimension of 64 and an SVD basis for the peer union. Both apply their operators to eligible shared classifier matrices because separate task-specific heads are unavailable. Other weights remain at source. Report these as EEG adaptations. Earlier development searches are excluded.
 
 [Original endpoint scores](data/locked-all-methods.csv) · [Additional endpoint scores](data/wudi-jnsp-final.csv) · [Per-task results](data/wudi-jnsp-per-task.csv)
 
@@ -95,7 +95,7 @@ For example, follow the Foot line in BCIC IV-2a. Its relative error falls from 0
 
 **Final EEG check.** On the same five arrival test sets we average balanced accuracy over alternate wordings within task, then over tasks, seeds and backbones. GAST-Mean reaches 55.33% with alternate instructions and 55.38% with the originals. Under the alternate instructions, the matched ablation scores 47.14% and the existing shuffled-correspondence control scores 51.44%. Both controls also change little with rewording. This post hoc test shows that the advantage of the semantic fit persists under the archived phrasings. The test uses known class names and the original EEG cohorts.
 
-[Responses and EEG scores](data/semantic-alignment.csv) · [Reproduction](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/README.md#language-alignment-under-alternate-instructions)
+[Responses and EEG scores](data/semantic-alignment.csv) · [Reproduction](../experiments/baselines15/factorial/README.md#language-alignment-under-alternate-instructions)
 
 ### Supplement — What do the three-class responses look like?
 
@@ -109,7 +109,7 @@ For example, follow the Foot line in BCIC IV-2a. Its relative error falls from 0
 
 ## 5. Figure 3 — Acquisition through the sequence
 
-Stage zero is the source. Stages 1–5 follow the arrival order in Section 1. At each stage, evaluate all ten tasks, the five source tasks and the arrivals incorporated so far. The first curve includes future tasks, while the third grows its evaluation set. For WUDI and JNSP, [stages 1–4](../worktrees/clean-gast-dual15/experiments/baselines15/STAGES.md) were directly evaluated. The endpoints reuse the final results.
+Stage zero is the source. Stages 1–5 follow the arrival order in Section 1. At each stage, evaluate all ten tasks, the five source tasks and the arrivals incorporated so far. The first curve includes future tasks, while the third grows its evaluation set. For WUDI and JNSP, [stages 1–4](../experiments/baselines15/STAGES.md) were directly evaluated. The endpoints reuse the final results.
 
 | Ten-task normalized area under the curve (%) | LEAF | CBraMod | REVE-base |
 |---|---:|---:|---:|
@@ -140,7 +140,7 @@ Semantic regression increases the fraction of specialist corrections retained in
 
 **Measurement.** This post hoc analysis pairs native predictions on the five final arrival datasets at stage 5. For each task and seed, panel (b) uses the same eligible trials for all three mergers. We average these conditional percentages over seeds 0–2 and give tasks equal weight in the summary. Panel (c) computes $100(B_m-B_0)/(B_e-B_0)$ after averaging native balanced accuracy over the same five tasks and three seeds for each model. Here $B_m$ is merged accuracy, $B_0$ is source accuracy and $B_e$ averages each specialist on its own task. Panel (b) measures conditional success on corrected trials. Panel (c) includes both gains and losses across all trials.
 
-[Vector PDF](figures/results/fig4-expert-recovery.pdf) · [Paired counts and balanced accuracies](data/fig4-expert-recovery.csv) · [Anchor similarities](data/fig4-anchor-similarity.csv) · [Reproduction](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/README.md#figure-4)
+[Vector PDF](figures/results/fig4-expert-recovery.pdf) · [Paired counts and balanced accuracies](data/fig4-expert-recovery.csv) · [Anchor similarities](data/fig4-anchor-similarity.csv) · [Reproduction](../experiments/baselines15/factorial/README.md#figure-4)
 
 ### Figure 5 — Does the merger follow the specialist on the same EEG trials?
 
@@ -154,7 +154,7 @@ Semantic regression increases the fraction of specialist corrections retained in
 
 **Construction.** Each seed and backbone evaluates the same 10,811 final trials across the five arrivals. Within each task, backbone and seed we divide both margins by the root mean square of that specialist's margins. The same scale applies to every row. The mean absolute difference of the normalized margins falls from 0.775 to 0.633 to 0.571, giving each task and backbone equal weight. The relative reduction from uniform averaging to GAST-Mean is 26.3%. The largest task-level reductions are on Workload (34.3%) and ADHD (32.8%). For display only, both axes use the same inverse hyperbolic sine transformation. Tick labels show normalized margins. Repeated evaluations of a trial remain paired and do not add independent participants.
 
-[Figure 5 PDF](figures/results/fig5-response-geometry.pdf) · [Per-seed checks](data/fig5-response-checks.csv) · [Reproduction](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/README.md#trial-maps)
+[Figure 5 PDF](figures/results/fig5-response-geometry.pdf) · [Per-seed checks](data/fig5-response-checks.csv) · [Reproduction](../experiments/baselines15/factorial/README.md#trial-maps)
 
 ### Supplement — How do the class responses change on each backbone?
 
@@ -172,7 +172,7 @@ We use all final trials for IV-2a, Upper Limb, Workload and ADHD. SEED-III uses 
 
 For each trial we average the attention features over all candidate queries, retain the direct spectral or spatial features, and normalize each feature path to unit length. We concatenate and normalize the paths within each seed, then concatenate the three seed vectors. We fit a separate cosine-distance UMAP per backbone and color points by dataset after projection. The maps include prompt-conditioned features, so both task descriptions and recording characteristics can contribute to the layout.
 
-[PDF](figures/results/umap-tasks.pdf) · [Reproduction](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/README.md#trial-maps)
+[PDF](figures/results/umap-tasks.pdf) · [Reproduction](../experiments/baselines15/factorial/README.md#trial-maps)
 
 ## 7. Table 3 — Deployment trade-offs
 
@@ -186,7 +186,7 @@ For each candidate anchor, the prompt router finds its highest cosine similarity
 
 Decimal MB count deployed tensors, including the frozen prefix once. The folded bank retains six model variants. The compact estimate stores the source plus five heads and five rank-16 adapter sets. Its estimated savings from switching to GAST are 26.37%, 60.62% and 14.37%. Neither inference latency nor peak memory follows from this calculation. The merger still needs the arrived checkpoints.
 
-[Tensor counts](data/storage.csv) · [Routing implementation](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/routers.py) · [Accuracy and seed variation](data/locked-all-methods.csv)
+[Tensor counts](data/storage.csv) · [Routing implementation](../experiments/icml_strengthen15/routers.py) · [Accuracy and seed variation](data/locked-all-methods.csv)
 
 ## 8. Robustness and statistical scope
 
@@ -196,7 +196,7 @@ Decimal MB count deployed tensors, including the frozen prefix once. The folded 
 | CBraMod | +1.24 [+0.68, +1.76] | 0.0054 | 0.0290 |
 | REVE-base | +1.07 [+0.69, +1.46] | 0.0161 | 0.1044 |
 
-The [post hoc participant study](../worktrees/clean-gast-dual15/experiments/subject_stats15/PROTOCOL.md) averaged paired counts over seeds within participant before recomputing pooled BAcc. Its 130 participant–task records form 118 known clusters. It used 10,000 paired bootstrap draws and 100,000 two-sided sign flips, sharing draws across OpenBMI tasks and stratifying ADHD bootstrap samples by diagnosis. The narrower family was specified for this supplement. These tests address the internal semantic KRR contrast only. No corresponding participant-level significance claim follows for WUDI or JNSP.
+The [post hoc participant study](../experiments/subject_stats15/PROTOCOL.md) averaged paired counts over seeds within participant before recomputing pooled BAcc. Its 130 participant–task records form 118 known clusters. It used 10,000 paired bootstrap draws and 100,000 two-sided sign flips, sharing draws across OpenBMI tasks and stratifying ADHD bootstrap samples by diagnosis. The narrower family was specified for this supplement. These tests address the internal semantic KRR contrast only. No corresponding participant-level significance claim follows for WUDI or JNSP.
 
 Excluding SEED tasks gives gains of +0.99, +1.52 and +1.39 pp. Excluding tasks with fewer than five final participants gives +1.01, +0.35 and +0.43 pp. Under the latter restriction the LEAF and REVE-base intervals include zero. The remaining task mix matters.
 
@@ -206,6 +206,6 @@ Excluding SEED tasks gives gains of +0.99, +1.52 and +1.39 pp. Excluding tasks w
 | CBraMod | 50.09 → 51.09 | 52.49 → 54.57 |
 | REVE-base | 56.56 → 56.93 | 61.29 → 63.02 |
 
-The LEAF decreases and the overlap between the two evaluations limit claims about transfer. In a separate [LEAF protocol conflict study](../worktrees/clean-gast-dual15/experiments/gast_dual15/README.md), the label Foot referred to motor imagery in IV-2a and execution in HighGamma3. Changing the relation descriptors in semantic KRR shifted the two-task mean from 43.64% to 42.34%. This diagnostic used a separate HighGamma3 specialist and a different task set. It cannot establish that renaming a class resolves protocol conflict.
+The LEAF decreases and the overlap between the two evaluations limit claims about transfer. In a separate [LEAF protocol conflict study](../experiments/gast_dual15/README.md), the label Foot referred to motor imagery in IV-2a and execution in HighGamma3. Changing the relation descriptors in semantic KRR shifted the two-task mean from 43.64% to 42.34%. This diagnostic used a separate HighGamma3 specialist and a different task set. It cannot establish that renaming a class resolves protocol conflict.
 
-[Paired contrasts](data/macro_contrasts.csv) · [Sensitivity](data/sensitivity.csv) · [Within-task contrasts](data/subject_task_contrasts.csv) · [Participant report](../worktrees/clean-gast-dual15/experiments/subject_stats15/README.md)
+[Paired contrasts](data/macro_contrasts.csv) · [Sensitivity](data/sensitivity.csv) · [Within-task contrasts](data/subject_task_contrasts.csv) · [Participant report](../experiments/subject_stats15/README.md)

@@ -1,5 +1,7 @@
 # Language-EEG Aligned Foundation Model for Brain-Computer Interfaces (NeurIPS 2026)
 
+**GAST research branch** · [Manuscript, tables and figures](paper/README.md) · [Experiment guide](PAPER.md)
+
 [Project page](https://leaf-bci.github.io/) · [Paper](https://arxiv.org/abs/2509.24302) · [Documentation](https://leaf-bci.github.io/docs/) · [Checkpoints](https://github.com/Jiang-Muyun/LEAF/releases)
 
 **LEAF** aligns EEG representations with natural-language task instructions and label descriptions. It combines self-supervised EEG pretraining with instruction tuning. The resulting checkpoint supports direct classification using text prototypes, embedding extraction, and supervised adaptation to a target dataset.

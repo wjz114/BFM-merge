@@ -18,7 +18,7 @@ from scipy.stats import gaussian_kde
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / 'results' / 'maps'
-PAPER = HERE.parents[4] / 'paper' / 'figures' / 'results'
+PAPER = HERE.parents[2] / 'paper' / 'figures' / 'results'
 MAP = json.loads((HERE.parents[1] / 'subject_stats15' / 'subject_map.json').read_text())
 TASK = 'EMO_SEED_3_seg4'
 ORDER = [2, 3, 4, 1]  # uniform mean, semantic regression, GAST-Mean, specialist

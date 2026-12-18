@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 import numpy as np
 
-PAPER = Path(__file__).resolve().parents[5] / 'paper'
+PAPER = Path(__file__).resolve().parents[3] / 'paper'
 OUT = Path(__file__).resolve().parent / 'alternate'
 TRACKS = {'leaf': 'LEAF', 'cb': 'CBraMod', 'reve': 'REVE-base'}
 INK = '#192c40'

@@ -22,7 +22,7 @@ The centered term distinguishes candidates. The remaining terms preserve the lab
 
 LEAF sums a Tower attention score, a spectral attention score and a direct six-band score. CBraMod and REVE-base sum an attentive electrode score and a direct spatial score. These heads produce class-dependent features. An anchor response in this document means the output of a weight matrix on a text vector, before scoring an EEG trial.
 
-[Anchor and LEAF definitions](../worktrees/clean-gast-dual15/experiments/gast_dual15/head.py) · [Electrode head](../worktrees/clean-gast-dual15/experiments/gast_dual15/cb_top.py) · [Prompt inventory](../worktrees/clean-gast-dual15/configs/tasks.yaml)
+[Anchor and LEAF definitions](../experiments/gast_dual15/head.py) · [Electrode head](../experiments/gast_dual15/cb_top.py) · [Prompt inventory](../configs/tasks.yaml)
 
 ## 3. Construct the merged projections
 
@@ -100,4 +100,4 @@ The source contributes one constraint per source class. Its target is zero for a
 
 Reversing input enumeration for the same complete set gave identical weights in the release checks. Different arrival orders can produce different intermediate sets and scores. The procedure does not establish constant storage at the merger or invariant trajectories.
 
-[Merge implementation](../worktrees/clean-gast-dual15/experiments/gast_dual15/integration.py) · [Relation matrices](../worktrees/clean-gast-dual15/experiments/gast_dual15/relations.py) · [REVE integration](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/pipeline.py) · [Experimental setup](GAST_Experiments.md) · [Design decisions](GAST_Design_Discussion.md)
+[Merge implementation](../experiments/gast_dual15/integration.py) · [Relation matrices](../experiments/gast_dual15/relations.py) · [REVE integration](../experiments/icml_strengthen15/pipeline.py) · [Experimental setup](GAST_Experiments.md) · [Design decisions](GAST_Design_Discussion.md)

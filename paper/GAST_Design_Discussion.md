@@ -1,6 +1,6 @@
 # Why GAST uses these components and tests
 
-This note connects the [method](GAST_Methodology.md) to the [experimental evidence](GAST_Experiments.md). It distinguishes the motivation for each design choice from what the later measurements establish. The [research archive](../research-notes/README.md) contains the earlier proposals and development history.
+This note connects the [method](GAST_Methodology.md) to the [experimental evidence](GAST_Experiments.md). It distinguishes the motivation for each design choice from what the later measurements establish. See the [development history](../PAPER.md#development-history) for earlier proposals and protocols.
 
 ## 1. Why consolidate if prompts can route to specialists?
 
@@ -10,9 +10,9 @@ The motivating constraint is deployment with one set of weights. A bank is a cre
 
 ## 2. Why adapt only the final two blocks?
 
-Independent adaptation must provide enough capacity to learn a new task while keeping representations sufficiently compatible for later merging. Freezing the earlier blocks also lets specialists reuse the same lower encoder. The [pilot study](../research-notes/EEG_Continual_Consolidation_GAST_Design_and_Seed0_Dossier_1127.md) raised the concern that early tokenizer changes would be amplified through the network.
+Independent adaptation must provide enough capacity to learn a new task while keeping representations sufficiently compatible for later merging. Freezing the earlier blocks also lets specialists reuse the same lower encoder. The [pilot study](../PAPER.md#pilot-study) raised the concern that early tokenizer changes would be amplified through the network.
 
-The [three-seed LEAF depth test](../worktrees/clean-gast-dual15/experiments/gast_dual15/README.md) used a common neural head across the three depth settings. Its arrival scores are separate from the main LEAF spectral-head experiment.
+The [three-seed LEAF depth test](../experiments/gast_dual15/README.md) used a common neural head across the three depth settings. Its arrival scores are separate from the main LEAF spectral-head experiment.
 
 | LEAF adaptation | Independent specialist mean (%) | Merged arrival mean (%) | Mean merged-to-specialist ratio (%) |
 |---|---:|---:|---:|
@@ -29,7 +29,7 @@ A classifier trained on two hand classes and one trained on four movement classe
 Two controls answer distinct questions.
 
 - **Does the fit help?** In the [factorial study](GAST_Factorial.md), switching on semantic regression adds 3.54, 4.16 and 4.48 pp on average over the other two switches. Every cell retains the language-conditioned classifier. This tests the fitting rule.
-- **Do cross-task relations matter?** The [relation controls](../worktrees/clean-gast-dual15/experiments/gast_dual15/relations.py) hold the anchors used to extract and synthesize responses fixed. They change the relationship matrix used in the solve. The task-ID control removes cross-task similarities, the shuffle control disrupts class correspondence, and the manual control encodes selected label relationships.
+- **Do cross-task relations matter?** The [relation controls](../experiments/gast_dual15/relations.py) hold the anchors used to extract and synthesize responses fixed. They change the relationship matrix used in the solve. The task-ID control removes cross-task similarities, the shuffle control disrupts class correspondence, and the manual control encodes selected label relationships.
 
 | Relation used in the solve | LEAF | CBraMod | REVE-base |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Protection chooses how much each projection can change in different output direc
 
 ## 5. Why keep GAST-Mean as the primary configuration?
 
-The [original protocol](../worktrees/clean-gast-dual15/experiments/gast_dual15/PROTOCOL.md) specifies averaging folded top weights as the primary rule. GAST-TSV changes how those weights are combined. GAST-Mean already uses task singular vectors inside the protected bottleneck update. The [covariance extension](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/PROTOCOL.md) adds rank-32 activation summaries from training EEG and changes both top-layer merging and selected transport maps.
+The [original protocol](../experiments/gast_dual15/PROTOCOL.md) specifies averaging folded top weights as the primary rule. GAST-TSV changes how those weights are combined. GAST-Mean already uses task singular vectors inside the protected bottleneck update. The [covariance extension](../experiments/icml_strengthen15/PROTOCOL.md) adds rank-32 activation summaries from training EEG and changes both top-layer merging and selected transport maps.
 
 | Variant | Merge input beyond checkpoints and text | LEAF | CBraMod | REVE-base |
 |---|---|---:|---:|---:|
@@ -72,7 +72,7 @@ The [original protocol](../worktrees/clean-gast-dual15/experiments/gast_dual15/P
 | Does the model benefit before an expert arrives? | Unseen tasks versus the same-seed source at each prefix | Forward transfer, with all three aggregate intervals crossing zero |
 | Is a single checkpoint worthwhile? | Prompt bank, ensemble and Joint10 with storage and data access reported | Deployment trade-offs under different resource assumptions |
 
-Earlier gain searches and external methods combined with semantic KRR are excluded from the published-method comparison. The [additional final tests](../worktrees/clean-gast-dual15/experiments/baselines15/FINAL.md) use direct, unit-gain operators. Historical splits and the small final cohorts limit generalization beyond this benchmark.
+Earlier gain searches and external methods combined with semantic KRR are excluded from the published-method comparison. The [additional final tests](../experiments/baselines15/FINAL.md) use direct, unit-gain operators. Historical splits and the small final cohorts limit generalization beyond this benchmark.
 
 ## 7. Which visual evidence belongs in the manuscript?
 

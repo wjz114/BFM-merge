@@ -1,16 +1,13 @@
 # GAST paper
 
-Start with the [English ICML outline](GAST_ICML_Outline.md) for the current argument, section plan and proposed figures. Follow the [current baseline policy](../AGENTS.md#gast-baseline-comparisons) when preparing comparison tables.
+Start with the [English ICML outline](GAST_ICML_Outline.md) for the current argument, section plan and proposed figures. Follow the [current baseline policy](../PAPER.md#baseline-comparisons) when preparing comparison tables.
 
-## Paired code revision
+## Code and results
 
-This manuscript snapshot on `main` uses LEAF branch `paper/gast-icml` at
-`1fd04792574b87a39b0a6f2bc8619ab22d291ef9`. The original locked evaluation
-is tagged `gast/locked-3backbone` at `9ce5278`.
-Keep this repository at `paper/` beside `worktrees/clean-gast-dual15/`.
-The policy and two historical citations link to the workspace's `AGENTS.md`
-and `research-notes/`. See the
-[code guide](../worktrees/clean-gast-dual15/PAPER.md) for table regeneration.
+The manuscript, [experiments](../experiments/), tables and figures share one
+Git history on `paper/gast-icml`. The current commit identifies the complete
+snapshot. The original locked evaluation is tagged `gast/locked-3backbone`
+at `9ce5278`. See the [code guide](../PAPER.md) for table regeneration.
 
 ## Writing documents
 
@@ -38,17 +35,17 @@ and `research-notes/`. See the
 
 - [Three-class response geometry for Upper Limb and SEED-III](figures/results/semantic-alignment.pdf)
 - [Response maps for all five arrivals](figures/results/arrival-response-maps.pdf) · [CBraMod preview](figures/results/arrival-response-maps-cbramod.png)
-- [UMAP of GAST features across ten tasks](figures/results/umap-tasks.pdf) · [Reproduction](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/README.md#trial-maps)
+- [UMAP of GAST features across ten tasks](figures/results/umap-tasks.pdf) · [Reproduction](../experiments/baselines15/factorial/README.md#trial-maps)
 - [Transfer curves](figures/results/fig3-transfer.pdf) · [Stage metrics](data/fig3-trajectories.csv) · [Definitions](data/trajectory-notes.md)
 - [Factorial effects and intervals](data/factorial-effects.csv)
 - [Participant analysis by backbone](figures/statistics/primary_forest.svg) and [by task](figures/statistics/dataset_forest.svg) compare GAST-Mean with semantic KRR.
 
-The [locked summary](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/results/summary.json) at 9ce5278 covers 21 methods. The [WUDI and JNSP report](../worktrees/clean-gast-dual15/experiments/baselines15/final/README.md) documents the additional final evaluations. Keep development sweeps separate from published-method comparisons.
+The [locked summary](../experiments/icml_strengthen15/results/summary.json) at 9ce5278 covers 21 methods. The [WUDI and JNSP report](../experiments/baselines15/final/README.md) documents the additional final evaluations. Keep development sweeps separate from published-method comparisons.
 
 Figures and experiment exports are snapshots. The audit scripts update sensitivity and storage through links at their original paths.
 
 ## Evidence for writing
 
-- Use the [locked three-backbone results](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/README.md) for the main results and the [participant analysis](../worktrees/clean-gast-dual15/experiments/subject_stats15/README.md) for uncertainty.
-- Use the [final factorial protocol](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/PROTOCOL.md) and [per-task scores](data/factorial-tasks.csv) for Table 2.
+- Use the [locked three-backbone results](../experiments/icml_strengthen15/README.md) for the main results and the [participant analysis](../experiments/subject_stats15/README.md) for uncertainty.
+- Use the [final factorial protocol](../experiments/baselines15/factorial/PROTOCOL.md) and [per-task scores](data/factorial-tasks.csv) for Table 2.
 - Check [sensitivity calculations](data/sensitivity.csv), [storage estimates](data/storage.csv) and [figure definitions](data/trajectory-notes.md) before drafting captions.

@@ -15,7 +15,7 @@ from matplotlib.ticker import MaxNLocator
 import locked_trajectories as old
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[3]
+ROOT = HERE.parents[1]
 DATA = ROOT / 'paper/data'
 FIG = ROOT / 'paper/figures/results'
 

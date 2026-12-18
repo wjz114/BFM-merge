@@ -13,7 +13,7 @@ from scipy.ndimage import gaussian_filter
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / 'results/maps'
-PAPER = HERE.parents[4] / 'paper'
+PAPER = HERE.parents[2] / 'paper'
 TRACKS = {'leaf': 'LEAF', 'cb': 'CBraMod', 'reve': 'REVE-base'}
 CODES = ['000', '100', '111', 'expert']
 TITLES = ['Uniform mean', 'Semantic regression', 'GAST-Mean', 'Specialist']

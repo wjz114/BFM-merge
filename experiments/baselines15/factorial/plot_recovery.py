@@ -11,7 +11,7 @@ from matplotlib.patches import Patch
 from matplotlib.colors import LinearSegmentedColormap
 
 HERE = Path(__file__).resolve().parent
-PAPER = HERE.parents[4] / 'paper'
+PAPER = HERE.parents[2] / 'paper'
 MODELS = {'leaf':'LEAF','cb':'CBraMod','reve':'REVE-base'}
 NAMES = ['Uniform mean','Semantic regression','GAST-Mean']
 COLORS = ['#909eaf','#3f64b3','#006852']

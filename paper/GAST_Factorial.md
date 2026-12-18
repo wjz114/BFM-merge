@@ -45,4 +45,4 @@ P changes the entire protected update, including the complementary TSV update. S
 
 All 621 native and blind control matrices for S, S + P and full GAST matched the archive. Each seed and backbone covered 49,194 native trials across 15 datasets. The eight-domain blind evaluation overlaps the native tasks.
 
-[Protocol](../worktrees/clean-gast-dual15/experiments/baselines15/factorial/PROTOCOL.md) · [Cell scores](data/factorial-cells.csv) · [Paired effects](data/factorial-effects.csv) · [Per-task scores](data/factorial-tasks.csv)
+[Protocol](../experiments/baselines15/factorial/PROTOCOL.md) · [Cell scores](data/factorial-cells.csv) · [Paired effects](data/factorial-effects.csv) · [Per-task scores](data/factorial-tasks.csv)

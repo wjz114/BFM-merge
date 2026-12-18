@@ -1,8 +1,9 @@
 # GAST paper checkout
 
-Use `paper/gast-icml` for the code that accompanies the manuscript. The annotated
-tag `gast/locked-3backbone` points to the original three-backbone evaluation at
-`9ce5278`. The manuscript repository records the full code revision in its README.
+Use `paper/gast-icml` for the [manuscript](paper/README.md), experiments,
+[tables](paper/data/) and [figures](paper/figures/). Each commit captures all four.
+The tag `gast/locked-3backbone` preserves the original evaluation at `9ce5278`.
+The manuscript's earlier history joined the code at `269390c`.
 
 | Location | Role |
 |---|---|
@@ -14,12 +15,11 @@ tag `gast/locked-3backbone` points to the original three-backbone evaluation at
 
 ## Rebuild aggregate tables
 
-Keep the code at `worktrees/clean-gast-dual15/` and the manuscript at `paper/`
-under the same workspace root. Run these commands in a disposable copy because
-they rewrite reports in both checkouts. They use the saved aggregate records.
+Run from the root of this checkout. These commands use saved aggregate records
+and rewrite the baseline report and paper CSVs in this checkout.
 
 ```sh
-cd worktrees/clean-gast-dual15/experiments/baselines15
+cd experiments/baselines15
 python -B final_report.py
 python -B -c 'import figure3; figure3.compute()'
 cd factorial
@@ -42,4 +42,31 @@ python -B experiments/subject_stats15/test_subject_stats.py
 ```
 
 Recomputing participant-level intervals and factorial statistics also requires
-the private inference outputs. The paper repository includes the aggregate CSVs.
+the private inference outputs. Aggregate CSVs are tracked under `paper/data/`.
+
+The upstream ignore rule for `figures/` applies to new artwork. When adding a
+new figure, stage the intended file explicitly with
+`git add -f -- paper/figures/results/<filename>`. Git tracks changes to existing
+figures automatically.
+
+## Baseline comparisons
+
+Select published methods before evaluation and use their published settings
+or official defaults. Keep KRR combinations in internal ablations. Document
+EEG interface and label adaptations, report all selected methods on matched
+splits, and flag missing defaults. Limit comparisons to the tested settings.
+See the [final baseline protocol](experiments/baselines15/FINAL.md).
+
+## Development history
+
+The [original protocol](experiments/gast_dual15/PROTOCOL.md) and the
+[three-backbone extension](experiments/icml_strengthen15/PROTOCOL.md)
+record the evaluation decisions. Earlier proposals are indexed in the local
+workspace at `research-notes/README.md`.
+
+### Pilot study
+
+The pilot motivated a comparison of adaptation depths. The
+[three-seed depth results](experiments/gast_dual15/README.md) document the
+follow-up. The original seed 0 notes are in the local workspace at
+`research-notes/EEG_Continual_Consolidation_GAST_Design_and_Seed0_Dossier_1127.md`.

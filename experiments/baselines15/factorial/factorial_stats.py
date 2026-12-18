@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-PAPER = HERE.parents[4] / 'paper'
+PAPER = HERE.parents[2] / 'paper'
 sys.path.insert(0, str(HERE.parents[1] / 'subject_stats15'))
 import analyze as stats
 

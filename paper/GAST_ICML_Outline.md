@@ -123,6 +123,6 @@ Use the [ten-task feature maps](figures/results/umap-tasks.pdf) to show where so
 
 Include split manifests, class order, prompts, per-task results, selection budgets, proofs and numerical tests. Separate the covariance-sketch extension and locally trained auxiliary readouts by their extra data requirements. Keep test-selected configurations exploratory.
 
-- [Locked three-backbone results](../worktrees/clean-gast-dual15/experiments/icml_strengthen15/README.md) and [participant analysis](../worktrees/clean-gast-dual15/experiments/subject_stats15/README.md)
+- [Locked three-backbone results](../experiments/icml_strengthen15/README.md) and [participant analysis](../experiments/subject_stats15/README.md)
 - [Source and arrival sensitivity](data/sensitivity.csv) and [compact-bank estimates](data/storage.csv)
-- [Additional final baseline protocol](../worktrees/clean-gast-dual15/experiments/baselines15/FINAL.md) and [stage evaluations](../worktrees/clean-gast-dual15/experiments/baselines15/STAGES.md)
+- [Additional final baseline protocol](../experiments/baselines15/FINAL.md) and [stage evaluations](../experiments/baselines15/STAGES.md)
