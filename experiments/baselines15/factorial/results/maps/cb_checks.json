@@ -1,0 +1,20 @@
+{
+  "tasks": [
+    "MI_OpenBMI",
+    "MI_Cho2017",
+    "EMO_SEED_4_seg4",
+    "EMO_SEED_5_seg4",
+    "SSVEP_OpenBMI",
+    "MI_BCIC_IV2a",
+    "MI_BCIC_Upperlimb",
+    "EMO_SEED_3_seg4",
+    "Workload",
+    "ADHD_AliMotie"
+  ],
+  "track": "cb",
+  "final_matrices": 39,
+  "script": "a481455a5f1a5ee2d98eb47d24d50228ae38e594ff05e07a50f6d6a649e48a30",
+  "factorial": "76ff1593a40ea620e9e7dbbfc5dc0562669a0b212a9f6d94e096e3dddeb59bd2",
+  "emotion": "d89e65146c001c9e156dd8f3c05b2891f108a5c78e6e292a0ea60d182a1c4a62",
+  "atlas": "b98ad6d3fc922110572a071cccf4302ee9e913d85999b51be17dab7294fd3771"
+}

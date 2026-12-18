@@ -1,0 +1,8692 @@
+{
+  "results": [
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "011",
+      "confusion": [
+        [
+          167,
+          96,
+          0,
+          25
+        ],
+        [
+          49,
+          190,
+          0,
+          49
+        ],
+        [
+          87,
+          121,
+          0,
+          80
+        ],
+        [
+          57,
+          93,
+          0,
+          138
+        ]
+      ],
+      "bacc_pct": 42.96875
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          97,
+          0,
+          26
+        ],
+        [
+          46,
+          191,
+          0,
+          51
+        ],
+        [
+          84,
+          123,
+          0,
+          81
+        ],
+        [
+          53,
+          96,
+          0,
+          139
+        ]
+      ],
+      "bacc_pct": 42.96875
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          97,
+          0,
+          26
+        ],
+        [
+          47,
+          191,
+          0,
+          50
+        ],
+        [
+          85,
+          122,
+          0,
+          81
+        ],
+        [
+          54,
+          93,
+          0,
+          141
+        ]
+      ],
+      "bacc_pct": 43.14236044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          97,
+          0,
+          26
+        ],
+        [
+          48,
+          192,
+          0,
+          48
+        ],
+        [
+          84,
+          123,
+          0,
+          81
+        ],
+        [
+          56,
+          95,
+          0,
+          137
+        ]
+      ],
+      "bacc_pct": 42.8819477558136
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          97,
+          0,
+          26
+        ],
+        [
+          48,
+          192,
+          0,
+          48
+        ],
+        [
+          84,
+          123,
+          0,
+          81
+        ],
+        [
+          54,
+          96,
+          0,
+          138
+        ]
+      ],
+      "bacc_pct": 42.96875
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          98,
+          0,
+          25
+        ],
+        [
+          47,
+          194,
+          0,
+          47
+        ],
+        [
+          82,
+          125,
+          0,
+          81
+        ],
+        [
+          52,
+          97,
+          0,
+          139
+        ]
+      ],
+      "bacc_pct": 43.22916865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          97,
+          0,
+          26
+        ],
+        [
+          47,
+          191,
+          0,
+          50
+        ],
+        [
+          84,
+          123,
+          0,
+          81
+        ],
+        [
+          54,
+          95,
+          0,
+          139
+        ]
+      ],
+      "bacc_pct": 42.96875
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          98,
+          0,
+          25
+        ],
+        [
+          47,
+          194,
+          0,
+          47
+        ],
+        [
+          83,
+          125,
+          0,
+          80
+        ],
+        [
+          53,
+          97,
+          0,
+          138
+        ]
+      ],
+      "bacc_pct": 43.14236044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          99,
+          0,
+          24
+        ],
+        [
+          48,
+          193,
+          0,
+          47
+        ],
+        [
+          86,
+          124,
+          0,
+          78
+        ],
+        [
+          56,
+          97,
+          0,
+          135
+        ]
+      ],
+      "bacc_pct": 42.79513955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          96,
+          0,
+          27
+        ],
+        [
+          45,
+          191,
+          0,
+          52
+        ],
+        [
+          80,
+          124,
+          0,
+          84
+        ],
+        [
+          50,
+          96,
+          0,
+          142
+        ]
+      ],
+      "bacc_pct": 43.22916865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "111",
+      "confusion": [
+        [
+          95,
+          107,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          52,
+          60
+        ],
+        [
+          15,
+          86,
+          112,
+          75
+        ],
+        [
+          2,
+          42,
+          41,
+          203
+        ]
+      ],
+      "bacc_pct": 50.34722089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          93,
+          109,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          13,
+          87,
+          111,
+          77
+        ],
+        [
+          1,
+          42,
+          43,
+          202
+        ]
+      ],
+      "bacc_pct": 50.0
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          95,
+          107,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          14,
+          87,
+          110,
+          77
+        ],
+        [
+          1,
+          42,
+          43,
+          202
+        ]
+      ],
+      "bacc_pct": 50.08680820465088
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "111",
+      "confusion": [
+        [
+          93,
+          109,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          13,
+          87,
+          111,
+          77
+        ],
+        [
+          1,
+          42,
+          43,
+          202
+        ]
+      ],
+      "bacc_pct": 50.0
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "111",
+      "confusion": [
+        [
+          93,
+          109,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          52,
+          60
+        ],
+        [
+          14,
+          87,
+          111,
+          76
+        ],
+        [
+          1,
+          42,
+          44,
+          201
+        ]
+      ],
+      "bacc_pct": 49.91319179534912
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "111",
+      "confusion": [
+        [
+          91,
+          111,
+          34,
+          52
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          13,
+          87,
+          109,
+          79
+        ],
+        [
+          0,
+          42,
+          45,
+          201
+        ]
+      ],
+      "bacc_pct": 49.56597089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "111",
+      "confusion": [
+        [
+          92,
+          110,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          14,
+          87,
+          111,
+          76
+        ],
+        [
+          1,
+          42,
+          44,
+          201
+        ]
+      ],
+      "bacc_pct": 49.82638955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "111",
+      "confusion": [
+        [
+          91,
+          111,
+          33,
+          53
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          13,
+          87,
+          111,
+          77
+        ],
+        [
+          0,
+          42,
+          44,
+          202
+        ]
+      ],
+      "bacc_pct": 49.82638955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "111",
+      "confusion": [
+        [
+          93,
+          109,
+          32,
+          54
+        ],
+        [
+          6,
+          170,
+          51,
+          61
+        ],
+        [
+          13,
+          87,
+          111,
+          77
+        ],
+        [
+          0,
+          42,
+          45,
+          201
+        ]
+      ],
+      "bacc_pct": 49.91319179534912
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          91,
+          111,
+          33,
+          53
+        ],
+        [
+          6,
+          169,
+          51,
+          62
+        ],
+        [
+          13,
+          87,
+          108,
+          80
+        ],
+        [
+          0,
+          42,
+          44,
+          202
+        ]
+      ],
+      "bacc_pct": 49.47916567325592
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          104,
+          6,
+          8
+        ],
+        [
+          90,
+          135,
+          41,
+          22
+        ],
+        [
+          149,
+          48,
+          75,
+          16
+        ],
+        [
+          191,
+          28,
+          42,
+          27
+        ]
+      ],
+      "bacc_pct": 35.32986044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          104,
+          6,
+          8
+        ],
+        [
+          84,
+          135,
+          47,
+          22
+        ],
+        [
+          141,
+          48,
+          83,
+          16
+        ],
+        [
+          187,
+          28,
+          46,
+          27
+        ]
+      ],
+      "bacc_pct": 36.02430522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          104,
+          6,
+          8
+        ],
+        [
+          83,
+          135,
+          48,
+          22
+        ],
+        [
+          138,
+          48,
+          86,
+          16
+        ],
+        [
+          184,
+          28,
+          49,
+          27
+        ]
+      ],
+      "bacc_pct": 36.28472089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          103,
+          6,
+          9
+        ],
+        [
+          87,
+          135,
+          44,
+          22
+        ],
+        [
+          146,
+          48,
+          78,
+          16
+        ],
+        [
+          189,
+          28,
+          44,
+          27
+        ]
+      ],
+      "bacc_pct": 35.59027910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          104,
+          6,
+          8
+        ],
+        [
+          85,
+          135,
+          46,
+          22
+        ],
+        [
+          141,
+          48,
+          83,
+          16
+        ],
+        [
+          187,
+          28,
+          46,
+          27
+        ]
+      ],
+      "bacc_pct": 36.02430522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          104,
+          6,
+          8
+        ],
+        [
+          85,
+          135,
+          46,
+          22
+        ],
+        [
+          142,
+          48,
+          82,
+          16
+        ],
+        [
+          187,
+          28,
+          46,
+          27
+        ]
+      ],
+      "bacc_pct": 35.9375
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "shuffled",
+      "confusion": [
+        [
+          169,
+          104,
+          7,
+          8
+        ],
+        [
+          82,
+          135,
+          49,
+          22
+        ],
+        [
+          136,
+          48,
+          88,
+          16
+        ],
+        [
+          183,
+          28,
+          50,
+          27
+        ]
+      ],
+      "bacc_pct": 36.37152910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          169,
+          104,
+          7,
+          8
+        ],
+        [
+          83,
+          135,
+          48,
+          22
+        ],
+        [
+          137,
+          48,
+          87,
+          16
+        ],
+        [
+          183,
+          28,
+          50,
+          27
+        ]
+      ],
+      "bacc_pct": 36.2847238779068
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          103,
+          6,
+          9
+        ],
+        [
+          89,
+          134,
+          42,
+          23
+        ],
+        [
+          149,
+          48,
+          75,
+          16
+        ],
+        [
+          190,
+          28,
+          43,
+          27
+        ]
+      ],
+      "bacc_pct": 35.24305522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          103,
+          6,
+          9
+        ],
+        [
+          83,
+          135,
+          48,
+          22
+        ],
+        [
+          141,
+          48,
+          84,
+          15
+        ],
+        [
+          186,
+          28,
+          47,
+          27
+        ]
+      ],
+      "bacc_pct": 36.11111044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "011",
+      "confusion": [
+        [
+          164,
+          123,
+          0,
+          1
+        ],
+        [
+          71,
+          214,
+          1,
+          2
+        ],
+        [
+          123,
+          146,
+          6,
+          13
+        ],
+        [
+          129,
+          123,
+          1,
+          35
+        ]
+      ],
+      "bacc_pct": 36.37152910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          124,
+          0,
+          1
+        ],
+        [
+          70,
+          214,
+          1,
+          3
+        ],
+        [
+          123,
+          146,
+          6,
+          13
+        ],
+        [
+          128,
+          124,
+          1,
+          35
+        ]
+      ],
+      "bacc_pct": 36.28472089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          164,
+          123,
+          0,
+          1
+        ],
+        [
+          71,
+          214,
+          1,
+          2
+        ],
+        [
+          123,
+          147,
+          6,
+          12
+        ],
+        [
+          129,
+          123,
+          1,
+          35
+        ]
+      ],
+      "bacc_pct": 36.37152910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          124,
+          0,
+          1
+        ],
+        [
+          71,
+          214,
+          1,
+          2
+        ],
+        [
+          123,
+          146,
+          6,
+          13
+        ],
+        [
+          129,
+          123,
+          1,
+          35
+        ]
+      ],
+      "bacc_pct": 36.28472089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          124,
+          0,
+          1
+        ],
+        [
+          71,
+          214,
+          1,
+          2
+        ],
+        [
+          121,
+          149,
+          6,
+          12
+        ],
+        [
+          128,
+          124,
+          1,
+          35
+        ]
+      ],
+      "bacc_pct": 36.28472089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "011",
+      "confusion": [
+        [
+          160,
+          127,
+          0,
+          1
+        ],
+        [
+          70,
+          214,
+          1,
+          3
+        ],
+        [
+          120,
+          149,
+          6,
+          13
+        ],
+        [
+          122,
+          124,
+          2,
+          40
+        ]
+      ],
+      "bacc_pct": 36.45833432674408
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          124,
+          0,
+          1
+        ],
+        [
+          70,
+          214,
+          1,
+          3
+        ],
+        [
+          123,
+          146,
+          6,
+          13
+        ],
+        [
+          127,
+          123,
+          2,
+          36
+        ]
+      ],
+      "bacc_pct": 36.37152910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "011",
+      "confusion": [
+        [
+          162,
+          125,
+          0,
+          1
+        ],
+        [
+          70,
+          214,
+          1,
+          3
+        ],
+        [
+          120,
+          149,
+          6,
+          13
+        ],
+        [
+          125,
+          122,
+          2,
+          39
+        ]
+      ],
+      "bacc_pct": 36.54513955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "011",
+      "confusion": [
+        [
+          162,
+          125,
+          0,
+          1
+        ],
+        [
+          70,
+          214,
+          1,
+          3
+        ],
+        [
+          121,
+          148,
+          6,
+          13
+        ],
+        [
+          126,
+          124,
+          2,
+          36
+        ]
+      ],
+      "bacc_pct": 36.28472089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          124,
+          0,
+          1
+        ],
+        [
+          70,
+          214,
+          1,
+          3
+        ],
+        [
+          121,
+          148,
+          6,
+          13
+        ],
+        [
+          125,
+          123,
+          2,
+          38
+        ]
+      ],
+      "bacc_pct": 36.54513955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "111",
+      "confusion": [
+        [
+          68,
+          99,
+          75,
+          46
+        ],
+        [
+          7,
+          148,
+          86,
+          47
+        ],
+        [
+          12,
+          53,
+          144,
+          79
+        ],
+        [
+          0,
+          22,
+          69,
+          197
+        ]
+      ],
+      "bacc_pct": 48.3506977558136
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          68,
+          99,
+          75,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          11,
+          51,
+          144,
+          82
+        ],
+        [
+          0,
+          22,
+          69,
+          197
+        ]
+      ],
+      "bacc_pct": 48.26388955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          69,
+          98,
+          75,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          11,
+          51,
+          145,
+          81
+        ],
+        [
+          0,
+          22,
+          69,
+          197
+        ]
+      ],
+      "bacc_pct": 48.4375
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "111",
+      "confusion": [
+        [
+          68,
+          98,
+          76,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          11,
+          51,
+          145,
+          81
+        ],
+        [
+          0,
+          22,
+          69,
+          197
+        ]
+      ],
+      "bacc_pct": 48.35069179534912
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "111",
+      "confusion": [
+        [
+          68,
+          99,
+          75,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          11,
+          51,
+          145,
+          81
+        ],
+        [
+          0,
+          22,
+          69,
+          197
+        ]
+      ],
+      "bacc_pct": 48.35069179534912
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "111",
+      "confusion": [
+        [
+          66,
+          100,
+          76,
+          46
+        ],
+        [
+          6,
+          148,
+          87,
+          47
+        ],
+        [
+          9,
+          53,
+          141,
+          85
+        ],
+        [
+          0,
+          22,
+          70,
+          196
+        ]
+      ],
+      "bacc_pct": 47.82986044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "111",
+      "confusion": [
+        [
+          68,
+          98,
+          77,
+          45
+        ],
+        [
+          7,
+          147,
+          88,
+          46
+        ],
+        [
+          10,
+          52,
+          147,
+          79
+        ],
+        [
+          0,
+          22,
+          70,
+          196
+        ]
+      ],
+      "bacc_pct": 48.43750298023224
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "111",
+      "confusion": [
+        [
+          67,
+          98,
+          77,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          10,
+          50,
+          145,
+          83
+        ],
+        [
+          0,
+          22,
+          70,
+          196
+        ]
+      ],
+      "bacc_pct": 48.17708730697632
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "111",
+      "confusion": [
+        [
+          68,
+          99,
+          75,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          10,
+          53,
+          144,
+          81
+        ],
+        [
+          0,
+          22,
+          69,
+          197
+        ]
+      ],
+      "bacc_pct": 48.26388955116272
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          67,
+          98,
+          77,
+          46
+        ],
+        [
+          7,
+          147,
+          87,
+          47
+        ],
+        [
+          10,
+          50,
+          144,
+          84
+        ],
+        [
+          0,
+          22,
+          70,
+          196
+        ]
+      ],
+      "bacc_pct": 48.09027910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          229,
+          50,
+          9,
+          0
+        ],
+        [
+          141,
+          89,
+          56,
+          2
+        ],
+        [
+          193,
+          17,
+          76,
+          2
+        ],
+        [
+          217,
+          7,
+          54,
+          10
+        ]
+      ],
+      "bacc_pct": 35.06944477558136
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          222,
+          49,
+          15,
+          2
+        ],
+        [
+          132,
+          86,
+          65,
+          5
+        ],
+        [
+          171,
+          17,
+          98,
+          2
+        ],
+        [
+          201,
+          6,
+          71,
+          10
+        ]
+      ],
+      "bacc_pct": 36.11111044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          218,
+          49,
+          19,
+          2
+        ],
+        [
+          130,
+          85,
+          68,
+          5
+        ],
+        [
+          167,
+          17,
+          102,
+          2
+        ],
+        [
+          195,
+          7,
+          76,
+          10
+        ]
+      ],
+      "bacc_pct": 36.0243022441864
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          224,
+          49,
+          13,
+          2
+        ],
+        [
+          136,
+          86,
+          61,
+          5
+        ],
+        [
+          178,
+          17,
+          91,
+          2
+        ],
+        [
+          209,
+          6,
+          63,
+          10
+        ]
+      ],
+      "bacc_pct": 35.67708134651184
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "shuffled",
+      "confusion": [
+        [
+          224,
+          49,
+          14,
+          1
+        ],
+        [
+          134,
+          86,
+          63,
+          5
+        ],
+        [
+          173,
+          17,
+          96,
+          2
+        ],
+        [
+          203,
+          6,
+          69,
+          10
+        ]
+      ],
+      "bacc_pct": 36.11111044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "shuffled",
+      "confusion": [
+        [
+          223,
+          49,
+          14,
+          2
+        ],
+        [
+          135,
+          85,
+          65,
+          3
+        ],
+        [
+          171,
+          17,
+          98,
+          2
+        ],
+        [
+          202,
+          6,
+          69,
+          11
+        ]
+      ],
+      "bacc_pct": 36.19791865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "shuffled",
+      "confusion": [
+        [
+          216,
+          49,
+          21,
+          2
+        ],
+        [
+          129,
+          85,
+          69,
+          5
+        ],
+        [
+          167,
+          17,
+          102,
+          2
+        ],
+        [
+          193,
+          6,
+          79,
+          10
+        ]
+      ],
+      "bacc_pct": 35.85069179534912
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          217,
+          49,
+          20,
+          2
+        ],
+        [
+          129,
+          84,
+          71,
+          4
+        ],
+        [
+          166,
+          17,
+          103,
+          2
+        ],
+        [
+          193,
+          6,
+          78,
+          11
+        ]
+      ],
+      "bacc_pct": 36.02430820465088
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "shuffled",
+      "confusion": [
+        [
+          225,
+          49,
+          12,
+          2
+        ],
+        [
+          138,
+          86,
+          59,
+          5
+        ],
+        [
+          182,
+          17,
+          87,
+          2
+        ],
+        [
+          213,
+          6,
+          59,
+          10
+        ]
+      ],
+      "bacc_pct": 35.41666865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          218,
+          49,
+          19,
+          2
+        ],
+        [
+          132,
+          85,
+          67,
+          4
+        ],
+        [
+          169,
+          17,
+          100,
+          2
+        ],
+        [
+          195,
+          6,
+          76,
+          11
+        ]
+      ],
+      "bacc_pct": 35.9375
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "011",
+      "confusion": [
+        [
+          66,
+          98,
+          123,
+          1
+        ],
+        [
+          9,
+          164,
+          112,
+          3
+        ],
+        [
+          16,
+          91,
+          181,
+          0
+        ],
+        [
+          3,
+          73,
+          199,
+          13
+        ]
+      ],
+      "bacc_pct": 36.80555522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          66,
+          98,
+          123,
+          1
+        ],
+        [
+          8,
+          165,
+          112,
+          3
+        ],
+        [
+          14,
+          90,
+          184,
+          0
+        ],
+        [
+          2,
+          72,
+          202,
+          12
+        ]
+      ],
+      "bacc_pct": 37.0659738779068
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          66,
+          98,
+          123,
+          1
+        ],
+        [
+          9,
+          164,
+          112,
+          3
+        ],
+        [
+          14,
+          91,
+          183,
+          0
+        ],
+        [
+          2,
+          72,
+          201,
+          13
+        ]
+      ],
+      "bacc_pct": 36.97916865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "011",
+      "confusion": [
+        [
+          65,
+          98,
+          124,
+          1
+        ],
+        [
+          9,
+          163,
+          113,
+          3
+        ],
+        [
+          14,
+          89,
+          185,
+          0
+        ],
+        [
+          3,
+          72,
+          200,
+          13
+        ]
+      ],
+      "bacc_pct": 36.97916865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "011",
+      "confusion": [
+        [
+          65,
+          98,
+          124,
+          1
+        ],
+        [
+          9,
+          163,
+          113,
+          3
+        ],
+        [
+          14,
+          88,
+          186,
+          0
+        ],
+        [
+          2,
+          72,
+          201,
+          13
+        ]
+      ],
+      "bacc_pct": 37.06597089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "011",
+      "confusion": [
+        [
+          65,
+          99,
+          123,
+          1
+        ],
+        [
+          8,
+          166,
+          111,
+          3
+        ],
+        [
+          14,
+          92,
+          182,
+          0
+        ],
+        [
+          3,
+          72,
+          200,
+          13
+        ]
+      ],
+      "bacc_pct": 36.97916567325592
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "011",
+      "confusion": [
+        [
+          65,
+          98,
+          124,
+          1
+        ],
+        [
+          8,
+          165,
+          112,
+          3
+        ],
+        [
+          14,
+          91,
+          183,
+          0
+        ],
+        [
+          2,
+          72,
+          201,
+          13
+        ]
+      ],
+      "bacc_pct": 36.97916865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "011",
+      "confusion": [
+        [
+          66,
+          99,
+          122,
+          1
+        ],
+        [
+          8,
+          166,
+          111,
+          3
+        ],
+        [
+          14,
+          91,
+          183,
+          0
+        ],
+        [
+          2,
+          73,
+          201,
+          12
+        ]
+      ],
+      "bacc_pct": 37.0659738779068
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "011",
+      "confusion": [
+        [
+          65,
+          97,
+          125,
+          1
+        ],
+        [
+          8,
+          164,
+          113,
+          3
+        ],
+        [
+          14,
+          89,
+          185,
+          0
+        ],
+        [
+          3,
+          72,
+          200,
+          13
+        ]
+      ],
+      "bacc_pct": 37.06597089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          66,
+          99,
+          122,
+          1
+        ],
+        [
+          8,
+          166,
+          111,
+          3
+        ],
+        [
+          14,
+          91,
+          183,
+          0
+        ],
+        [
+          2,
+          73,
+          201,
+          12
+        ]
+      ],
+      "bacc_pct": 37.0659738779068
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "111",
+      "confusion": [
+        [
+          25,
+          67,
+          190,
+          6
+        ],
+        [
+          1,
+          126,
+          149,
+          12
+        ],
+        [
+          1,
+          33,
+          244,
+          10
+        ],
+        [
+          0,
+          18,
+          197,
+          73
+        ]
+      ],
+      "bacc_pct": 40.625
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          68,
+          190,
+          6
+        ],
+        [
+          1,
+          128,
+          148,
+          11
+        ],
+        [
+          1,
+          34,
+          243,
+          10
+        ],
+        [
+          0,
+          18,
+          196,
+          74
+        ]
+      ],
+      "bacc_pct": 40.71180522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          67,
+          191,
+          6
+        ],
+        [
+          1,
+          127,
+          148,
+          12
+        ],
+        [
+          1,
+          33,
+          244,
+          10
+        ],
+        [
+          0,
+          18,
+          197,
+          73
+        ]
+      ],
+      "bacc_pct": 40.625
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "111",
+      "confusion": [
+        [
+          26,
+          68,
+          188,
+          6
+        ],
+        [
+          1,
+          128,
+          148,
+          11
+        ],
+        [
+          1,
+          34,
+          242,
+          11
+        ],
+        [
+          0,
+          18,
+          196,
+          74
+        ]
+      ],
+      "bacc_pct": 40.79861044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          68,
+          190,
+          6
+        ],
+        [
+          1,
+          128,
+          148,
+          11
+        ],
+        [
+          1,
+          34,
+          243,
+          10
+        ],
+        [
+          0,
+          18,
+          196,
+          74
+        ]
+      ],
+      "bacc_pct": 40.71180522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          74,
+          183,
+          7
+        ],
+        [
+          1,
+          131,
+          146,
+          10
+        ],
+        [
+          1,
+          34,
+          240,
+          13
+        ],
+        [
+          0,
+          19,
+          193,
+          76
+        ]
+      ],
+      "bacc_pct": 40.88541567325592
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          68,
+          190,
+          6
+        ],
+        [
+          1,
+          128,
+          148,
+          11
+        ],
+        [
+          1,
+          34,
+          243,
+          10
+        ],
+        [
+          0,
+          18,
+          196,
+          74
+        ]
+      ],
+      "bacc_pct": 40.71180522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          74,
+          182,
+          8
+        ],
+        [
+          1,
+          130,
+          147,
+          10
+        ],
+        [
+          1,
+          34,
+          241,
+          12
+        ],
+        [
+          0,
+          19,
+          194,
+          75
+        ]
+      ],
+      "bacc_pct": 40.79861044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "111",
+      "confusion": [
+        [
+          25,
+          68,
+          187,
+          8
+        ],
+        [
+          1,
+          127,
+          148,
+          12
+        ],
+        [
+          1,
+          34,
+          243,
+          10
+        ],
+        [
+          0,
+          18,
+          195,
+          75
+        ]
+      ],
+      "bacc_pct": 40.79861044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          24,
+          72,
+          184,
+          8
+        ],
+        [
+          1,
+          127,
+          148,
+          12
+        ],
+        [
+          1,
+          34,
+          240,
+          13
+        ],
+        [
+          0,
+          18,
+          193,
+          77
+        ]
+      ],
+      "bacc_pct": 40.625
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          170,
+          77,
+          40,
+          1
+        ],
+        [
+          63,
+          112,
+          110,
+          3
+        ],
+        [
+          94,
+          24,
+          169,
+          1
+        ],
+        [
+          121,
+          15,
+          149,
+          3
+        ]
+      ],
+      "bacc_pct": 39.4097238779068
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          80,
+          53,
+          1
+        ],
+        [
+          58,
+          112,
+          115,
+          3
+        ],
+        [
+          79,
+          24,
+          184,
+          1
+        ],
+        [
+          107,
+          16,
+          162,
+          3
+        ]
+      ],
+      "bacc_pct": 39.32291865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          153,
+          77,
+          57,
+          1
+        ],
+        [
+          57,
+          112,
+          116,
+          3
+        ],
+        [
+          78,
+          24,
+          185,
+          1
+        ],
+        [
+          101,
+          15,
+          169,
+          3
+        ]
+      ],
+      "bacc_pct": 39.32291865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          162,
+          80,
+          45,
+          1
+        ],
+        [
+          61,
+          112,
+          112,
+          3
+        ],
+        [
+          86,
+          24,
+          177,
+          1
+        ],
+        [
+          113,
+          16,
+          156,
+          3
+        ]
+      ],
+      "bacc_pct": 39.40972089767456
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "shuffled",
+      "confusion": [
+        [
+          156,
+          80,
+          51,
+          1
+        ],
+        [
+          57,
+          113,
+          115,
+          3
+        ],
+        [
+          80,
+          24,
+          183,
+          1
+        ],
+        [
+          108,
+          16,
+          161,
+          3
+        ]
+      ],
+      "bacc_pct": 39.49652910232544
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          77,
+          56,
+          1
+        ],
+        [
+          58,
+          112,
+          115,
+          3
+        ],
+        [
+          80,
+          24,
+          183,
+          1
+        ],
+        [
+          105,
+          15,
+          165,
+          3
+        ]
+      ],
+      "bacc_pct": 39.23611044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "shuffled",
+      "confusion": [
+        [
+          150,
+          77,
+          60,
+          1
+        ],
+        [
+          57,
+          112,
+          116,
+          3
+        ],
+        [
+          77,
+          24,
+          186,
+          1
+        ],
+        [
+          98,
+          16,
+          171,
+          3
+        ]
+      ],
+      "bacc_pct": 39.14930522441864
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          150,
+          79,
+          58,
+          1
+        ],
+        [
+          56,
+          112,
+          117,
+          3
+        ],
+        [
+          76,
+          24,
+          187,
+          1
+        ],
+        [
+          98,
+          15,
+          172,
+          3
+        ]
+      ],
+      "bacc_pct": 39.23611044883728
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "shuffled",
+      "confusion": [
+        [
+          164,
+          80,
+          43,
+          1
+        ],
+        [
+          61,
+          112,
+          112,
+          3
+        ],
+        [
+          86,
+          24,
+          177,
+          1
+        ],
+        [
+          115,
+          16,
+          154,
+          3
+        ]
+      ],
+      "bacc_pct": 39.58333134651184
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_IV2a",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          151,
+          80,
+          56,
+          1
+        ],
+        [
+          56,
+          113,
+          116,
+          3
+        ],
+        [
+          78,
+          24,
+          185,
+          1
+        ],
+        [
+          98,
+          15,
+          172,
+          3
+        ]
+      ],
+      "bacc_pct": 39.23611342906952
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "011",
+      "confusion": [
+        [
+          159,
+          226,
+          15
+        ],
+        [
+          91,
+          292,
+          17
+        ],
+        [
+          110,
+          252,
+          38
+        ]
+      ],
+      "bacc_pct": 40.75000286102295
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          224,
+          13
+        ],
+        [
+          92,
+          294,
+          14
+        ],
+        [
+          113,
+          254,
+          33
+        ]
+      ],
+      "bacc_pct": 40.83333611488342
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          162,
+          225,
+          13
+        ],
+        [
+          92,
+          293,
+          15
+        ],
+        [
+          112,
+          254,
+          34
+        ]
+      ],
+      "bacc_pct": 40.75000286102295
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "011",
+      "confusion": [
+        [
+          163,
+          224,
+          13
+        ],
+        [
+          92,
+          294,
+          14
+        ],
+        [
+          114,
+          253,
+          33
+        ]
+      ],
+      "bacc_pct": 40.83333611488342
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "011",
+      "confusion": [
+        [
+          164,
+          223,
+          13
+        ],
+        [
+          93,
+          293,
+          14
+        ],
+        [
+          115,
+          252,
+          33
+        ]
+      ],
+      "bacc_pct": 40.83333611488342
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "011",
+      "confusion": [
+        [
+          166,
+          222,
+          12
+        ],
+        [
+          96,
+          291,
+          13
+        ],
+        [
+          116,
+          253,
+          31
+        ]
+      ],
+      "bacc_pct": 40.666669607162476
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "011",
+      "confusion": [
+        [
+          164,
+          223,
+          13
+        ],
+        [
+          92,
+          294,
+          14
+        ],
+        [
+          112,
+          255,
+          33
+        ]
+      ],
+      "bacc_pct": 40.91666638851166
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "011",
+      "confusion": [
+        [
+          165,
+          223,
+          12
+        ],
+        [
+          93,
+          294,
+          13
+        ],
+        [
+          116,
+          253,
+          31
+        ]
+      ],
+      "bacc_pct": 40.83333611488342
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "011",
+      "confusion": [
+        [
+          164,
+          223,
+          13
+        ],
+        [
+          93,
+          293,
+          14
+        ],
+        [
+          115,
+          253,
+          32
+        ]
+      ],
+      "bacc_pct": 40.75000286102295
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          164,
+          224,
+          12
+        ],
+        [
+          93,
+          294,
+          13
+        ],
+        [
+          116,
+          253,
+          31
+        ]
+      ],
+      "bacc_pct": 40.75000286102295
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "111",
+      "confusion": [
+        [
+          241,
+          87,
+          72
+        ],
+        [
+          146,
+          137,
+          117
+        ],
+        [
+          137,
+          79,
+          184
+        ]
+      ],
+      "bacc_pct": 46.83333337306976
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          238,
+          91,
+          71
+        ],
+        [
+          146,
+          140,
+          114
+        ],
+        [
+          138,
+          85,
+          177
+        ]
+      ],
+      "bacc_pct": 46.25000357627869
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          239,
+          89,
+          72
+        ],
+        [
+          145,
+          139,
+          116
+        ],
+        [
+          138,
+          83,
+          179
+        ]
+      ],
+      "bacc_pct": 46.416670083999634
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "111",
+      "confusion": [
+        [
+          239,
+          90,
+          71
+        ],
+        [
+          146,
+          140,
+          114
+        ],
+        [
+          139,
+          84,
+          177
+        ]
+      ],
+      "bacc_pct": 46.33333384990692
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "111",
+      "confusion": [
+        [
+          239,
+          90,
+          71
+        ],
+        [
+          146,
+          140,
+          114
+        ],
+        [
+          139,
+          84,
+          177
+        ]
+      ],
+      "bacc_pct": 46.33333384990692
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "111",
+      "confusion": [
+        [
+          238,
+          92,
+          70
+        ],
+        [
+          144,
+          143,
+          113
+        ],
+        [
+          138,
+          90,
+          172
+        ]
+      ],
+      "bacc_pct": 46.08333706855774
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "111",
+      "confusion": [
+        [
+          238,
+          91,
+          71
+        ],
+        [
+          145,
+          140,
+          115
+        ],
+        [
+          138,
+          85,
+          177
+        ]
+      ],
+      "bacc_pct": 46.25000357627869
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "111",
+      "confusion": [
+        [
+          238,
+          92,
+          70
+        ],
+        [
+          146,
+          142,
+          112
+        ],
+        [
+          138,
+          90,
+          172
+        ]
+      ],
+      "bacc_pct": 46.000003814697266
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "111",
+      "confusion": [
+        [
+          239,
+          90,
+          71
+        ],
+        [
+          147,
+          141,
+          112
+        ],
+        [
+          139,
+          85,
+          176
+        ]
+      ],
+      "bacc_pct": 46.33333384990692
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          238,
+          92,
+          70
+        ],
+        [
+          146,
+          142,
+          112
+        ],
+        [
+          138,
+          90,
+          172
+        ]
+      ],
+      "bacc_pct": 46.000003814697266
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          214,
+          96,
+          90
+        ],
+        [
+          128,
+          159,
+          113
+        ],
+        [
+          104,
+          163,
+          133
+        ]
+      ],
+      "bacc_pct": 42.16667115688324
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          221,
+          94,
+          85
+        ],
+        [
+          127,
+          160,
+          113
+        ],
+        [
+          105,
+          165,
+          130
+        ]
+      ],
+      "bacc_pct": 42.58333444595337
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          216,
+          96,
+          88
+        ],
+        [
+          127,
+          160,
+          113
+        ],
+        [
+          105,
+          163,
+          132
+        ]
+      ],
+      "bacc_pct": 42.33333468437195
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          220,
+          94,
+          86
+        ],
+        [
+          133,
+          154,
+          113
+        ],
+        [
+          106,
+          163,
+          131
+        ]
+      ],
+      "bacc_pct": 42.08333492279053
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "shuffled",
+      "confusion": [
+        [
+          221,
+          94,
+          85
+        ],
+        [
+          132,
+          155,
+          113
+        ],
+        [
+          105,
+          163,
+          132
+        ]
+      ],
+      "bacc_pct": 42.33333468437195
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "shuffled",
+      "confusion": [
+        [
+          221,
+          95,
+          84
+        ],
+        [
+          132,
+          155,
+          113
+        ],
+        [
+          109,
+          159,
+          132
+        ]
+      ],
+      "bacc_pct": 42.33333468437195
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "shuffled",
+      "confusion": [
+        [
+          216,
+          97,
+          87
+        ],
+        [
+          129,
+          158,
+          113
+        ],
+        [
+          104,
+          163,
+          133
+        ]
+      ],
+      "bacc_pct": 42.250001430511475
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          221,
+          94,
+          85
+        ],
+        [
+          133,
+          154,
+          113
+        ],
+        [
+          110,
+          161,
+          129
+        ]
+      ],
+      "bacc_pct": 42.000001668930054
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "shuffled",
+      "confusion": [
+        [
+          220,
+          94,
+          86
+        ],
+        [
+          135,
+          152,
+          113
+        ],
+        [
+          106,
+          162,
+          132
+        ]
+      ],
+      "bacc_pct": 42.000001668930054
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          223,
+          93,
+          84
+        ],
+        [
+          136,
+          150,
+          114
+        ],
+        [
+          110,
+          160,
+          130
+        ]
+      ],
+      "bacc_pct": 41.91666543483734
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "011",
+      "confusion": [
+        [
+          29,
+          136,
+          235
+        ],
+        [
+          20,
+          112,
+          268
+        ],
+        [
+          4,
+          69,
+          327
+        ]
+      ],
+      "bacc_pct": 38.999998569488525
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          23,
+          141,
+          236
+        ],
+        [
+          20,
+          112,
+          268
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.499999046325684
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          24,
+          140,
+          236
+        ],
+        [
+          20,
+          111,
+          269
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.499999046325684
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "011",
+      "confusion": [
+        [
+          26,
+          141,
+          233
+        ],
+        [
+          20,
+          115,
+          265
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.999998569488525
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "011",
+      "confusion": [
+        [
+          27,
+          138,
+          235
+        ],
+        [
+          20,
+          112,
+          268
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.83333206176758
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "011",
+      "confusion": [
+        [
+          23,
+          141,
+          236
+        ],
+        [
+          19,
+          115,
+          266
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.75000178813934
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "011",
+      "confusion": [
+        [
+          24,
+          142,
+          234
+        ],
+        [
+          20,
+          115,
+          265
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.83333206176758
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "011",
+      "confusion": [
+        [
+          22,
+          144,
+          234
+        ],
+        [
+          17,
+          118,
+          265
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.91666829586029
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "011",
+      "confusion": [
+        [
+          24,
+          142,
+          234
+        ],
+        [
+          20,
+          113,
+          267
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.66666555404663
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          22,
+          141,
+          237
+        ],
+        [
+          19,
+          115,
+          266
+        ],
+        [
+          3,
+          70,
+          327
+        ]
+      ],
+      "bacc_pct": 38.66666555404663
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "111",
+      "confusion": [
+        [
+          173,
+          64,
+          163
+        ],
+        [
+          81,
+          89,
+          230
+        ],
+        [
+          70,
+          40,
+          290
+        ]
+      ],
+      "bacc_pct": 46.00000083446503
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          65,
+          165
+        ],
+        [
+          80,
+          90,
+          230
+        ],
+        [
+          67,
+          42,
+          291
+        ]
+      ],
+      "bacc_pct": 45.91667056083679
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          171,
+          65,
+          164
+        ],
+        [
+          80,
+          90,
+          230
+        ],
+        [
+          69,
+          41,
+          290
+        ]
+      ],
+      "bacc_pct": 45.91667056083679
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          66,
+          164
+        ],
+        [
+          79,
+          92,
+          229
+        ],
+        [
+          67,
+          43,
+          290
+        ]
+      ],
+      "bacc_pct": 46.000003814697266
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          65,
+          165
+        ],
+        [
+          80,
+          90,
+          230
+        ],
+        [
+          67,
+          42,
+          291
+        ]
+      ],
+      "bacc_pct": 45.91667056083679
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "111",
+      "confusion": [
+        [
+          167,
+          71,
+          162
+        ],
+        [
+          78,
+          93,
+          229
+        ],
+        [
+          68,
+          44,
+          288
+        ]
+      ],
+      "bacc_pct": 45.66666781902313
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          68,
+          162
+        ],
+        [
+          79,
+          92,
+          229
+        ],
+        [
+          68,
+          43,
+          289
+        ]
+      ],
+      "bacc_pct": 45.91667056083679
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "111",
+      "confusion": [
+        [
+          168,
+          69,
+          163
+        ],
+        [
+          78,
+          93,
+          229
+        ],
+        [
+          68,
+          44,
+          288
+        ]
+      ],
+      "bacc_pct": 45.74999809265137
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          67,
+          163
+        ],
+        [
+          78,
+          93,
+          229
+        ],
+        [
+          67,
+          43,
+          290
+        ]
+      ],
+      "bacc_pct": 46.08333706855774
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          168,
+          69,
+          163
+        ],
+        [
+          78,
+          93,
+          229
+        ],
+        [
+          68,
+          43,
+          289
+        ]
+      ],
+      "bacc_pct": 45.83333432674408
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          103,
+          34,
+          263
+        ],
+        [
+          66,
+          21,
+          313
+        ]
+      ],
+      "bacc_pct": 41.75000190734863
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          101,
+          34,
+          265
+        ],
+        [
+          67,
+          21,
+          312
+        ]
+      ],
+      "bacc_pct": 41.66666865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          102,
+          34,
+          264
+        ],
+        [
+          67,
+          21,
+          312
+        ]
+      ],
+      "bacc_pct": 41.66666865348816
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          101,
+          35,
+          264
+        ],
+        [
+          65,
+          22,
+          313
+        ]
+      ],
+      "bacc_pct": 41.833335161209106
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          101,
+          33,
+          266
+        ],
+        [
+          65,
+          21,
+          314
+        ]
+      ],
+      "bacc_pct": 41.75000190734863
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "shuffled",
+      "confusion": [
+        [
+          157,
+          25,
+          218
+        ],
+        [
+          102,
+          36,
+          262
+        ],
+        [
+          65,
+          23,
+          312
+        ]
+      ],
+      "bacc_pct": 42.08333492279053
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          101,
+          36,
+          263
+        ],
+        [
+          66,
+          22,
+          312
+        ]
+      ],
+      "bacc_pct": 41.833335161209106
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          156,
+          25,
+          219
+        ],
+        [
+          102,
+          35,
+          263
+        ],
+        [
+          65,
+          23,
+          312
+        ]
+      ],
+      "bacc_pct": 41.91666543483734
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          25,
+          221
+        ],
+        [
+          101,
+          34,
+          265
+        ],
+        [
+          65,
+          22,
+          313
+        ]
+      ],
+      "bacc_pct": 41.75000190734863
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          155,
+          25,
+          220
+        ],
+        [
+          102,
+          34,
+          264
+        ],
+        [
+          64,
+          23,
+          313
+        ]
+      ],
+      "bacc_pct": 41.833338141441345
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "011",
+      "confusion": [
+        [
+          154,
+          4,
+          242
+        ],
+        [
+          103,
+          1,
+          296
+        ],
+        [
+          75,
+          1,
+          324
+        ]
+      ],
+      "bacc_pct": 39.916667342185974
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          145,
+          4,
+          251
+        ],
+        [
+          100,
+          1,
+          299
+        ],
+        [
+          76,
+          1,
+          323
+        ]
+      ],
+      "bacc_pct": 39.08333778381348
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          148,
+          4,
+          248
+        ],
+        [
+          99,
+          1,
+          300
+        ],
+        [
+          75,
+          1,
+          324
+        ]
+      ],
+      "bacc_pct": 39.41667079925537
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "011",
+      "confusion": [
+        [
+          150,
+          4,
+          246
+        ],
+        [
+          104,
+          1,
+          295
+        ],
+        [
+          76,
+          1,
+          323
+        ]
+      ],
+      "bacc_pct": 39.500004053115845
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "011",
+      "confusion": [
+        [
+          149,
+          4,
+          247
+        ],
+        [
+          104,
+          1,
+          295
+        ],
+        [
+          76,
+          1,
+          323
+        ]
+      ],
+      "bacc_pct": 39.41667079925537
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "011",
+      "confusion": [
+        [
+          139,
+          4,
+          257
+        ],
+        [
+          100,
+          1,
+          299
+        ],
+        [
+          75,
+          1,
+          324
+        ]
+      ],
+      "bacc_pct": 38.66667151451111
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "011",
+      "confusion": [
+        [
+          149,
+          4,
+          247
+        ],
+        [
+          103,
+          1,
+          296
+        ],
+        [
+          76,
+          1,
+          323
+        ]
+      ],
+      "bacc_pct": 39.41667079925537
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "011",
+      "confusion": [
+        [
+          138,
+          4,
+          258
+        ],
+        [
+          100,
+          1,
+          299
+        ],
+        [
+          74,
+          2,
+          324
+        ]
+      ],
+      "bacc_pct": 38.583335280418396
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "011",
+      "confusion": [
+        [
+          149,
+          4,
+          247
+        ],
+        [
+          102,
+          1,
+          297
+        ],
+        [
+          76,
+          1,
+          323
+        ]
+      ],
+      "bacc_pct": 39.41667079925537
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "011",
+      "confusion": [
+        [
+          137,
+          4,
+          259
+        ],
+        [
+          98,
+          1,
+          301
+        ],
+        [
+          69,
+          1,
+          330
+        ]
+      ],
+      "bacc_pct": 39.000004529953
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "111",
+      "confusion": [
+        [
+          262,
+          20,
+          118
+        ],
+        [
+          159,
+          49,
+          192
+        ],
+        [
+          134,
+          12,
+          254
+        ]
+      ],
+      "bacc_pct": 47.083330154418945
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          259,
+          21,
+          120
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          132,
+          13,
+          255
+        ]
+      ],
+      "bacc_pct": 46.916669607162476
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          259,
+          21,
+          120
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          133,
+          12,
+          255
+        ]
+      ],
+      "bacc_pct": 46.916669607162476
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "111",
+      "confusion": [
+        [
+          259,
+          22,
+          119
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          133,
+          13,
+          254
+        ]
+      ],
+      "bacc_pct": 46.83333337306976
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "111",
+      "confusion": [
+        [
+          259,
+          21,
+          120
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          132,
+          13,
+          255
+        ]
+      ],
+      "bacc_pct": 46.916669607162476
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "111",
+      "confusion": [
+        [
+          258,
+          23,
+          119
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          129,
+          15,
+          256
+        ]
+      ],
+      "bacc_pct": 46.916669607162476
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "111",
+      "confusion": [
+        [
+          259,
+          22,
+          119
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          132,
+          13,
+          255
+        ]
+      ],
+      "bacc_pct": 46.916669607162476
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "111",
+      "confusion": [
+        [
+          257,
+          24,
+          119
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          130,
+          15,
+          255
+        ]
+      ],
+      "bacc_pct": 46.74999713897705
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "111",
+      "confusion": [
+        [
+          259,
+          22,
+          119
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          133,
+          13,
+          254
+        ]
+      ],
+      "bacc_pct": 46.83333337306976
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "111",
+      "confusion": [
+        [
+          258,
+          23,
+          119
+        ],
+        [
+          158,
+          49,
+          193
+        ],
+        [
+          129,
+          14,
+          257
+        ]
+      ],
+      "bacc_pct": 46.99999690055847
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 0,
+      "instruction": "This is a motor imagery decoding task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          242,
+          46,
+          112
+        ],
+        [
+          174,
+          62,
+          164
+        ],
+        [
+          134,
+          60,
+          206
+        ]
+      ],
+      "bacc_pct": 42.500001192092896
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 1,
+      "instruction": "Decode motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          241,
+          49,
+          110
+        ],
+        [
+          169,
+          68,
+          163
+        ],
+        [
+          130,
+          67,
+          203
+        ]
+      ],
+      "bacc_pct": 42.66666769981384
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 2,
+      "instruction": "Please decode the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          243,
+          46,
+          111
+        ],
+        [
+          173,
+          62,
+          165
+        ],
+        [
+          134,
+          61,
+          205
+        ]
+      ],
+      "bacc_pct": 42.500001192092896
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 3,
+      "instruction": "Classify the motor imagery task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          241,
+          49,
+          110
+        ],
+        [
+          169,
+          69,
+          162
+        ],
+        [
+          130,
+          69,
+          201
+        ]
+      ],
+      "bacc_pct": 42.58333444595337
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 4,
+      "instruction": "Identify the motor imagery class",
+      "method": "shuffled",
+      "confusion": [
+        [
+          240,
+          52,
+          108
+        ],
+        [
+          169,
+          69,
+          162
+        ],
+        [
+          129,
+          70,
+          201
+        ]
+      ],
+      "bacc_pct": 42.500001192092896
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 5,
+      "instruction": "Predict the type of imagined movement",
+      "method": "shuffled",
+      "confusion": [
+        [
+          242,
+          45,
+          113
+        ],
+        [
+          172,
+          64,
+          164
+        ],
+        [
+          133,
+          62,
+          205
+        ]
+      ],
+      "bacc_pct": 42.58333444595337
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 6,
+      "instruction": "Determine which motor imagery action is performed",
+      "method": "shuffled",
+      "confusion": [
+        [
+          243,
+          45,
+          112
+        ],
+        [
+          172,
+          64,
+          164
+        ],
+        [
+          133,
+          63,
+          204
+        ]
+      ],
+      "bacc_pct": 42.58333444595337
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 7,
+      "instruction": "Infer the imagined motor action from the EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          241,
+          49,
+          110
+        ],
+        [
+          170,
+          67,
+          163
+        ],
+        [
+          130,
+          67,
+          203
+        ]
+      ],
+      "bacc_pct": 42.58333444595337
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 8,
+      "instruction": "Which motor imagery category does this trial belong to",
+      "method": "shuffled",
+      "confusion": [
+        [
+          240,
+          52,
+          108
+        ],
+        [
+          169,
+          69,
+          162
+        ],
+        [
+          129,
+          70,
+          201
+        ]
+      ],
+      "bacc_pct": 42.500001192092896
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "MI_BCIC_Upperlimb",
+      "prompt_id": 9,
+      "instruction": "Analyze this EEG and classify the motor imagery",
+      "method": "shuffled",
+      "confusion": [
+        [
+          241,
+          51,
+          108
+        ],
+        [
+          168,
+          70,
+          162
+        ],
+        [
+          129,
+          70,
+          201
+        ]
+      ],
+      "bacc_pct": 42.66666769981384
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "011",
+      "confusion": [
+        [
+          1161,
+          304,
+          845
+        ],
+        [
+          1197,
+          1129,
+          314
+        ],
+        [
+          464,
+          253,
+          1953
+        ]
+      ],
+      "bacc_pct": 55.39032220840454
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "011",
+      "confusion": [
+        [
+          1201,
+          286,
+          823
+        ],
+        [
+          1252,
+          1091,
+          297
+        ],
+        [
+          483,
+          246,
+          1941
+        ]
+      ],
+      "bacc_pct": 55.33791780471802
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "011",
+      "confusion": [
+        [
+          1199,
+          287,
+          824
+        ],
+        [
+          1251,
+          1091,
+          298
+        ],
+        [
+          485,
+          247,
+          1938
+        ]
+      ],
+      "bacc_pct": 55.27160167694092
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "011",
+      "confusion": [
+        [
+          1191,
+          300,
+          819
+        ],
+        [
+          1232,
+          1117,
+          291
+        ],
+        [
+          482,
+          251,
+          1937
+        ]
+      ],
+      "bacc_pct": 55.471956729888916
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "011",
+      "confusion": [
+        [
+          1182,
+          301,
+          827
+        ],
+        [
+          1222,
+          1121,
+          297
+        ],
+        [
+          478,
+          252,
+          1940
+        ]
+      ],
+      "bacc_pct": 55.43004274368286
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "011",
+      "confusion": [
+        [
+          1205,
+          301,
+          804
+        ],
+        [
+          1238,
+          1117,
+          285
+        ],
+        [
+          490,
+          253,
+          1927
+        ]
+      ],
+      "bacc_pct": 55.54913282394409
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "011",
+      "confusion": [
+        [
+          1193,
+          287,
+          830
+        ],
+        [
+          1240,
+          1097,
+          303
+        ],
+        [
+          481,
+          246,
+          1943
+        ]
+      ],
+      "bacc_pct": 55.323201417922974
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "011",
+      "confusion": [
+        [
+          1201,
+          286,
+          823
+        ],
+        [
+          1249,
+          1093,
+          298
+        ],
+        [
+          484,
+          248,
+          1938
+        ]
+      ],
+      "bacc_pct": 55.32571077346802
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "011",
+      "confusion": [
+        [
+          1197,
+          284,
+          829
+        ],
+        [
+          1255,
+          1086,
+          299
+        ],
+        [
+          480,
+          245,
+          1945
+        ]
+      ],
+      "bacc_pct": 55.26699423789978
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "011",
+      "confusion": [
+        [
+          1171,
+          300,
+          839
+        ],
+        [
+          1216,
+          1113,
+          311
+        ],
+        [
+          474,
+          250,
+          1946
+        ]
+      ],
+      "bacc_pct": 55.24521470069885
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "111",
+      "confusion": [
+        [
+          296,
+          723,
+          1291
+        ],
+        [
+          156,
+          2047,
+          437
+        ],
+        [
+          42,
+          441,
+          2187
+        ]
+      ],
+      "bacc_pct": 57.42061138153076
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "111",
+      "confusion": [
+        [
+          307,
+          716,
+          1287
+        ],
+        [
+          162,
+          2044,
+          434
+        ],
+        [
+          45,
+          441,
+          2184
+        ]
+      ],
+      "bacc_pct": 57.50401020050049
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "111",
+      "confusion": [
+        [
+          309,
+          716,
+          1285
+        ],
+        [
+          163,
+          2039,
+          438
+        ],
+        [
+          46,
+          440,
+          2184
+        ]
+      ],
+      "bacc_pct": 57.469743490219116
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "111",
+      "confusion": [
+        [
+          307,
+          716,
+          1287
+        ],
+        [
+          163,
+          2040,
+          437
+        ],
+        [
+          46,
+          439,
+          2185
+        ]
+      ],
+      "bacc_pct": 57.465994358062744
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "111",
+      "confusion": [
+        [
+          307,
+          717,
+          1286
+        ],
+        [
+          162,
+          2041,
+          437
+        ],
+        [
+          45,
+          441,
+          2184
+        ]
+      ],
+      "bacc_pct": 57.466137409210205
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "111",
+      "confusion": [
+        [
+          310,
+          716,
+          1284
+        ],
+        [
+          162,
+          2046,
+          432
+        ],
+        [
+          46,
+          441,
+          2183
+        ]
+      ],
+      "bacc_pct": 57.56007432937622
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "111",
+      "confusion": [
+        [
+          310,
+          714,
+          1286
+        ],
+        [
+          163,
+          2038,
+          439
+        ],
+        [
+          48,
+          440,
+          2182
+        ]
+      ],
+      "bacc_pct": 57.44657516479492
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "111",
+      "confusion": [
+        [
+          310,
+          716,
+          1284
+        ],
+        [
+          162,
+          2042,
+          436
+        ],
+        [
+          46,
+          440,
+          2184
+        ]
+      ],
+      "bacc_pct": 57.522052526474
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "111",
+      "confusion": [
+        [
+          308,
+          714,
+          1288
+        ],
+        [
+          160,
+          2041,
+          439
+        ],
+        [
+          46,
+          440,
+          2184
+        ]
+      ],
+      "bacc_pct": 57.48056769371033
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "111",
+      "confusion": [
+        [
+          307,
+          717,
+          1286
+        ],
+        [
+          159,
+          2042,
+          439
+        ],
+        [
+          45,
+          441,
+          2184
+        ]
+      ],
+      "bacc_pct": 57.47876167297363
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          620,
+          337,
+          1353
+        ],
+        [
+          1149,
+          527,
+          964
+        ],
+        [
+          237,
+          192,
+          2241
+        ]
+      ],
+      "bacc_pct": 43.57817769050598
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          633,
+          327,
+          1350
+        ],
+        [
+          1178,
+          504,
+          958
+        ],
+        [
+          242,
+          182,
+          2246
+        ]
+      ],
+      "bacc_pct": 43.5377836227417
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          634,
+          327,
+          1349
+        ],
+        [
+          1176,
+          507,
+          957
+        ],
+        [
+          243,
+          186,
+          2241
+        ]
+      ],
+      "bacc_pct": 43.52767467498779
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "shuffled",
+      "confusion": [
+        [
+          625,
+          333,
+          1352
+        ],
+        [
+          1157,
+          521,
+          962
+        ],
+        [
+          238,
+          190,
+          2242
+        ]
+      ],
+      "bacc_pct": 43.58705282211304
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "shuffled",
+      "confusion": [
+        [
+          621,
+          333,
+          1356
+        ],
+        [
+          1153,
+          519,
+          968
+        ],
+        [
+          236,
+          190,
+          2244
+        ]
+      ],
+      "bacc_pct": 43.529051542282104
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "shuffled",
+      "confusion": [
+        [
+          628,
+          334,
+          1348
+        ],
+        [
+          1151,
+          523,
+          966
+        ],
+        [
+          237,
+          189,
+          2244
+        ]
+      ],
+      "bacc_pct": 43.68056654930115
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          622,
+          340,
+          1348
+        ],
+        [
+          1145,
+          531,
+          964
+        ],
+        [
+          239,
+          195,
+          2236
+        ]
+      ],
+      "bacc_pct": 43.595120310783386
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "shuffled",
+      "confusion": [
+        [
+          634,
+          329,
+          1347
+        ],
+        [
+          1176,
+          513,
+          951
+        ],
+        [
+          241,
+          187,
+          2242
+        ]
+      ],
+      "bacc_pct": 43.61591935157776
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "shuffled",
+      "confusion": [
+        [
+          612,
+          345,
+          1353
+        ],
+        [
+          1124,
+          534,
+          982
+        ],
+        [
+          235,
+          195,
+          2240
+        ]
+      ],
+      "bacc_pct": 43.538638949394226
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "shuffled",
+      "confusion": [
+        [
+          634,
+          329,
+          1347
+        ],
+        [
+          1175,
+          516,
+          949
+        ],
+        [
+          242,
+          188,
+          2240
+        ]
+      ],
+      "bacc_pct": 43.62882971763611
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "011",
+      "confusion": [
+        [
+          1802,
+          169,
+          339
+        ],
+        [
+          1979,
+          552,
+          109
+        ],
+        [
+          1009,
+          152,
+          1509
+        ]
+      ],
+      "bacc_pct": 51.81154012680054
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "011",
+      "confusion": [
+        [
+          1823,
+          154,
+          333
+        ],
+        [
+          2019,
+          513,
+          108
+        ],
+        [
+          1023,
+          141,
+          1506
+        ]
+      ],
+      "bacc_pct": 51.5846848487854
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "011",
+      "confusion": [
+        [
+          1814,
+          162,
+          334
+        ],
+        [
+          2003,
+          530,
+          107
+        ],
+        [
+          1015,
+          149,
+          1506
+        ]
+      ],
+      "bacc_pct": 51.669466495513916
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "011",
+      "confusion": [
+        [
+          1812,
+          164,
+          334
+        ],
+        [
+          1998,
+          536,
+          106
+        ],
+        [
+          1014,
+          151,
+          1505
+        ]
+      ],
+      "bacc_pct": 51.70388221740723
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "011",
+      "confusion": [
+        [
+          1800,
+          165,
+          345
+        ],
+        [
+          1994,
+          534,
+          112
+        ],
+        [
+          1011,
+          147,
+          1512
+        ]
+      ],
+      "bacc_pct": 51.592856645584106
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "011",
+      "confusion": [
+        [
+          1814,
+          163,
+          333
+        ],
+        [
+          2001,
+          534,
+          105
+        ],
+        [
+          1016,
+          150,
+          1504
+        ]
+      ],
+      "bacc_pct": 51.69500112533569
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "011",
+      "confusion": [
+        [
+          1811,
+          159,
+          340
+        ],
+        [
+          2005,
+          528,
+          107
+        ],
+        [
+          1014,
+          145,
+          1511
+        ]
+      ],
+      "bacc_pct": 51.66334509849548
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "011",
+      "confusion": [
+        [
+          1819,
+          154,
+          337
+        ],
+        [
+          2021,
+          512,
+          107
+        ],
+        [
+          1017,
+          141,
+          1512
+        ]
+      ],
+      "bacc_pct": 51.589250564575195
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "011",
+      "confusion": [
+        [
+          1824,
+          153,
+          333
+        ],
+        [
+          2016,
+          517,
+          107
+        ],
+        [
+          1020,
+          143,
+          1507
+        ]
+      ],
+      "bacc_pct": 51.66211128234863
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "011",
+      "confusion": [
+        [
+          1810,
+          160,
+          340
+        ],
+        [
+          2000,
+          531,
+          109
+        ],
+        [
+          1011,
+          147,
+          1512
+        ]
+      ],
+      "bacc_pct": 51.69927477836609
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "111",
+      "confusion": [
+        [
+          1157,
+          468,
+          685
+        ],
+        [
+          1096,
+          1348,
+          196
+        ],
+        [
+          397,
+          322,
+          1951
+        ]
+      ],
+      "bacc_pct": 58.072781562805176
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "111",
+      "confusion": [
+        [
+          1165,
+          460,
+          685
+        ],
+        [
+          1106,
+          1338,
+          196
+        ],
+        [
+          400,
+          319,
+          1951
+        ]
+      ],
+      "bacc_pct": 58.06196331977844
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "111",
+      "confusion": [
+        [
+          1160,
+          466,
+          684
+        ],
+        [
+          1105,
+          1338,
+          197
+        ],
+        [
+          397,
+          320,
+          1953
+        ]
+      ],
+      "bacc_pct": 58.01478028297424
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "111",
+      "confusion": [
+        [
+          1159,
+          466,
+          685
+        ],
+        [
+          1110,
+          1334,
+          196
+        ],
+        [
+          396,
+          322,
+          1952
+        ]
+      ],
+      "bacc_pct": 57.93735980987549
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "111",
+      "confusion": [
+        [
+          1162,
+          464,
+          684
+        ],
+        [
+          1107,
+          1336,
+          197
+        ],
+        [
+          397,
+          321,
+          1952
+        ]
+      ],
+      "bacc_pct": 58.00590515136719
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "111",
+      "confusion": [
+        [
+          1161,
+          465,
+          684
+        ],
+        [
+          1103,
+          1343,
+          194
+        ],
+        [
+          401,
+          322,
+          1947
+        ]
+      ],
+      "bacc_pct": 58.01743268966675
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "111",
+      "confusion": [
+        [
+          1166,
+          462,
+          682
+        ],
+        [
+          1109,
+          1334,
+          197
+        ],
+        [
+          397,
+          321,
+          1952
+        ]
+      ],
+      "bacc_pct": 58.03837180137634
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "111",
+      "confusion": [
+        [
+          1166,
+          460,
+          684
+        ],
+        [
+          1110,
+          1333,
+          197
+        ],
+        [
+          399,
+          319,
+          1952
+        ]
+      ],
+      "bacc_pct": 58.02574157714844
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "111",
+      "confusion": [
+        [
+          1166,
+          462,
+          682
+        ],
+        [
+          1108,
+          1336,
+          196
+        ],
+        [
+          401,
+          319,
+          1950
+        ]
+      ],
+      "bacc_pct": 58.038657903671265
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "111",
+      "confusion": [
+        [
+          1166,
+          463,
+          681
+        ],
+        [
+          1109,
+          1335,
+          196
+        ],
+        [
+          399,
+          320,
+          1951
+        ]
+      ],
+      "bacc_pct": 58.038514852523804
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          774,
+          839,
+          697
+        ],
+        [
+          1184,
+          1177,
+          279
+        ],
+        [
+          328,
+          594,
+          1748
+        ]
+      ],
+      "bacc_pct": 47.852665185928345
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          775,
+          841,
+          694
+        ],
+        [
+          1176,
+          1188,
+          276
+        ],
+        [
+          327,
+          594,
+          1749
+        ]
+      ],
+      "bacc_pct": 48.01846444606781
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          780,
+          836,
+          694
+        ],
+        [
+          1186,
+          1178,
+          276
+        ],
+        [
+          326,
+          594,
+          1750
+        ]
+      ],
+      "bacc_pct": 47.976839542388916
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "shuffled",
+      "confusion": [
+        [
+          785,
+          830,
+          695
+        ],
+        [
+          1195,
+          1168,
+          277
+        ],
+        [
+          328,
+          590,
+          1752
+        ]
+      ],
+      "bacc_pct": 47.94769287109375
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "shuffled",
+      "confusion": [
+        [
+          780,
+          837,
+          693
+        ],
+        [
+          1189,
+          1177,
+          274
+        ],
+        [
+          329,
+          596,
+          1745
+        ]
+      ],
+      "bacc_pct": 47.90179133415222
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "shuffled",
+      "confusion": [
+        [
+          775,
+          841,
+          694
+        ],
+        [
+          1176,
+          1186,
+          278
+        ],
+        [
+          323,
+          599,
+          1748
+        ]
+      ],
+      "bacc_pct": 47.98073172569275
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          787,
+          830,
+          693
+        ],
+        [
+          1194,
+          1172,
+          274
+        ],
+        [
+          331,
+          595,
+          1744
+        ]
+      ],
+      "bacc_pct": 47.92718589305878
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "shuffled",
+      "confusion": [
+        [
+          781,
+          838,
+          691
+        ],
+        [
+          1187,
+          1182,
+          271
+        ],
+        [
+          327,
+          595,
+          1748
+        ]
+      ],
+      "bacc_pct": 48.016804456710815
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "shuffled",
+      "confusion": [
+        [
+          775,
+          839,
+          696
+        ],
+        [
+          1184,
+          1178,
+          278
+        ],
+        [
+          328,
+          594,
+          1748
+        ]
+      ],
+      "bacc_pct": 47.879719734191895
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "shuffled",
+      "confusion": [
+        [
+          783,
+          835,
+          692
+        ],
+        [
+          1197,
+          1172,
+          271
+        ],
+        [
+          331,
+          593,
+          1746
+        ]
+      ],
+      "bacc_pct": 47.89443016052246
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "011",
+      "confusion": [
+        [
+          483,
+          5,
+          1822
+        ],
+        [
+          817,
+          68,
+          1755
+        ],
+        [
+          120,
+          13,
+          2537
+        ]
+      ],
+      "bacc_pct": 39.501190185546875
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "011",
+      "confusion": [
+        [
+          516,
+          5,
+          1789
+        ],
+        [
+          859,
+          63,
+          1718
+        ],
+        [
+          130,
+          13,
+          2527
+        ]
+      ],
+      "bacc_pct": 39.789408445358276
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "011",
+      "confusion": [
+        [
+          508,
+          5,
+          1797
+        ],
+        [
+          843,
+          65,
+          1732
+        ],
+        [
+          126,
+          14,
+          2530
+        ]
+      ],
+      "bacc_pct": 39.73667621612549
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "011",
+      "confusion": [
+        [
+          512,
+          5,
+          1793
+        ],
+        [
+          846,
+          70,
+          1724
+        ],
+        [
+          128,
+          14,
+          2528
+        ]
+      ],
+      "bacc_pct": 39.83255624771118
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "011",
+      "confusion": [
+        [
+          503,
+          5,
+          1802
+        ],
+        [
+          837,
+          65,
+          1738
+        ],
+        [
+          125,
+          14,
+          2531
+        ]
+      ],
+      "bacc_pct": 39.67700898647308
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "011",
+      "confusion": [
+        [
+          518,
+          5,
+          1787
+        ],
+        [
+          869,
+          66,
+          1705
+        ],
+        [
+          133,
+          14,
+          2523
+        ]
+      ],
+      "bacc_pct": 39.80620801448822
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "011",
+      "confusion": [
+        [
+          514,
+          5,
+          1791
+        ],
+        [
+          849,
+          63,
+          1728
+        ],
+        [
+          126,
+          13,
+          2531
+        ]
+      ],
+      "bacc_pct": 39.81048762798309
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "011",
+      "confusion": [
+        [
+          509,
+          5,
+          1796
+        ],
+        [
+          845,
+          63,
+          1732
+        ],
+        [
+          126,
+          13,
+          2531
+        ]
+      ],
+      "bacc_pct": 39.738333225250244
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "011",
+      "confusion": [
+        [
+          515,
+          5,
+          1790
+        ],
+        [
+          852,
+          63,
+          1725
+        ],
+        [
+          128,
+          13,
+          2529
+        ]
+      ],
+      "bacc_pct": 39.799949526786804
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "011",
+      "confusion": [
+        [
+          502,
+          5,
+          1803
+        ],
+        [
+          837,
+          65,
+          1738
+        ],
+        [
+          124,
+          13,
+          2533
+        ]
+      ],
+      "bacc_pct": 39.68754708766937
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "111",
+      "confusion": [
+        [
+          1452,
+          264,
+          594
+        ],
+        [
+          1478,
+          998,
+          164
+        ],
+        [
+          485,
+          220,
+          1965
+        ]
+      ],
+      "bacc_pct": 58.08522701263428
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "111",
+      "confusion": [
+        [
+          1474,
+          259,
+          577
+        ],
+        [
+          1515,
+          969,
+          156
+        ],
+        [
+          503,
+          214,
+          1953
+        ]
+      ],
+      "bacc_pct": 57.88671374320984
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "111",
+      "confusion": [
+        [
+          1473,
+          259,
+          578
+        ],
+        [
+          1509,
+          975,
+          156
+        ],
+        [
+          501,
+          216,
+          1953
+        ]
+      ],
+      "bacc_pct": 57.94804096221924
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "111",
+      "confusion": [
+        [
+          1474,
+          260,
+          576
+        ],
+        [
+          1515,
+          971,
+          154
+        ],
+        [
+          501,
+          218,
+          1951
+        ]
+      ],
+      "bacc_pct": 57.88699984550476
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "111",
+      "confusion": [
+        [
+          1477,
+          257,
+          576
+        ],
+        [
+          1519,
+          965,
+          156
+        ],
+        [
+          503,
+          214,
+          1953
+        ]
+      ],
+      "bacc_pct": 57.87949562072754
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "111",
+      "confusion": [
+        [
+          1479,
+          257,
+          574
+        ],
+        [
+          1528,
+          958,
+          154
+        ],
+        [
+          505,
+          214,
+          1951
+        ]
+      ],
+      "bacc_pct": 57.7950119972229
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "111",
+      "confusion": [
+        [
+          1476,
+          257,
+          577
+        ],
+        [
+          1523,
+          961,
+          156
+        ],
+        [
+          504,
+          213,
+          1953
+        ]
+      ],
+      "bacc_pct": 57.81456232070923
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "111",
+      "confusion": [
+        [
+          1478,
+          257,
+          575
+        ],
+        [
+          1521,
+          963,
+          156
+        ],
+        [
+          504,
+          213,
+          1953
+        ]
+      ],
+      "bacc_pct": 57.86868333816528
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "111",
+      "confusion": [
+        [
+          1476,
+          259,
+          575
+        ],
+        [
+          1518,
+          966,
+          156
+        ],
+        [
+          504,
+          214,
+          1952
+        ]
+      ],
+      "bacc_pct": 57.86520838737488
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "111",
+      "confusion": [
+        [
+          1473,
+          258,
+          579
+        ],
+        [
+          1513,
+          971,
+          156
+        ],
+        [
+          503,
+          214,
+          1953
+        ]
+      ],
+      "bacc_pct": 57.89753794670105
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 0,
+      "instruction": "This is an emotion recognition task",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1062,
+          988,
+          260
+        ],
+        [
+          1161,
+          1390,
+          89
+        ],
+        [
+          533,
+          930,
+          1207
+        ]
+      ],
+      "bacc_pct": 47.94384241104126
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 1,
+      "instruction": "Decode emotional states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1079,
+          965,
+          266
+        ],
+        [
+          1197,
+          1352,
+          91
+        ],
+        [
+          543,
+          907,
+          1220
+        ]
+      ],
+      "bacc_pct": 47.871655225753784
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 2,
+      "instruction": "Please decode the emotional states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1091,
+          962,
+          257
+        ],
+        [
+          1199,
+          1351,
+          90
+        ],
+        [
+          548,
+          910,
+          1212
+        ]
+      ],
+      "bacc_pct": 47.9323148727417
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 3,
+      "instruction": "Identify the emotional state",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1081,
+          973,
+          256
+        ],
+        [
+          1194,
+          1358,
+          88
+        ],
+        [
+          547,
+          920,
+          1203
+        ]
+      ],
+      "bacc_pct": 47.76403605937958
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 4,
+      "instruction": "Classify the emotion represented in the signal",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1073,
+          984,
+          253
+        ],
+        [
+          1176,
+          1377,
+          87
+        ],
+        [
+          549,
+          928,
+          1193
+        ]
+      ],
+      "bacc_pct": 47.763651609420776
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 5,
+      "instruction": "Predict the emotion category",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1089,
+          957,
+          264
+        ],
+        [
+          1203,
+          1345,
+          92
+        ],
+        [
+          553,
+          899,
+          1218
+        ]
+      ],
+      "bacc_pct": 47.90260195732117
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 6,
+      "instruction": "Determine the emotional condition from this EEG",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1073,
+          992,
+          245
+        ],
+        [
+          1167,
+          1386,
+          87
+        ],
+        [
+          544,
+          943,
+          1183
+        ]
+      ],
+      "bacc_pct": 47.752445936203
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 7,
+      "instruction": "Infer the participant emotional state",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1091,
+          961,
+          258
+        ],
+        [
+          1205,
+          1347,
+          88
+        ],
+        [
+          553,
+          903,
+          1214
+        ]
+      ],
+      "bacc_pct": 47.906774282455444
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 8,
+      "instruction": "What emotion does this EEG signal reflect",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1055,
+          1005,
+          250
+        ],
+        [
+          1151,
+          1402,
+          87
+        ],
+        [
+          530,
+          953,
+          1187
+        ]
+      ],
+      "bacc_pct": 47.74466156959534
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "EMO_SEED_3_seg4",
+      "prompt_id": 9,
+      "instruction": "Analyze the EEG and classify the emotion",
+      "method": "shuffled",
+      "confusion": [
+        [
+          1091,
+          965,
+          254
+        ],
+        [
+          1201,
+          1353,
+          86
+        ],
+        [
+          555,
+          915,
+          1200
+        ]
+      ],
+      "bacc_pct": 47.80775010585785
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "011",
+      "confusion": [
+        [
+          179,
+          1
+        ],
+        [
+          49,
+          11
+        ]
+      ],
+      "bacc_pct": 58.888888359069824
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "011",
+      "confusion": [
+        [
+          179,
+          1
+        ],
+        [
+          49,
+          11
+        ]
+      ],
+      "bacc_pct": 58.888888359069824
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "111",
+      "confusion": [
+        [
+          179,
+          1
+        ],
+        [
+          42,
+          18
+        ]
+      ],
+      "bacc_pct": 64.72222208976746
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "111",
+      "confusion": [
+        [
+          178,
+          2
+        ],
+        [
+          42,
+          18
+        ]
+      ],
+      "bacc_pct": 64.4444465637207
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          176,
+          4
+        ],
+        [
+          39,
+          21
+        ]
+      ],
+      "bacc_pct": 66.38888716697693
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          176,
+          4
+        ],
+        [
+          39,
+          21
+        ]
+      ],
+      "bacc_pct": 66.38888716697693
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "011",
+      "confusion": [
+        [
+          168,
+          12
+        ],
+        [
+          39,
+          21
+        ]
+      ],
+      "bacc_pct": 64.16666507720947
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "011",
+      "confusion": [
+        [
+          168,
+          12
+        ],
+        [
+          38,
+          22
+        ]
+      ],
+      "bacc_pct": 64.99999761581421
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "111",
+      "confusion": [
+        [
+          135,
+          45
+        ],
+        [
+          20,
+          40
+        ]
+      ],
+      "bacc_pct": 70.83333730697632
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "111",
+      "confusion": [
+        [
+          135,
+          45
+        ],
+        [
+          20,
+          40
+        ]
+      ],
+      "bacc_pct": 70.83333730697632
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          26
+        ],
+        [
+          22,
+          38
+        ]
+      ],
+      "bacc_pct": 74.44444298744202
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          154,
+          26
+        ],
+        [
+          22,
+          38
+        ]
+      ],
+      "bacc_pct": 74.44444298744202
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "011",
+      "confusion": [
+        [
+          179,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "bacc_pct": 50.55555701255798
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "011",
+      "confusion": [
+        [
+          179,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "bacc_pct": 50.55555701255798
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          10
+        ],
+        [
+          36,
+          24
+        ]
+      ],
+      "bacc_pct": 67.22221970558167
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "111",
+      "confusion": [
+        [
+          170,
+          10
+        ],
+        [
+          36,
+          24
+        ]
+      ],
+      "bacc_pct": 67.22221970558167
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "Workload",
+      "prompt_id": 0,
+      "instruction": "Decode mental workload states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          159,
+          21
+        ],
+        [
+          24,
+          36
+        ]
+      ],
+      "bacc_pct": 74.16666746139526
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "Workload",
+      "prompt_id": 1,
+      "instruction": "Please decode mental workload states",
+      "method": "shuffled",
+      "confusion": [
+        [
+          159,
+          21
+        ],
+        [
+          24,
+          36
+        ]
+      ],
+      "bacc_pct": 74.16666746139526
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "011",
+      "confusion": [
+        [
+          180,
+          81
+        ],
+        [
+          52,
+          286
+        ]
+      ],
+      "bacc_pct": 76.790452003479
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "011",
+      "confusion": [
+        [
+          175,
+          86
+        ],
+        [
+          52,
+          286
+        ]
+      ],
+      "bacc_pct": 75.83259344100952
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "011",
+      "confusion": [
+        [
+          179,
+          82
+        ],
+        [
+          52,
+          286
+        ]
+      ],
+      "bacc_pct": 76.5988826751709
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "111",
+      "confusion": [
+        [
+          149,
+          112
+        ],
+        [
+          51,
+          287
+        ]
+      ],
+      "bacc_pct": 70.99968194961548
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "111",
+      "confusion": [
+        [
+          149,
+          112
+        ],
+        [
+          51,
+          287
+        ]
+      ],
+      "bacc_pct": 70.99968194961548
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "111",
+      "confusion": [
+        [
+          150,
+          111
+        ],
+        [
+          51,
+          287
+        ]
+      ],
+      "bacc_pct": 71.19125127792358
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "shuffled",
+      "confusion": [
+        [
+          181,
+          80
+        ],
+        [
+          64,
+          274
+        ]
+      ],
+      "bacc_pct": 75.20687580108643
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "shuffled",
+      "confusion": [
+        [
+          181,
+          80
+        ],
+        [
+          64,
+          274
+        ]
+      ],
+      "bacc_pct": 75.20687580108643
+    },
+    {
+      "track": "leaf",
+      "seed": 0,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "shuffled",
+      "confusion": [
+        [
+          181,
+          80
+        ],
+        [
+          64,
+          274
+        ]
+      ],
+      "bacc_pct": 75.20687580108643
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "011",
+      "confusion": [
+        [
+          235,
+          26
+        ],
+        [
+          156,
+          182
+        ]
+      ],
+      "bacc_pct": 71.94223403930664
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "011",
+      "confusion": [
+        [
+          234,
+          27
+        ],
+        [
+          156,
+          182
+        ]
+      ],
+      "bacc_pct": 71.75066471099854
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "011",
+      "confusion": [
+        [
+          235,
+          26
+        ],
+        [
+          160,
+          178
+        ]
+      ],
+      "bacc_pct": 71.35051488876343
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "111",
+      "confusion": [
+        [
+          186,
+          75
+        ],
+        [
+          81,
+          257
+        ]
+      ],
+      "bacc_pct": 73.64993691444397
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "111",
+      "confusion": [
+        [
+          186,
+          75
+        ],
+        [
+          81,
+          257
+        ]
+      ],
+      "bacc_pct": 73.64993691444397
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "111",
+      "confusion": [
+        [
+          187,
+          74
+        ],
+        [
+          81,
+          257
+        ]
+      ],
+      "bacc_pct": 73.84150624275208
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "shuffled",
+      "confusion": [
+        [
+          201,
+          60
+        ],
+        [
+          68,
+          270
+        ]
+      ],
+      "bacc_pct": 78.44657897949219
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "shuffled",
+      "confusion": [
+        [
+          202,
+          59
+        ],
+        [
+          68,
+          270
+        ]
+      ],
+      "bacc_pct": 78.6381483078003
+    },
+    {
+      "track": "leaf",
+      "seed": 1,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "shuffled",
+      "confusion": [
+        [
+          202,
+          59
+        ],
+        [
+          68,
+          270
+        ]
+      ],
+      "bacc_pct": 78.6381483078003
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "011",
+      "confusion": [
+        [
+          146,
+          115
+        ],
+        [
+          45,
+          293
+        ]
+      ],
+      "bacc_pct": 71.3125467300415
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "011",
+      "confusion": [
+        [
+          142,
+          119
+        ],
+        [
+          42,
+          296
+        ]
+      ],
+      "bacc_pct": 70.99004983901978
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "011",
+      "confusion": [
+        [
+          148,
+          113
+        ],
+        [
+          46,
+          292
+        ]
+      ],
+      "bacc_pct": 71.54775857925415
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "111",
+      "confusion": [
+        [
+          172,
+          89
+        ],
+        [
+          75,
+          263
+        ]
+      ],
+      "bacc_pct": 71.8555212020874
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "111",
+      "confusion": [
+        [
+          171,
+          90
+        ],
+        [
+          75,
+          263
+        ]
+      ],
+      "bacc_pct": 71.66394591331482
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "111",
+      "confusion": [
+        [
+          173,
+          88
+        ],
+        [
+          75,
+          263
+        ]
+      ],
+      "bacc_pct": 72.04709053039551
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 0,
+      "instruction": "Decode mental disorder",
+      "method": "shuffled",
+      "confusion": [
+        [
+          163,
+          98
+        ],
+        [
+          55,
+          283
+        ]
+      ],
+      "bacc_pct": 73.08995723724365
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 1,
+      "instruction": "Decode ADHD vs Healthy",
+      "method": "shuffled",
+      "confusion": [
+        [
+          163,
+          98
+        ],
+        [
+          55,
+          283
+        ]
+      ],
+      "bacc_pct": 73.08995723724365
+    },
+    {
+      "track": "leaf",
+      "seed": 2,
+      "dataset": "ADHD_AliMotie",
+      "prompt_id": 2,
+      "instruction": "Please decode ADHD vs Healthy",
+      "method": "shuffled",
+      "confusion": [
+        [
+          165,
+          96
+        ],
+        [
+          55,
+          283
+        ]
+      ],
+      "bacc_pct": 73.47310185432434
+    }
+  ],
+  "factorial": "c8720155972096f9ecffb35176177683b4e521c75481ec90452419c71c351bb8",
+  "script": "75d07b3d60b714511ed1903f000eee27b02cb4334c0f8644fac947db051335b4",
+  "reference": "506bf7272b96893a21d19f31c3eafe0daaeea01a6e9948aabd51e80072152074"
+}
