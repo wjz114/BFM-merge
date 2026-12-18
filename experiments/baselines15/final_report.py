@@ -2,7 +2,9 @@
 import csv
 import json
 from statistics import mean, stdev
-from final_test import HERE, OUT, p, infer
+from build import HERE, p
+
+OUT = HERE / "final"
 
 GROUPS = dict(ten=p.SOURCE + p.EXPERT, src=p.SOURCE, exp=p.EXPERT,
               ood=p.OOD, blind_lr=p.BLIND)

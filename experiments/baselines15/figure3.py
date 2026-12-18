@@ -2,7 +2,6 @@
 import csv
 import hashlib
 import json
-import sys
 from pathlib import Path
 from statistics import mean, stdev
 
@@ -13,12 +12,12 @@ import numpy as np
 from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 
+import locked_trajectories as old
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 DATA = ROOT / 'paper/data'
 FIG = ROOT / 'paper/figures/results'
-sys.path.insert(0, str(ROOT / 'sites/gast-fieldguide'))
-import build_trajectories as old
 
 STYLES = {
     'gast_mean': ('GAST-Mean', '#006852', 'o', '-'),
