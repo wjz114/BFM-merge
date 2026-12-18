@@ -121,7 +121,7 @@ def response_page(t):
     fig.add_artist(mpl.lines.Line2D([.012,.994],[.939,.939],transform=fig.transFigure,
                                    color='#c6d2dc',lw=.7))
     for ax, title in zip(axes[0], TITLES):
-        ax.set_title(title, weight='bold', pad=6, fontsize=11, color=INK if title!='GAST-Mean' else '#006852')
+        ax.set_title(title, weight='bold', pad=6, fontsize=11, color=INK if title!='SEAM' else '#006852')
     for i,(d,y,_) in enumerate(read(t)):
         title, classes = TASKS[d]
         with np.load(OUT/f'{t}_{d}_joint.npz') as u:

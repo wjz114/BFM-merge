@@ -66,7 +66,7 @@ def figure():
             if not i:
                 box = ax.get_position()
                 fig.text((box.x0+box.x1)/2,.966,
-                         ['Without semantic fit','GAST-Mean','Ideal specialist response'][j],
+                         ['Without semantic fit','SEAM','Ideal specialist response'][j],
                          fontsize=13,weight='bold',va='center',ha='center',
                          color='#007365' if j==1 else INK)
             triangle(ax,stars,'#9baab7',True)

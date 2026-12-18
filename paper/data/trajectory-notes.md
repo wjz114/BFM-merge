@@ -1,24 +1,41 @@
-# GAST figures and data
+# Reading the progress data
 
-These figures use the locked final evaluation at revision 9ce5278 from the gast_dual15 and icml_strengthen15 experiments in clean-gast-dual15. Each backbone uses the same ten tasks and three training seeds (0, 1, 2). Balanced accuracy (BAcc) is the mean class recall. Each metric is computed within each seed, then averaged across seeds. The tables and endpoint error bars report the sample standard deviation across seeds (two degrees of freedom). These are descriptive summaries. Subject-level inference requires paired subject scores.
+[Figure 3](../figures/results/fig3-continual-merging.pdf) · [Transfer panels](../figures/results/fig3-transfer.pdf) · [Across-method table](details/progress-ten.csv) · [All measured stages](details/progress.csv)
 
-The five source tasks are MI_OpenBMI, MI_Cho2017, EMO_SEED_4_seg4, EMO_SEED_5_seg4 and SSVEP_OpenBMI. The five vertical models arrive in the order MI_BCIC_IV2a, MI_BCIC_Upperlimb, EMO_SEED_3_seg4, Workload and ADHD_AliMotie.
+**Training progress** refers to validation at optimizer steps 96, 192 and 384 for one fit. **Merge progress** refers to the model constructed from the source and the first $k$ independently trained specialists. The training checkpoint for every role is fixed before final evaluation. No point on the merge curve selects a checkpoint.
 
-- Ten-task integration averages BAcc equally across the same ten tasks at every stage (k = 0 through 5), including future tasks. For each backbone, one bar chart shows all six stages and a second chart shows the endpoint.
-- Retention averages BAcc equally across the five original source tasks (k = 0 through 5).
-- Plasticity measures BAcc on the task whose vertical model has just arrived (k = 1 through 5).
-- Forward transfer averages the BAcc difference from the same-seed Source0 model across tasks whose vertical models have yet to arrive (k = 0 through 4). Joint has access to all ten tasks during training.
-- Backward transfer averages the change in BAcc since first arrival across earlier arrivals (k = 2 through 5). The current arrival and the five source tasks are excluded.
-- Transfer is expressed in percentage points. The evaluated subset changes across stages, so even a fixed model can have different average scores. Backward transfer for the two fixed models, Source0 and Joint, equals zero at every eligible stage.
-- The six-model ensemble and three routers were evaluated only at k = 5. They have endpoint measurements for ten-task integration, retention and plasticity. Gaps indicate unavailable measurements.
+## Final ten-task balanced accuracy
 
-The file locked-trajectories.csv contains results for each seed and stage. The file locked-trajectories.json also contains means, sample standard deviations and stage availability. The files locked-main.csv and locked-results.json contain the locked endpoint results and related comparisons.
+| Backbone | Source | + IV-2a | + Upperlimb | + SEED-III | + Workload | + ADHD | Normalized AUC |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| LEAF | 47.15 | 47.96 | 48.30 | 50.71 | 51.89 | 54.77 | 49.96 ± 0.90 |
+| CBraMod | 39.34 | 39.52 | 40.92 | 40.30 | 42.58 | 45.09 | 41.11 ± 0.79 |
+| REVE-base | 50.49 | 52.28 | 52.71 | 54.90 | 56.83 | 59.05 | 54.30 ± 0.62 |
 
-## Figure 3 supplement
+Every column uses the **same ten tasks**, including future arrivals. Each entry averages seeds 0, 1 and 2 after computing the task mean within seed. AUC is $[a_0/2+a_1+a_2+a_3+a_4+a_5/2]/5$ in each seed. Report mean and sample SD in percent. A higher endpoint does not imply monotonic improvement. CBraMod drops at the third arrival.
 
-The figure adds WUDI and JNSP to the comparison with GAST-Mean, Task Arithmetic, TIES, DARE-TIES, TSV-Global and Joint. For each new method, stage 0 is the original source. Stages 1–4 are direct evaluations on the same test rows using only the specialists that have arrived by each stage. Stage 5 uses the previously recorded endpoint. The [evaluation protocol](../../experiments/baselines15/STAGES.md) documents the order and reproduction commands.
+## Denominators
 
-- [Main figure](../figures/results/fig3-continual-merging.pdf). Rows show ten-task mean, five-source mean and mean over all arrivals so far. The last row starts at stage 1 because the source has no arrivals. The evaluated task set for this row grows at each step.
-- [Supplement](../figures/results/fig3-transfer.pdf). Rows show the newest task alone, forward transfer and backward transfer. Joint sees all tasks during training and is excluded from both transfer panels. Its newest-task score is a reference.
-- Lines show means across three training seeds. Shading for GAST-Mean, WUDI and JNSP shows ±1 sample SD across seeds. The y-axis scales vary by panel. The shaded regions describe training variation on fixed test cohorts.
-- [Stage summary](fig3-ten.csv) reports ten-task BAcc in percent. Normalized AUC averages the five trapezoids of unit width per seed. [All metrics](fig3-trajectories.csv) and [task-level scores](fig3-per-task.csv) include individual seeds. Only forward and backward transfer are measured in percentage points.
+For seed $s$, let $b_{d,k}$ be 100 times the mean class recall on dataset $d$ at stage $k$. Write $b_{i,k}$ for arrival $i$ under that indexing. Average datasets equally.
+
+| CSV metric | Population and operation | Stages |
+|---|---|---|
+| `ten` | Five source and five arrival tasks irrespective of availability | 0–5 |
+| `retention` | Original five source tasks | 0–5 |
+| `all_arrivals` | All five arrivals, including future tasks | 0–5 |
+| `seen` | Source tasks and arrivals through $k$ | 0–5 |
+| `acquired` | Arrivals 1 through $k$ only | 1–5 |
+| `plasticity` | Latest arrival, $b_{k,k}$ | 1–5 |
+| `fwt` | Mean $b_{i,k}-b_{i,0}$ over $i>k$ | 0–4 |
+| `bwt` | Mean $b_{i,k}-b_{i,i}$ over $i<k$, excluding source | 2–5 |
+| `ood` | Five held-out motor datasets | Where evaluated |
+| `blind_lr` | Eight datasets after restricting trials and standardizing hand labels | Where evaluated |
+
+Only FWT and BWT use percentage points. In endpoint tables `src` is retention and `exp` is all arrivals. At stage 5, acquired and all arrivals coincide.
+
+## Coverage
+
+- The [figure table](fig3-ten.csv), [metric rows](fig3-trajectories.csv) and [per-task rows](fig3-per-task.csv) contain the seven plotted mergers and Joint10. Joint10 is a fixed full-data reference. The original source is the stage-zero reference. Neither underwent sequential refitting. Shading shows one sample SD across seeds for SEAM, WUDI and JNSP.
+- For WUDI and JNSP, the new stage 1–4 evaluations use only the available specialists and the same final integrated trial rows. Stage 0 reuses source, stage 5 reuses the final evaluation. Their OOD and blind evaluations are available at the endpoints only.
+- [Expanded progress](details/progress.csv) covers 13 merging rules on development and 15 on final for each backbone. It includes alternative kernels and internal controls. The [older export](locked-trajectories.csv) adds fixed references and some bank endpoints. Use [endpoints](details/endpoints.csv) for all four routers, ensemble and oracle. No missing intermediate bank measurements have been interpolated.
+- [Training checkpoints](details/training-progress.csv) and [per-task histories](details/training-tasks.csv) are independent of the final curves. Use the `selected` field to distinguish validation snapshots from the retained checkpoint.

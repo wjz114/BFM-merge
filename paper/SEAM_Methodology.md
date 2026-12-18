@@ -1,6 +1,8 @@
-# Gauge-Aligned Subspace Transport
+# SEAM methodology
 
-**Method for Sections 2–3.** GAST-Mean consolidates independently trained EEG specialists into one language-conditioned model. The central problem is that two specialists can use the same word for a class while reading evidence for it from different feature coordinates. GAST first constructs a common projection, then expresses each specialist's downstream weights in those coordinates, and finally fits the responses associated with each task description.
+**Method for Sections 2–3.** SEAM consolidates independently trained EEG specialists into one language-conditioned model. The central problem is that two specialists can use the same word for a class while reading evidence for it from different feature coordinates. SEAM first constructs a common projection, then expresses each specialist's downstream weights in those coordinates, and finally fits the responses associated with each task description.
+
+[Architecture and shapes](reference/Architecture.md) · [Training and hyperparameters](reference/Training.md) · [Parameter counts](data/details/parameters.csv)
 
 [Training diagram](figures/methods/training.pdf) · [Arrival sequence](figures/methods/sequential-arrivals.pdf) · [Class anchors](figures/methods/language-alignment.pdf) · [Merge diagram](figures/methods/merge-step.pdf)
 
@@ -22,18 +24,18 @@ The centered term distinguishes candidates. The remaining terms preserve the lab
 
 LEAF sums a Tower attention score, a spectral attention score and a direct six-band score. CBraMod and REVE-base sum an attentive electrode score and a direct spatial score. These heads produce class-dependent features. An anchor response in this document means the output of a weight matrix on a text vector, before scoring an EEG trial.
 
-[Anchor and LEAF definitions](../experiments/gast_dual15/head.py) · [Electrode head](../experiments/gast_dual15/cb_top.py) · [Prompt inventory](../configs/tasks.yaml)
+[Anchor, LEAF and electrode head definitions](reference/Architecture.md) · [Prompt inventory](data/details/prompts.csv)
 
 ## 3. Construct the merged projections
 
-Fold each trained low-rank adaptation (LoRA) into its base weight as $W+(\alpha/r_{L})B_{L}A_{L}$, where $r_L$ is the adapter rank. For any corresponding tensor, write $\Delta_i=W_i-W_0$. The default update for GAST-Mean, including the adapted top layers, is
+Fold each trained low-rank adaptation (LoRA) into its base weight as $W+(\alpha/r_{L})B_{L}A_{L}$, where $r_L$ is the adapter rank. For any corresponding tensor, write $\Delta_i=W_i-W_0$. The default update for SEAM, including the adapted top layers, is
 
 $$
 \bar\Delta=\frac{1}{k+1}\sum_{i=1}^k\Delta_i,
 \qquad W_m=W_0+\bar\Delta.
 $$
 
-The source contributes once. Three operations override this rule at selected interfaces. Their symbols match [Table 2](GAST_Factorial.md).
+The source contributes once. Three operations override this rule at selected interfaces. Their symbols match [Table 2](SEAM_Factorial.md).
 
 ### P. Protect directions used by the source
 
@@ -100,4 +102,4 @@ The source contributes one constraint per source class. Its target is zero for a
 
 Reversing input enumeration for the same complete set gave identical weights in the release checks. Different arrival orders can produce different intermediate sets and scores. The procedure does not establish constant storage at the merger or invariant trajectories.
 
-[Merge implementation](../experiments/gast_dual15/integration.py) · [Relation matrices](../experiments/gast_dual15/relations.py) · [REVE integration](../experiments/icml_strengthen15/pipeline.py) · [Experimental setup](GAST_Experiments.md) · [Design decisions](GAST_Design_Discussion.md)
+[Merge implementations](reference/Evidence.md#study-protocols) · [Relation matrices](reference/Training.md#3-merge-settings-and-controls) · [Experimental setup](SEAM_Experiments.md) · [Design decisions](SEAM_Design_Discussion.md)

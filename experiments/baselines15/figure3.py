@@ -20,7 +20,7 @@ DATA = ROOT / 'paper/data'
 FIG = ROOT / 'paper/figures/results'
 
 STYLES = {
-    'gast_mean': ('GAST-Mean', '#006852', 'o', '-'),
+    'gast_mean': ('SEAM', '#006852', 'o', '-'),
     'wudi': ('WUDI', '#ba4413', 'D', '-'),
     'jnsp': ('JNSP', '#4937b2', 's', '-'),
     'arithmetic': ('Task Arithmetic', '#2875ab', '^', '--'),

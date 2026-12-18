@@ -1,0 +1,75 @@
+phase,setting,scope,value,unit_or_convention
+input,sampling_rate,all,200,Hz
+input,electrodes,all,65,ordered channels
+input,window,ADHD_AliMotie,2000,samples
+input,window,other tasks,800,samples
+input,text_width,all,768,frozen MPNet
+input,instruction_id,primary,0,zero-based
+input,window_stride,LEAF,100,samples
+input,patch_stride,CBraMod,200,samples
+input,patch_stride,REVE-base,180,samples
+input,patch_length,CBraMod and REVE-base,200,samples
+training,seeds,primary,0 / 1 / 2,fixed cohorts
+training,optimizer,all,AdamW,constant rates
+training,betas,all,0.9 / 0.999,defaults
+training,epsilon,all,1e-8,default
+training,weight_decay,all,0.01,all groups
+training,head_lr,all,0.0005,learning rate
+training,adapter_lr,source and Joint10,0.0005,learning rate
+training,adapter_lr,specialists,0.0003,learning rate
+training,steps,all,384,optimizer steps
+training,evaluation_steps,all,96 / 192 / 384,earliest maximum validation macro BAcc
+training,minibatch,per task,48,class-balanced draws with replacement
+training,loss,all,BCE with logits,one-hot then average over candidates and tasks
+training,schedule and clipping,all,off,no warmup
+training,top_block_dropout,LEAF and CBraMod,0.1,attention and feed-forward paths
+training,top_block_dropout,REVE-base,0,adapted layers
+LoRA,rank and alpha,source and specialists,16,both equal
+LoRA,rank and alpha,Joint10,32,both equal
+LoRA,adapter dropout,all,0,probability
+LoRA,A and B,all,Kaiming uniform and zero,a = sqrt(5)
+LoRA,blocks per stream,all,2,last two
+head,neural_token_width,all,128,4 heads
+head,attention_dropout,all,0,probability
+head,log_variance_floor,all,1e-6,before log
+head,neural_readout_width,all,256,attention and log variance
+head,neural_logit_multiplier,all,2,scalar
+head,spectral_width,LEAF,96,4 heads
+head,band_count,LEAF,6,2145 values per band
+head,spatial_width,CBraMod and REVE-base,32,per electrode
+head,feature_width,CBraMod,400,per electrode
+head,feature_width,REVE-base,1024,per electrode
+anchors,class_coefficient,all,0.35,after centering term
+anchors,instruction_coefficient,all,0.35,after centering term
+merge,source_weight,ordinary weights,1,one equal weight per model
+P,protected_rank,neural tokens,24,of 128
+P,protected_rank,LEAF spectral,16,of 96
+P,protected_rank,CBraMod and REVE spatial,12,of 32
+P,complement_gain,LEAF,0.55,scale
+P,complement_gain,CBraMod and REVE,0.60,scale
+P,TSV_energy,complement,0.95,squared singular values subject to cap
+T,normalization_floor,all,1e-12,Frobenius norm
+T,ridge,all,0.02,multiplier of mean Gram diagonal
+S,ridge,all,0.1,add to Gram diagonal
+control,Gram eigenvalue floor,relation controls,1e-7,before square root
+control,shuffle_seed,per task,441 + task index,zero-based
+control,manual_seed,vocabulary,880,QR basis
+control,TSV_top_gain,LEAF,0.50,variant
+control,TSV_top_gain,CBraMod and REVE,0.40,variant
+control,sketch_rank,covariance variant,32,leading directions
+control,sketch_trials_per_task,covariance variant,512,maximum
+control,sketch_source_weight,covariance variant,1.5,scalar
+control,sketch_prior,covariance variant,0.12,scalar
+control,sketch_shrinkage,covariance variant,0.10 / 0.15,top / bottleneck
+baseline,gain,Task Arithmetic,0.35 / 0.30,LEAF / other backbones
+baseline,density,TIES and DARE-TIES,0.5,per tensor
+baseline,gain,TIES and DARE-TIES,0.7,post-aggregation
+baseline,drop_probability,DARE-TIES,0.5,scale surviving entries by 2
+baseline,gain,TSV-Global WUDI JNSP,1,direct runs
+baseline,iterations,WUDI,300,Adam steps
+baseline,lr,WUDI,1e-5,learning rate
+baseline,rank,JNSP,16,SVD
+baseline,min_dim,JNSP,64,eligible matrices
+statistics,randomization_draws,participant analysis,100000,paired sign flips
+statistics,bootstrap_draws,participant analysis,10000,participant clusters
+statistics,confidence_level,participant analysis,0.95,percentile intervals

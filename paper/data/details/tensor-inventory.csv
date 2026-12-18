@@ -1,0 +1,91 @@
+backbone,state_key,shape,folded_elements,fit_mode,trainable_r16,trainable_r32,semantic_fit
+leaf,head.band_embedding,6 × 96,576,full head,576,576,False
+leaf,head.tower_head.query.weight,128 × 768,98304,full head,98304,98304,True
+leaf,head.tower_head.query.bias,128,128,full head,128,128,False
+leaf,head.tower_head.tokens.weight,128 × 256,32768,full head,32768,32768,False
+leaf,head.tower_head.tokens.bias,128,128,full head,128,128,False
+leaf,head.tower_head.attention.in_proj_weight,384 × 128,49152,full head,49152,49152,False
+leaf,head.tower_head.attention.in_proj_bias,384,384,full head,384,384,False
+leaf,head.tower_head.attention.out_proj.weight,128 × 128,16384,full head,16384,16384,False
+leaf,head.tower_head.attention.out_proj.bias,128,128,full head,128,128,False
+leaf,head.tower_head.norm.weight,128,128,full head,128,128,False
+leaf,head.tower_head.norm.bias,128,128,full head,128,128,False
+leaf,head.tower_head.readout.weight,256 × 768,196608,full head,196608,196608,True
+leaf,head.project.weight,96 × 2145,205920,full head,205920,205920,False
+leaf,head.project.bias,96,96,full head,96,96,False
+leaf,head.query.weight,96 × 768,73728,full head,73728,73728,True
+leaf,head.query.bias,96,96,full head,96,96,False
+leaf,head.attend.in_proj_weight,288 × 96,27648,full head,27648,27648,False
+leaf,head.attend.in_proj_bias,288,288,full head,288,288,False
+leaf,head.attend.out_proj.weight,96 × 96,9216,full head,9216,9216,False
+leaf,head.attend.out_proj.bias,96,96,full head,96,96,False
+leaf,head.readout.weight,96 × 768,73728,full head,73728,73728,True
+leaf,head.bands.weight,576 × 768,442368,full head,442368,442368,True
+leaf,top.mask_layers.0.in_proj.w0,768 × 256,196608,LoRA,16384,32768,False
+leaf,top.mask_layers.0.out_proj.w0,256 × 256,65536,LoRA,8192,16384,False
+leaf,top.mask_layers.0.linear1.w0,1024 × 256,262144,LoRA,20480,40960,False
+leaf,top.mask_layers.0.linear2.w0,256 × 1024,262144,LoRA,20480,40960,False
+leaf,top.mask_layers.1.in_proj.w0,768 × 256,196608,LoRA,16384,32768,False
+leaf,top.mask_layers.1.out_proj.w0,256 × 256,65536,LoRA,8192,16384,False
+leaf,top.mask_layers.1.linear1.w0,1024 × 256,262144,LoRA,20480,40960,False
+leaf,top.mask_layers.1.linear2.w0,256 × 1024,262144,LoRA,20480,40960,False
+leaf,top.next_layers.0.in_proj.w0,768 × 256,196608,LoRA,16384,32768,False
+leaf,top.next_layers.0.out_proj.w0,256 × 256,65536,LoRA,8192,16384,False
+leaf,top.next_layers.0.linear1.w0,1024 × 256,262144,LoRA,20480,40960,False
+leaf,top.next_layers.0.linear2.w0,256 × 1024,262144,LoRA,20480,40960,False
+leaf,top.next_layers.1.in_proj.w0,768 × 256,196608,LoRA,16384,32768,False
+leaf,top.next_layers.1.out_proj.w0,256 × 256,65536,LoRA,8192,16384,False
+leaf,top.next_layers.1.linear1.w0,1024 × 256,262144,LoRA,20480,40960,False
+leaf,top.next_layers.1.linear2.w0,256 × 1024,262144,LoRA,20480,40960,False
+cb,head.chan_emb,1 × 65 × 128,8320,full head,8320,8320,False
+cb,head.spatial_emb,1 × 65 × 32,2080,full head,2080,2080,False
+cb,head.tokens.weight,128 × 400,51200,full head,51200,51200,False
+cb,head.tokens.bias,128,128,full head,128,128,False
+cb,head.query.weight,128 × 768,98304,full head,98304,98304,True
+cb,head.query.bias,128,128,full head,128,128,False
+cb,head.attention.in_proj_weight,384 × 128,49152,full head,49152,49152,False
+cb,head.attention.in_proj_bias,384,384,full head,384,384,False
+cb,head.attention.out_proj.weight,128 × 128,16384,full head,16384,16384,False
+cb,head.attention.out_proj.bias,128,128,full head,128,128,False
+cb,head.norm.weight,128,128,full head,128,128,False
+cb,head.norm.bias,128,128,full head,128,128,False
+cb,head.readout.weight,256 × 768,196608,full head,196608,196608,True
+cb,head.spatial_proj.weight,32 × 400,12800,full head,12800,12800,False
+cb,head.spatial_proj.bias,32,32,full head,32,32,False
+cb,head.spatial_readout.weight,2080 × 768,1597440,full head,1597440,1597440,True
+cb,top.layers.0.s_in.w0,300 × 100,30000,LoRA,6400,12800,False
+cb,top.layers.0.s_out.w0,100 × 100,10000,LoRA,3200,6400,False
+cb,top.layers.0.t_in.w0,300 × 100,30000,LoRA,6400,12800,False
+cb,top.layers.0.t_out.w0,100 × 100,10000,LoRA,3200,6400,False
+cb,top.layers.0.linear1.w0,800 × 200,160000,LoRA,16000,32000,False
+cb,top.layers.0.linear2.w0,200 × 800,160000,LoRA,16000,32000,False
+cb,top.layers.1.s_in.w0,300 × 100,30000,LoRA,6400,12800,False
+cb,top.layers.1.s_out.w0,100 × 100,10000,LoRA,3200,6400,False
+cb,top.layers.1.t_in.w0,300 × 100,30000,LoRA,6400,12800,False
+cb,top.layers.1.t_out.w0,100 × 100,10000,LoRA,3200,6400,False
+cb,top.layers.1.linear1.w0,800 × 200,160000,LoRA,16000,32000,False
+cb,top.layers.1.linear2.w0,200 × 800,160000,LoRA,16000,32000,False
+reve,head.chan_emb,1 × 65 × 128,8320,full head,8320,8320,False
+reve,head.spatial_emb,1 × 65 × 32,2080,full head,2080,2080,False
+reve,head.tokens.weight,128 × 1024,131072,full head,131072,131072,False
+reve,head.tokens.bias,128,128,full head,128,128,False
+reve,head.query.weight,128 × 768,98304,full head,98304,98304,True
+reve,head.query.bias,128,128,full head,128,128,False
+reve,head.attention.in_proj_weight,384 × 128,49152,full head,49152,49152,False
+reve,head.attention.in_proj_bias,384,384,full head,384,384,False
+reve,head.attention.out_proj.weight,128 × 128,16384,full head,16384,16384,False
+reve,head.attention.out_proj.bias,128,128,full head,128,128,False
+reve,head.norm.weight,128,128,full head,128,128,False
+reve,head.norm.bias,128,128,full head,128,128,False
+reve,head.readout.weight,256 × 768,196608,full head,196608,196608,True
+reve,head.spatial_proj.weight,32 × 1024,32768,full head,32768,32768,False
+reve,head.spatial_proj.bias,32,32,full head,32,32,False
+reve,head.spatial_readout.weight,2080 × 768,1597440,full head,1597440,1597440,True
+reve,top.layers.0.to_qkv.w0,1536 × 512,786432,LoRA,32768,65536,False
+reve,top.layers.0.to_out.w0,512 × 512,262144,LoRA,16384,32768,False
+reve,top.layers.0.ff_w1.w0,2722 × 512,1393664,LoRA,51744,103488,False
+reve,top.layers.0.ff_w2.w0,512 × 1361,696832,LoRA,29968,59936,False
+reve,top.layers.1.to_qkv.w0,1536 × 512,786432,LoRA,32768,65536,False
+reve,top.layers.1.to_out.w0,512 × 512,262144,LoRA,16384,32768,False
+reve,top.layers.1.ff_w1.w0,2722 × 512,1393664,LoRA,51744,103488,False
+reve,top.layers.1.ff_w2.w0,512 × 1361,696832,LoRA,29968,59936,False

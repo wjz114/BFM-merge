@@ -1,0 +1,35 @@
+family,prompt_id,default,text
+Motor,0,True,This is a motor imagery decoding task
+Motor,1,False,Decode motor imagery
+Motor,2,False,Please decode the motor imagery
+Motor,3,False,Classify the motor imagery task
+Motor,4,False,Identify the motor imagery class
+Motor,5,False,Predict the type of imagined movement
+Motor,6,False,Determine which motor imagery action is performed
+Motor,7,False,Infer the imagined motor action from the EEG
+Motor,8,False,Which motor imagery category does this trial belong to
+Motor,9,False,Analyze this EEG and classify the motor imagery
+Emotion,0,True,This is an emotion recognition task
+Emotion,1,False,Decode emotional states
+Emotion,2,False,Please decode the emotional states
+Emotion,3,False,Identify the emotional state
+Emotion,4,False,Classify the emotion represented in the signal
+Emotion,5,False,Predict the emotion category
+Emotion,6,False,Determine the emotional condition from this EEG
+Emotion,7,False,Infer the participant emotional state
+Emotion,8,False,What emotion does this EEG signal reflect
+Emotion,9,False,Analyze the EEG and classify the emotion
+SSVEP,0,True,This is an SSVEP frequency decoding task
+SSVEP,1,False,Decode SSVEP frequency
+SSVEP,2,False,Please decode the SSVEP frequency
+SSVEP,3,False,Identify the SSVEP target frequency
+SSVEP,4,False,Classify the evoked frequency response
+SSVEP,5,False,Predict the stimulus frequency from the EEG
+SSVEP,6,False,Determine which frequency the subject was attending to
+SSVEP,7,False,Infer the visual flicker frequency in this trial
+SSVEP,8,False,Analyze the EEG and recognize the SSVEP frequency
+Workload,0,True,Decode mental workload states
+Workload,1,False,Please decode mental workload states
+ADHD_AliMotie,0,True,Decode mental disorder
+ADHD_AliMotie,1,False,Decode ADHD vs Healthy
+ADHD_AliMotie,2,False,Please decode ADHD vs Healthy

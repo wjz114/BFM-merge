@@ -1,4 +1,4 @@
-# GAST component ablation
+# SEAM component ablation
 
 **Table 2. Full factorial ablation on the original final splits.** Ten-task balanced accuracy in percent, mean ± sample SD over seeds 0–2. S fits semantic responses, P protects the source subspace and T transports downstream weights. Mean averages the source and five expert checkpoints. All cells retain the language-conditioned classifier.
 
@@ -43,6 +43,6 @@ The three seeds share evaluation subjects. Intervals use 10,000 paired participa
 
 P changes the entire protected update, including the complementary TSV update. S off averages text-conditioned matrices. With T on, direct linear blocks are mapped to merged coordinates before that average. The design keeps prompts and top-layer averages fixed. It cannot establish the effect of removing language entirely.
 
-All 621 native and blind control matrices for S, S + P and full GAST matched the archive. Each seed and backbone covered 49,194 native trials across 15 datasets. The eight-domain blind evaluation overlaps the native tasks.
+All 621 native and blind control matrices for S, S + P and full SEAM matched the archive. Each seed and backbone covered 49,194 native trials across 15 datasets. The eight-domain blind evaluation overlaps the native tasks.
 
-[Protocol](../experiments/baselines15/factorial/PROTOCOL.md) · [Cell scores](data/factorial-cells.csv) · [Paired effects](data/factorial-effects.csv) · [Per-task scores](data/factorial-tasks.csv)
+[Protocol](reference/Evidence.md#study-protocols) · [Cell scores](data/factorial-cells.csv) · [Paired effects](data/factorial-effects.csv) · [Per-task scores](data/factorial-tasks.csv)

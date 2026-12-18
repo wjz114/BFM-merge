@@ -96,7 +96,7 @@ def figure(words, data):
             spoke(ax,np.array([0.,cy]),angle,word,data[d,word],above)
     handles = [Line2D([],[],marker=mk,ms=ms,color=c,ls='',label=l)
                for mk,ms,c,l in [('o',7,COLORS[0],'Without semantic fit'),
-                                 ('o',7.3,COLORS[1],'GAST-Mean'),
+                                 ('o',7.3,COLORS[1],'SEAM'),
                                  ('*',12,COLORS[2],'Specialist target (zero error)')]]
     fig.legend(handles=handles,frameon=False,loc='upper center',ncol=3,
                fontsize=12,handletextpad=.2,columnspacing=2.5)

@@ -26,6 +26,21 @@ Extraction checks all 225 final confusion matrices and the class-specific joint 
 
 **Ten-task feature atlas.** Run `python -B extract_maps.py leaf cb reve --gpu 0`, `python -B project_maps.py leaf cb reve` and `python -B atlas.py`. The atlas uses cosine distance on concatenated normalized features with the same UMAP settings. It samples 240 trials within each dataset, starting with SEED-III. The historical SEED-III-only renderer `python -B plot_maps.py` writes to alternate/seed-only.
 
+## Semantic regression in three REVE-base sessions
+
+The [cluster figure](../../../paper/figures/results/semantic-clusters.pdf) compares the matched no-regression ablation (`011`), SEAM (`111`) and the task specialist. Both merged models use protection and transport. The separately evaluated no-regression ablation averages the transported text-conditioned weights.
+
+Use the saved REVE arrival cache from the trial maps and the original local subject map. Run the following from this directory.
+
+```sh
+CUDA_VISIBLE_DEVICES=0 python -B extract_cluster_control.py
+python -B plot_session_geometry.py
+```
+
+Extraction checks both weight sets against the factorial manifest and verifies all 18 native confusion matrices across three tasks and three seeds. It also checks full-model logits against the original cache. Keep `results/maps/reve_without_semantic_fit.npz` local.
+
+The three examples retain the original participants and every trial in each session. Average the class logits across seeds 0–2, then project all three methods onto the same two principal axes of the specialist's class means. Stars mark those means. Each row uses one scale. The Gaussian KDE uses a bandwidth factor of 0.42 for all classes. Each class density is normalized by its peak and blended with the other classes independently of drawing order. These panels illustrate individual sessions. The [factorial table](../../../paper/data/factorial-effects.csv) reports the aggregate comparison.
+
 ## Language alignment under alternate instructions
 
 From this directory, run these post hoc diagnostics with the locked checkpoints and original text bank.

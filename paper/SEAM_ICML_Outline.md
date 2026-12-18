@@ -1,18 +1,18 @@
 # Consolidating Heterogeneous EEG Experts Through Semantic Alignment and Subspace Transport
 
-*ICML paper outline · Working title · 15 December 2026*
+*ICML paper outline · Working title · 18 December 2026*
 
-[Methodology](GAST_Methodology.md) · [Experimental evidence](GAST_Experiments.md) · [Design rationale](GAST_Design_Discussion.md) · [Ablation](GAST_Factorial.md)
+[Methodology](SEAM_Methodology.md) · [Experimental evidence](SEAM_Experiments.md) · [Design rationale](SEAM_Design_Discussion.md) · [Ablation](SEAM_Factorial.md)
 
 **Central question.** Can a single EEG model absorb specialists trained on different tasks when the merger receives only their checkpoints and task descriptions?
 
-**Key claim.** Across three EEG backbones, Gauge-Aligned Subspace Transport (GAST) achieves higher ten-task balanced accuracy than the six direct mergers evaluated under the reported settings. Relative to the unmerged source, it improves acquisition on all five arrivals on each backbone while reducing mean accuracy on the original tasks. The method requires one deployed model and one inference pass per trial.
+**Key claim.** Across three EEG backbones, SEAM achieves higher ten-task balanced accuracy than the six direct mergers evaluated under the reported settings. Relative to the unmerged source, it improves acquisition on all five arrivals on each backbone while reducing mean accuracy on the original tasks. The method requires one deployed model and one inference pass per trial.
 
 **Argument.** Start with a concrete conflict between specialists. Show why a shared label vocabulary solves only part of it. Derive how to reconcile the internal features that downstream layers read. Test whether this improves new-task acquisition, then quantify what the model gives up in retention, accuracy relative to a routed bank, and storage during consolidation.
 
 ## Abstract plan
 
-Use four sentences. Introduce the constraint on exchanging raw EEG. Identify the mismatch between shared class meanings and independently learned internal representations. Summarize how GAST combines semantic fitting, protected subspaces and transport. Close with the change relative to the unmerged source on the locked final split: across LEAF, CBraMod and REVE-base, GAST raises balanced accuracy on the five newly incorporated tasks by 12.62–17.43 percentage points, while the average drop on the five original tasks stays between 0.30 and 1.72 percentage points. The per-backbone changes are LEAF +16.95 / −1.72, CBraMod +12.62 / −1.12 and REVE-base +17.43 / −0.30. This comparison is against the unmerged source, separate from the gains over semantic kernel ridge regression.
+Use four sentences. Introduce the constraint on exchanging raw EEG. Identify the mismatch between shared class meanings and independently learned internal representations. Summarize how SEAM combines semantic fitting, protected subspaces and transport. Close with the change relative to the unmerged source on the locked final split: across LEAF, CBraMod and REVE-base, SEAM raises balanced accuracy on the five newly incorporated tasks by 12.62–17.43 percentage points, while the average drop on the five original tasks stays between 0.30 and 1.72 percentage points. The per-backbone changes are LEAF +16.95 / −1.72, CBraMod +12.62 / −1.12 and REVE-base +17.43 / −0.30. This comparison is against the unmerged source, separate from the gains over semantic kernel ridge regression.
 
 ## 1. Introduction
 
@@ -21,7 +21,7 @@ Use four sentences. Introduce the constraint on exchanging raw EEG. Identify the
 - **Technical hypothesis.** A classifier can retain the meaning of a class while losing the coordinates in which it learned to recognize that class. An effective merge should address both.
 - **Contribution statements**
   1. We formulate checkpoint-only consolidation across heterogeneous EEG tasks with a shared language-conditioned classifier and explicit accounting of the information available at merge time and inference.
-  2. We introduce GAST, which protects directions used by the source readout and maps specialist readouts and attention weights into the merged feature coordinates.
+  2. We introduce SEAM, which protects directions used by the source readout and maps specialist readouts and attention weights into the merged feature coordinates.
   3. We separate acquisition, retention and transfer across three backbones, ten integrated tasks and five additional motor datasets, and quantify the tradeoff between a consolidated model and a routed expert bank.
 
 *Figure 1* should show the source, independent specialists, information exchanged at merge time and inference with one set of weights. Show the task prompt and candidate labels entering the model.
@@ -34,7 +34,7 @@ Group related work by the assumption each method makes. Cover task-vector mergin
 
 ### 2.2 Access and objective
 
-Define a five-task source model and five specialists trained separately from it. At stage k, the merger may revisit the source and all k arrived checkpoints. It receives task descriptions and candidate class names. No EEG examples or fitted activation statistics enter GAST-Mean. Inference receives a task prompt and candidate labels without an explicit dataset ID.
+Define a five-task source model and five specialists trained separately from it. At stage k, the merger may revisit the source and all k arrived checkpoints. It receives task descriptions and candidate class names. No EEG examples or fitted activation statistics enter SEAM. Inference receives a task prompt and candidate labels without an explicit dataset ID.
 
 Define the primary endpoint as the equal-task mean of within-task balanced accuracy after all arrivals. Split the endpoint into five source and five arrival tasks. Use change relative to the unmerged source to quantify forgetting. An improvement relative to a competing merger answers a different question.
 
@@ -56,7 +56,7 @@ For normalized merged projection A and specialist projection B, find T minimizin
 
 ### 3.4 Assemble the deployed model
 
-Fold the top-layer LoRA updates and average them in GAST-Mean. Give pseudocode for rebuilding a stage from the checkpoint set. Separate deployed tensor bytes from checkpoint storage and computation at the merger. Explain why sorting the expert set yields equal endpoints across permutations while different intermediate task sets can change the trajectory.
+Fold the top-layer LoRA updates and average them in SEAM. Give pseudocode for rebuilding a stage from the checkpoint set. Separate deployed tensor bytes from checkpoint storage and computation at the merger. Explain why sorting the expert set yields equal endpoints across permutations while different intermediate task sets can change the trajectory.
 
 ## 4. Experimental design
 
@@ -68,9 +68,9 @@ Fold the top-layer LoRA updates and average them in GAST-Mean. Give pseudocode f
 
 ### 5.1 Does the merged model acquire the new tasks?
 
-*Table 1* should compare GAST with selected published methods under their original settings on matched splits. State the selection rationale, source implementation and fixed hyperparameters. Exclude gain searches and hybrid methods. The [additional final tests](data/wudi-jnsp-final.csv) use WUDI and JNSP at unit gain with the shared EEG classifier. Report this adaptation explicitly. GAST-Mean scores higher on the ten-task endpoint across all three backbones. Keep development sweeps separate.
+*Table 1* should compare SEAM with selected published methods under the documented benchmark settings on matched splits. State the selection rationale, source implementation and fixed hyperparameters. Exclude gain searches and hybrid methods. The [additional final tests](data/wudi-jnsp-final.csv) use WUDI and JNSP at unit gain with the shared EEG classifier. Report this adaptation explicitly. SEAM scores higher on the ten-task endpoint across all three backbones. Keep development sweeps separate.
 
-**Internal comparison.** Against semantic KRR, GAST-Mean gains 1.50, 1.24 and 1.07 percentage points overall on LEAF, CBraMod and REVE-base. Arrival gains are larger at 2.46, 2.14 and 2.88 points. The source-task differences are +0.54, +0.35 and −0.73 points.
+**Internal comparison.** Against semantic KRR, SEAM gains 1.50, 1.24 and 1.07 percentage points overall on LEAF, CBraMod and REVE-base. Arrival gains are larger at 2.46, 2.14 and 2.88 points. The source-task differences are +0.54, +0.35 and −0.73 points.
 
 ### 5.2 Which component accounts for the improvement?
 
@@ -89,7 +89,7 @@ Fold the top-layer LoRA updates and average them in GAST-Mean. Give pseudocode f
 
 **Interpretation.** Semantic regression has the largest marginal effect on all three backbones. Transport helps most in the full configuration on CBraMod (+1.37 pp), whereas the contribution of protection in that configuration is largest on LEAF (+1.35 pp). CBraMod's full model leads S + T by just 0.10 pp on the final split, reversing the 0.11 pp development deficit. The paired interval spans zero. Treat this as a small, uncertain difference.
 
-See the [paired contrasts](GAST_Factorial.md#effects-on-ten-task-balanced-accuracy) for uncertainty and interactions.
+See the [paired contrasts](SEAM_Factorial.md#effects-on-ten-task-balanced-accuracy) for uncertainty and interactions.
 
 **What does semantic regression preserve?** Place the [14-class figure](figures/results/semantic-class-errors.pdf) beside Table 2. Follow one class from the gray dot to the teal dot. A shorter gap to its star means the merged response more closely matches the specialist. Compare Foot and Left on IV-2a to illustrate variation across classes. Follow with the [full-dimensional errors and EEG results](data/semantic-alignment.csv) across all five arrivals. Reserve the [three-class projections](figures/results/semantic-alignment.pdf) for the supplement.
 
@@ -99,13 +99,13 @@ See the [paired contrasts](GAST_Factorial.md#effects-on-ten-task-balanced-accura
 
 ### 5.4 Which specialist corrections survive merging?
 
-[Figure 4](figures/results/fig4-expert-recovery.pdf) links the class anchors from Section 3.1 to a paired trial analysis. Relative to uniform averaging, semantic regression retains more expert corrections on all five arrivals across all three backbones in the three-seed mean. Full GAST closes 58.8–83.6% of the source-to-specialist balanced accuracy gap across backbones. Use the [paired counts](data/fig4-expert-recovery.csv) for the trial analysis.
+[Figure 4](figures/results/fig4-expert-recovery.pdf) links the class anchors from Section 3.1 to a paired trial analysis. Relative to uniform averaging, semantic regression retains more expert corrections on all five arrivals across all three backbones in the three-seed mean. Full SEAM closes 58.8–83.6% of the source-to-specialist balanced accuracy gap across backbones. Use the [paired counts](data/fig4-expert-recovery.csv) for the trial analysis.
 
 [Figure 5](figures/results/fig5-response-geometry.pdf) asks whether the same EEG trials produce similar decision margins in a specialist and the merged checkpoint. Start with the compressed margins on Upper Limb and Workload under uniform averaging. Show how semantic regression restores the diagonal pattern, then quantify the full model's 26.3% lower mean absolute margin discrepancy relative to uniform averaging. [Top-class agreement](data/fig5-response-checks.csv) rises in all 15 task–backbone pairs in the three-seed mean. Include the [five-task response distributions for each backbone](figures/results/arrival-response-maps.pdf) in the appendix.
 
 ### 5.5 When is a single model worth deploying?
 
-*Table 3* should compare accuracy, passes and tensor bytes against prompt routing, ensembles and Joint10. The prompt router matches the native-task oracle and outperforms GAST-Mean on all three backbones. Report compact-bank storage estimates separately from measured execution costs. Explain how frequently shared prompts or ambiguous class sets could change the comparison.
+*Table 3* should compare accuracy, passes and tensor bytes against prompt routing, ensembles and Joint10. The prompt router matches the native-task oracle and outperforms SEAM on all three backbones. Report compact-bank storage estimates separately from measured execution costs. Explain how frequently shared prompts or ambiguous class sets could change the comparison.
 
 ### 5.6 Where does the method fail?
 
@@ -123,6 +123,6 @@ Use the [ten-task feature maps](figures/results/umap-tasks.pdf) to show where so
 
 Include split manifests, class order, prompts, per-task results, selection budgets, proofs and numerical tests. Separate the covariance-sketch extension and locally trained auxiliary readouts by their extra data requirements. Keep test-selected configurations exploratory.
 
-- [Locked three-backbone results](../experiments/icml_strengthen15/README.md) and [participant analysis](../experiments/subject_stats15/README.md)
+- [Locked three-backbone results](data/locked-all-methods.csv) and [participant analysis](reference/Evidence.md#participant-inference)
 - [Source and arrival sensitivity](data/sensitivity.csv) and [compact-bank estimates](data/storage.csv)
-- [Additional final baseline protocol](../experiments/baselines15/FINAL.md) and [stage evaluations](../experiments/baselines15/STAGES.md)
+- [Additional final baseline protocol](reference/Training.md#4-comparison-settings) and [stage evaluations](data/trajectory-notes.md)
